@@ -1,0 +1,2401 @@
+prompt,domain_class,word_count
+display acetic acid in 3D with standard CPK colors,Chemistry,9
+human ear,Biology,2
+truss bridge,Mechanical_Engineering,2
+show orthographic and isometric views of a bolted flange coupling,Mechanical_Engineering,10
+show a winter woolen beanie hat in 3D,Out_Of_Scope,8
+good night talk to you again tomorrow morning,Out_Of_Scope,8
+did you hear the new album released last Friday,Out_Of_Scope,9
+oversized hoodie,Out_Of_Scope,2
+generate a rotatable 3D view of the human lungs,Biology,9
+good evening,Out_Of_Scope,2
+generate a precision 3D vernier caliper with main and vernier scales,Mechanical_Engineering,11
+jet engine,Mechanical_Engineering,2
+denim jacket,Out_Of_Scope,2
+show fundamental and third harmonic modes of a standing wave,Physics,10
+let me rotate and inspect the PCA dimensionality reduction in 3D,ML_and_Math,11
+please generate a 3D render of the iron core electromagnet,Physics,10
+create a transparent 3D unit cube showing vertices faces and diagonals,ML_and_Math,11
+illustrate the KNN neighborhood region in 3D for machine learning lab,ML_and_Math,11
+pump impeller,Mechanical_Engineering,2
+display a high detail render of a human skull,Biology,9
+how does a hibiscus flower look in three dimensions,Biology,9
+build a workshop 3D model of the automotive disc brake,Mechanical_Engineering,10
+I want a realistic 3D render of a black streetwear hoodie,Out_Of_Scope,11
+please generate a clean CAD model of the rigid flange shaft coupling,Mechanical_Engineering,12
+visualize the 3D shape of the methane molecule for exam prep,Chemistry,11
+can you display an overhead camshaft for engineering drawing,Mechanical_Engineering,9
+help me study the photovoltaic solar cell using a 3D render,Physics,11
+running shoes,Out_Of_Scope,2
+show chloroplast in 3D for viva preparation,Biology,7
+give me an educational 3D view of a PN junction diode,Physics,11
+crankshaft,Mechanical_Engineering,1
+show a 3D decision boundary surface for a neural network classifier,ML_and_Math,11
+how does an inclined plane work visually in 3D,Physics,9
+sinusoidal surface,ML_and_Math,2
+visualize the PCA dimensionality reduction in 3D space,ML_and_Math,8
+generate a rotatable 3D structure of the ammonia molecule,Chemistry,9
+d orbitals,Chemistry,2
+which sneaker brand is best for daily college wear,Out_Of_Scope,9
+how does a leaf cross section look in three dimensions,Biology,10
+electrolytic capacitor,Physics,2
+how does a steel truss bridge operate in three dimensions,Mechanical_Engineering,10
+generate a rotatable 3D solid of the geometric cone,ML_and_Math,9
+fractional distillation,Chemistry,2
+visualize the Linear Regression plane in 3D space,ML_and_Math,8
+I need a 3D model of human lungs for my biology seminar,Biology,12
+draw a blue folding umbrella in 3D right now,Out_Of_Scope,9
+lipid bilayer,Biology,2
+render a ball and stick model of an ammonia NH3 molecule,Chemistry,11
+rib cage,Biology,2
+show a 3D cylinder and cone with equal base radius,ML_and_Math,10
+please generate a 3D render of the atomic structure,Physics,9
+alternator 3D,Physics,2
+produce a high precision 3D model of an engine piston,Mechanical_Engineering,10
+show the vascular tissues inside a green leaf cross section,Biology,10
+3D sine wave,ML_and_Math,3
+I need a 3D CAD model of a spur gear for workshop,Mechanical_Engineering,12
+tetrahedron,ML_and_Math,1
+hyperbolic paraboloid,ML_and_Math,2
+draw a square pyramid with wireframe and shaded faces,ML_and_Math,9
+make a labeled 3D diagram of a micrometer screw gauge,Mechanical_Engineering,10
+produce a high precision 3D model of a Pelton wheel turbine,Mechanical_Engineering,11
+create an interactive 3D triangular optical prism demonstration,Physics,8
+iron core electromagnet,Physics,3
+show scroll plate and jaws of a three jaw lathe chuck,Mechanical_Engineering,11
+visualize a classic baseball cap with embroidered front logo,Out_Of_Scope,9
+show nacelle gearbox and rotor blades of a 3D wind turbine,Mechanical_Engineering,11
+build a classroom 3D model of the human skull,Biology,9
+can you display an inclined plane for my physics lab,Physics,10
+build a classroom 3D model of the insulin protein,Biology,9
+render a space filling 3D view of the ammonia molecule,Chemistry,10
+create an interactive 3D chemistry model of a glycine amino acid,Chemistry,11
+help me study the human antibody using a 3D model,Biology,10
+I need a 3D SVM hyperplane for my machine learning viva,ML_and_Math,11
+render a ball and stick model of an alanine amino acid,Chemistry,11
+k-nearest neighbors,ML_and_Math,2
+ATP,Chemistry,1
+plot a K-Means clustering with clear axis labels,ML_and_Math,8
+create an interactive 3D solar system demonstration,Physics,7
+please generate a clean 3D structure of the leaf cross section,Biology,11
+simple pendulum,Physics,2
+tRNA structure,Biology,2
+I need a detailed 3D visualization of the synapse,Biology,9
+show white light dispersing into a rainbow through a triangular optical prism,Physics,12
+show how jaws tighten symmetrically inside a lathe chuck,Mechanical_Engineering,9
+visualize the bar magnet with field lines in 3D for engineering physics,Physics,12
+how does a mathematical torus look in three dimensions,ML_and_Math,9
+wooden bed,Out_Of_Scope,2
+donut torus,ML_and_Math,2
+display a clean 3D physics model of a PN junction diode,Physics,11
+help me study the geometry of the benzene C6H6 ring in 3D,Chemistry,12
+show insulin protein in 3D for viva preparation,Biology,8
+show me a 3D visualization of a sphere with latitude lines,ML_and_Math,11
+build a clean 3D diagram of a dopamine molecule,Chemistry,9
+ball bearing 3D,Mechanical_Engineering,3
+can you suggest a cool costume idea for Halloween party,Out_Of_Scope,10
+neuron,Biology,1
+let me examine the hydraulic cylinder actuator from every angle,Mechanical_Engineering,10
+visualize 3D magnetic flux loops around a north south bar magnet,Physics,11
+Bohr atomic model,Physics,3
+display VSEPR geometries in 3D for chemistry lab,Chemistry,8
+give me a 3D engineering model of a centrifugal pump,Mechanical_Engineering,10
+can you display a deep groove ball bearing for engineering drawing,Mechanical_Engineering,11
+render an exploded 3D view of the worm and wheel gear,Mechanical_Engineering,11
+show knee joint in 3D for viva preparation,Biology,8
+render two shafts joined by a bolted cast iron flange coupling,Mechanical_Engineering,11
+I need a detailed 3D visualization of the biconvex converging lens,Physics,11
+transverse wave,Physics,2
+can you make a cool 3D model of a hot samosa plate,Out_Of_Scope,12
+worm wheel,Mechanical_Engineering,2
+hi gemini,Out_Of_Scope,2
+produce a neat 3D illustration of a refracting telescope,Physics,9
+show bond angles and atoms in a glucose ring,Chemistry,9
+DC electric motor,Physics,3
+show me round retro sunglasses with golden frames,Out_Of_Scope,8
+how does an ammonia NH3 molecule look in three dimensions,Chemistry,10
+I need a clear 3D view of the hyperbolic paraboloid,ML_and_Math,10
+build a workshop 3D model of the forged steel crankshaft,Mechanical_Engineering,10
+I need a 3D visualization of the chemistry lab distillation apparatus,Chemistry,11
+s orbital,Chemistry,2
+water molecule,Chemistry,2
+draw a cheese burger in 3D right now,Out_Of_Scope,8
+standing wave,Physics,2
+create an interactive 3D step-up transformer demonstration,Physics,7
+generate a rotatable 3D plot of the SVM separating hyperplane,ML_and_Math,10
+render a 3D sinusoidal ripple surface with coordinate grid lines,ML_and_Math,10
+show a wooden dining table in 3D for my personal wallpaper,Out_Of_Scope,11
+show me a 3D CAD model of a bolted flange coupling,Mechanical_Engineering,11
+display a clean 3D physics model of a refracting telescope,Physics,10
+render an oversized streetwear hoodie with a front pocket,Out_Of_Scope,9
+display a clean 3D physics model of a simple pendulum,Physics,10
+let me examine the cutaway jet engine from every angle,Mechanical_Engineering,10
+display mRNA translation occurring inside a bacterial ribosome,Biology,8
+I need a detailed 3D visualization of the harmonic spring oscillator,Physics,11
+H2O molecule,Chemistry,2
+optical microscope,Physics,2
+renal pelvis,Biology,2
+display C60 buckyball in 3D for chemistry lab,Chemistry,8
+I want a realistic 3D render of a wooden dining table,Out_Of_Scope,11
+knee ligaments,Biology,2
+hexagonal prism,ML_and_Math,2
+make a labeled 3D diagram of the photovoltaic solar cell,Physics,10
+how does a current carrying solenoid work visually in 3D,Physics,10
+render a human skeleton with clearly labeled anatomical parts,Biology,9
+human brain,Biology,2
+show slip rings and carbon brushes on a 3D AC generator,Physics,11
+render an inclined plane with force vectors labeled,Physics,8
+what is the weather forecast for Mumbai tomorrow,Out_Of_Scope,8
+visualize the internal organs of the human skull in 3D,Biology,10
+urea molecule,Chemistry,2
+communication satellite,Physics,2
+Gaussian surface,ML_and_Math,2
+3D loss surface,ML_and_Math,3
+build a clean 3D diagram of a sucrose disaccharide,Chemistry,9
+build a realistic 3D model of a four-stroke IC engine,Mechanical_Engineering,10
+what is the fastest supercar inside GTA Online,Out_Of_Scope,8
+miter bevel gear,Mechanical_Engineering,3
+cholesterol 3D,Chemistry,2
+PCA projection,ML_and_Math,2
+create a fun 3D version of a rock electric guitar,Out_Of_Scope,10
+movable pulley,Physics,2
+show voltage coil turns ratio on a 3D step-up transformer,Physics,10
+hemoglobin tetramer,Biology,2
+show all organelles inside a typical eukaryotic animal cell,Biology,9
+generate a rotatable 3D model of the NPN semiconductor transistor,Physics,10
+kurta,Out_Of_Scope,1
+show cylinder in 3D for first year B.Tech,ML_and_Math,8
+visualize the dopamine neurotransmitter in 3D for engineering chemistry,Chemistry,9
+vernier caliper,Mechanical_Engineering,2
+visualize K-Means clusters converging in three dimensional feature space,ML_and_Math,9
+give me a 3D engineering model of a ventilated disc brake,Mechanical_Engineering,11
+show the delocalized pi electron ring of a benzene molecule,Chemistry,10
+build a clean 3D diagram of a water H2O molecule,Chemistry,10
+show me a 3D model of an inclined plane,Physics,9
+caliper gauge,Mechanical_Engineering,2
+let me examine the automotive disc brake from every angle,Mechanical_Engineering,10
+telescope 3D,Physics,2
+create an interactive 3D gradient descent loss landscape plot,ML_and_Math,9
+render a juicy double patty burger with melted cheese,Out_Of_Scope,9
+paraboloid 3D,ML_and_Math,2
+create an interactive 3D chemistry model of atomic orbitals,Chemistry,9
+please render a clean 3D cylinder,ML_and_Math,6
+visualize a comfortable bean bag chair for my bedroom,Out_Of_Scope,9
+create a realistic 3D grilled cheese sandwich,Out_Of_Scope,7
+create an interactive 3D solenoid demonstration,Physics,6
+recommend a good Bollywood comedy film for the weekend,Out_Of_Scope,9
+display a high detail render of an IgG antibody,Biology,9
+help me study the heliocentric solar system using a 3D render,Physics,11
+visualize the mechanical design of the single plate clutch,Mechanical_Engineering,9
+sp3 hybridization,Chemistry,2
+which Batman movie has the best action scenes,Out_Of_Scope,8
+piston head,Mechanical_Engineering,2
+aluminum piston 3D,Mechanical_Engineering,3
+make a labeled 3D diagram of the communication satellite,Physics,9
+please generate a 3D render of the biconvex converging lens,Physics,10
+inductor coil,Physics,2
+show capacitor in 3D for first year physics,Physics,8
+build a stylish 3D cheese burger for my game project,Out_Of_Scope,10
+build a classroom 3D setup of the Bohr atom with electron shells,Physics,12
+I need a detailed 3D visualization of the precision vernier caliper,Mechanical_Engineering,11
+produce a neat 3D illustration of a step-up transformer,Physics,9
+atom 3D,Physics,2
+help me study the light emitting diode using a 3D render,Physics,11
+produce a teaching diagram of an RNA strand in 3D,Biology,10
+visualize the mechanical design of the forged steel crankshaft,Mechanical_Engineering,9
+render a street skateboard with neon lighting in 3D,Out_Of_Scope,9
+create an interactive 3D paraboloid solid,ML_and_Math,6
+make a 3D ergonomic mesh office chair with armrests,Out_Of_Scope,9
+baseball cap,Out_Of_Scope,2
+cotter joint,Mechanical_Engineering,2
+visualize nitrogen and oxygen atoms in a caffeine molecule,Chemistry,9
+tennis racket,Out_Of_Scope,2
+give me an educational 3D model of an insulin protein,Biology,10
+phosphoric acid,Chemistry,2
+display a pair of red leather boxing gloves in 3D,Out_Of_Scope,10
+display methane in 3D with standard CPK colors,Chemistry,8
+show me a leather football boots pair with studs,Out_Of_Scope,9
+generate a rotatable CAD assembly of a centrifugal pump,Mechanical_Engineering,9
+make a labeled 3D diagram of standard VSEPR geometries,Chemistry,9
+make a 3D white volleyball for a sports poster,Out_Of_Scope,9
+please generate an orange basketball in 3D for fun,Out_Of_Scope,9
+visualize the working principle of the simple pendulum setup in 3D,Physics,11
+saddle paraboloid,ML_and_Math,2
+generate a rotatable CAD assembly of a planetary gear train,Mechanical_Engineering,10
+show alpha and beta chains connected in an insulin protein,Biology,10
+visualize vertebral discs along the human spine in 3D,Biology,9
+render an electromagnet picking up iron nails in 3D,Physics,9
+chocolate cake,Out_Of_Scope,2
+build a classroom 3D model of the synapse,Biology,8
+how does a KNN neighborhood sphere look in three dimensions,ML_and_Math,10
+visualize electromagnetic induction inside a rotating AC generator,Physics,8
+visualize chiral carbon geometry in an L-alanine molecule,Chemistry,8
+KNN neighborhood,ML_and_Math,2
+write a funny Instagram caption for my college trip photo,Out_Of_Scope,10
+produce an educational 3D model of standard VSEPR geometries,Chemistry,9
+biconcave lens,Physics,2
+cricket ball,Out_Of_Scope,2
+pneumatic cylinder,Mechanical_Engineering,2
+pi bond,Chemistry,2
+motor neuron,Biology,2
+please generate a 3D render of the astronomical refracting telescope,Physics,10
+generate a rotatable 3D view of the human liver,Biology,9
+I want a realistic 3D render of a bowl of chicken biryani,Out_Of_Scope,12
+render a ball and stick model of a caffeine molecule,Chemistry,10
+neuron structure,Biology,2
+petrol engine 3D,Mechanical_Engineering,3
+3D sigmoid,ML_and_Math,2
+show human eye in 3D for viva preparation,Biology,8
+display alanine in 3D for chemistry lab,Chemistry,7
+mitochondrial cristae,Biology,2
+I need a clear 3D view of the Logistic Regression sigmoid curve,ML_and_Math,12
+can you make a cool 3D model of a chocolate cake,Out_Of_Scope,11
+visualize a cartoon Pokeball opening in 3D space,Out_Of_Scope,8
+how do magnetic field lines behave around a current carrying solenoid,Physics,11
+create an interactive 3D sphere solid,ML_and_Math,6
+color coded resistor,Physics,3
+forged connecting rod,Mechanical_Engineering,3
+display a right circular cylinder with circular base and lateral height,ML_and_Math,11
+can you display a four-stroke IC engine for engineering drawing,Mechanical_Engineering,10
+RGB LED,Physics,2
+let me rotate the D-glucose molecule in 3D space,Chemistry,9
+transformer 3D,Physics,2
+lungs 3D,Biology,2
+build a stylish 3D party dress for my game project,Out_Of_Scope,10
+show electromagnet in 3D for first year physics,Physics,8
+BJT transistor,Physics,2
+suggest a romantic movie for a Saturday night date,Out_Of_Scope,9
+render an AC generator showing magnetic field lines,Physics,8
+show me a wooden TV cabinet for a living room,Out_Of_Scope,10
+ammonia,Chemistry,1
+display a cute 3D model of a blue folding umbrella,Out_Of_Scope,10
+make a 3D model of Batman standing on a dark rooftop,Out_Of_Scope,11
+acetylsalicylic acid,Chemistry,2
+who won the IPL cricket final last season,Out_Of_Scope,8
+generate a rotatable 3D structure of the aspirin compound,Chemistry,9
+glucose ring,Chemistry,2
+bacteriophage 3D,Biology,2
+pinion gear,Mechanical_Engineering,2
+create an interactive 3D synapse,Biology,5
+show a cheese burger in 3D for my personal wallpaper,Out_Of_Scope,10
+how does a Logistic Regression sigmoid look in three dimensions,ML_and_Math,10
+water H2O,Chemistry,2
+mitochondria,Biology,1
+create an interactive 3D ball bearing CAD model,Mechanical_Engineering,8
+illustrate the trigonometric sine wave in 3D for solid geometry,ML_and_Math,10
+let me rotate the chemistry lab distillation apparatus in 3D space,Chemistry,11
+bar magnet,Physics,2
+give me top five anime recommendations like Attack on Titan,Out_Of_Scope,10
+plot a Linear Regression plane with clear axis labels,ML_and_Math,9
+help me visualize a Pelton wheel turbine for fluid mechanics class,Mechanical_Engineering,11
+render a hollow wireframe triangular pyramid in 3D coordinate space,ML_and_Math,10
+show a futuristic gaming character skin from Fortnite,Out_Of_Scope,8
+I need a detailed 3D visualization of the industrial heat exchanger,Mechanical_Engineering,11
+leaf cross section,Biology,3
+compare chloroplast and vacuole inside a 3D plant cell,Biology,9
+lab microscope,Physics,2
+display a clean 3D physics model of a silicon solar cell,Physics,11
+render a mass spring oscillator with force vectors labeled,Physics,9
+generate a rotatable CAD assembly of a six axis robotic arm,Mechanical_Engineering,11
+I am feeling super bored in the hostel today,Out_Of_Scope,9
+visualize a 3D sphere inscribed tightly inside a transparent cube,ML_and_Math,10
+draw a cozy bean bag in 3D right now,Out_Of_Scope,9
+display a high detail render of a T4 bacteriophage,Biology,9
+build a 3D insulated stainless steel water bottle,Out_Of_Scope,8
+generate a trendy pair of white high top sneakers in 3D,Out_Of_Scope,11
+RNA,Biology,1
+let me inspect the atomic structure from multiple angles,Physics,9
+can you display a parallel plate capacitor for my physics lab,Physics,11
+show LED in 3D for first year physics,Physics,8
+let me inspect the Bohr atom with electron shells from multiple angles,Physics,12
+produce a teaching diagram of a knee joint in 3D,Biology,10
+sulfuric acid,Chemistry,2
+create a fun 3D version of a wooden dining table,Out_Of_Scope,10
+DBSCAN clusters,ML_and_Math,2
+benzene 3D,Chemistry,2
+display alpha D-glucose ring with oxygen and hydroxyl atoms,Chemistry,9
+create an interactive 3D chemistry model of an ATP molecule,Chemistry,10
+engine crankshaft,Mechanical_Engineering,2
+human cranium,Biology,2
+build a classroom 3D setup of the astronomical refracting telescope,Physics,10
+show all major bones of the human skeleton for anatomy lab,Biology,11
+build a classroom 3D setup of the communication satellite,Physics,9
+3D scatter plot,ML_and_Math,3
+render a space filling 3D view of the methanol molecule,Chemistry,10
+logistic regression,ML_and_Math,2
+illustrate the L-alanine molecule for first year chemistry revision,Chemistry,9
+alanine,Chemistry,1
+let me rotate and inspect the geometric sphere in 3D,ML_and_Math,10
+show a pepperoni pizza in 3D for my personal wallpaper,Out_Of_Scope,10
+show bond angles and atoms in a water H2O molecule,Chemistry,10
+give me a 3D engineering model of a helical gear,Mechanical_Engineering,10
+flower vase,Out_Of_Scope,2
+can you display a sinusoidal wave for my math assignment,ML_and_Math,10
+render a ball and stick model of a sucrose disaccharide,Chemistry,10
+glomerulus,Biology,1
+produce a high precision 3D model of a stainless steel vernier caliper,Mechanical_Engineering,12
+visualize conic section slices cutting through a 3D double cone,ML_and_Math,10
+kmeans clusters,ML_and_Math,2
+visualize the automotive disc brake in 3D for mechanical engineering,Mechanical_Engineering,10
+let me rotate and inspect the Linear Regression plane in 3D,ML_and_Math,11
+produce a high precision 3D model of a spur gear,Mechanical_Engineering,10
+generate a colorful striped beach umbrella on sand,Out_Of_Scope,8
+capacitor,Physics,1
+Keplerian telescope,Physics,2
+can you display a tapered roller bearing for engineering drawing,Mechanical_Engineering,10
+generate a rotatable 3D solid of the geometric torus,ML_and_Math,9
+turbine engine,Mechanical_Engineering,2
+Newton cradle,Physics,2
+can you display a human liver for my assignment,Biology,9
+how does an orbiting satellite work visually in 3D,Physics,9
+display the 109.5 degree bond angles in a methane molecule,Chemistry,10
+render an orange basketball with neon lighting in 3D,Out_Of_Scope,9
+hello how is your day going right now,Out_Of_Scope,8
+render a sinusoidal wave on XYZ coordinate axes,ML_and_Math,8
+make a 3D cutaway diagram of the human eye,Biology,9
+display graphite sheets in 3D for chemistry lab,Chemistry,8
+lathe spindle chuck,Mechanical_Engineering,3
+concave mirror,Physics,2
+please generate a clean 3D structure of the flower reproductive parts,Biology,11
+L-alanine,Chemistry,1
+graphite sheets,Chemistry,2
+show the worm shaft driving a bronze worm wheel in 3D,Mechanical_Engineering,11
+diamond lattice,Chemistry,2
+display a high detail render of a neuron,Biology,8
+sofa,Out_Of_Scope,1
+alanine molecule,Chemistry,2
+generate an anime katana sword from Demon Slayer,Out_Of_Scope,8
+build an educational 3D plot of the gradient descent loss landscape,ML_and_Math,11
+visualize glomerulus and bowman capsule inside a single nephron,Biology,9
+ice lattice,Chemistry,2
+visualize the laminated step-up transformer in 3D for engineering physics,Physics,10
+visualize the K-Means clustering result in 3D space,ML_and_Math,8
+make a labeled 3D diagram of the caffeine compound,Chemistry,9
+axon myelin,Biology,2
+produce a neat 3D illustration of an inclined plane,Physics,9
+help me inspect the parts of the triangulated truss bridge in 3D,Mechanical_Engineering,12
+can you visualize blood flow through the human heart valves,Biology,10
+help me study the ribosome complex using a 3D model,Biology,10
+display a clean 3D physics model of a triangular optical prism,Physics,11
+tell me a funny joke to cheer me up,Out_Of_Scope,9
+horizontal wind turbine,Mechanical_Engineering,3
+help me inspect the parts of the engine valve camshaft in 3D,Mechanical_Engineering,12
+render a Logistic Regression sigmoid on XYZ coordinate axes,ML_and_Math,9
+show standard color bands on a 3D axial carbon resistor,Physics,10
+show a 3D hydrochloric acid molecule with partial charges,Chemistry,9
+display sucrose in 3D with standard CPK colors,Chemistry,8
+suggest a nice birthday gift for my younger sister,Out_Of_Scope,9
+display a clean mechanical assembly of a rack and pinion steering,Mechanical_Engineering,11
+ribosome subunits,Biology,2
+show me a 3D Iron Man helmet with glowing eyes,Out_Of_Scope,10
+can you display a human spine for my assignment,Biology,9
+NH3 pyramidal,Chemistry,2
+please generate a 3D render of the simple pendulum setup,Physics,10
+visualize the photovoltaic solar cell in 3D for engineering physics,Physics,10
+please generate a clean CAD model of the mechanical universal joint,Mechanical_Engineering,11
+let me examine the worm and wheel gear from every angle,Mechanical_Engineering,11
+do you have any tips to win a friendly football match,Out_Of_Scope,11
+concave lens 3D,Physics,3
+compare ethanol and methanol molecular structures side by side,Chemistry,9
+display the 3D atomic arrangement of the C60 fullerene buckyball,Chemistry,10
+give me an educational 3D view of an atomic nucleus with electrons,Physics,12
+geostationary satellite,Physics,2
+cathode ray tube,Physics,3
+biconvex lens,Physics,2
+enzyme active site,Biology,3
+conrod 3D,Mechanical_Engineering,2
+show human skull in 3D for viva preparation,Biology,8
+glycine 3D,Chemistry,2
+display a high detail render of a human ear,Biology,9
+RNA strand,Biology,2
+display a metallic 3D render of a ventilated disc brake,Mechanical_Engineering,10
+ellipsoid,ML_and_Math,1
+heart valves,Biology,2
+dopamine molecule,Chemistry,2
+visualize deep groove ball bearing components in an exploded view,Mechanical_Engineering,10
+inclined plane,Physics,2
+please generate a 3D chemical model of an HCl molecule,Chemistry,10
+help me study the simple pendulum setup using a 3D render,Physics,11
+hockey stick,Out_Of_Scope,2
+visualize the hyperbolic paraboloid in 3D space,ML_and_Math,7
+visualize intake compression power and exhaust inside an IC engine,Mechanical_Engineering,10
+display a molecular surface view of human insulin protein,Biology,9
+generate a rainbow colored rain umbrella for fun,Out_Of_Scope,8
+render a current carrying solenoid showing magnetic field lines,Physics,9
+can you display a kidney nephron for my assignment,Biology,9
+solenoid,Physics,1
+visualize the aspirin compound in 3D for engineering chemistry,Chemistry,9
+give me a clear 3D render of the cholesterol steroid,Chemistry,10
+create an interactive 3D torus solid,ML_and_Math,6
+how do I rank up faster in BGMI or Valorant,Out_Of_Scope,10
+generate a delicious 3D plate of Hyderabadi chicken biryani,Out_Of_Scope,9
+show bond angles and atoms in a dopamine molecule,Chemistry,9
+render a 3D chloroplast showing thylakoid stacks and grana,Biology,9
+I need a detailed 3D visualization of the angled helical gear,Mechanical_Engineering,11
+visualize aerodynamic blade twist on an offshore wind turbine,Mechanical_Engineering,9
+how does a bar magnet work visually in 3D,Physics,9
+give me a clear 3D render of the dopamine neurotransmitter,Chemistry,10
+generate a rotatable 3D model of the heliocentric solar system,Physics,10
+generate a 3D sucrose showing glucose and fructose rings,Chemistry,9
+ammonia NH3,Chemistry,2
+clutch plate,Mechanical_Engineering,2
+sucrose molecule,Chemistry,2
+create a fun 3D version of an orange basketball,Out_Of_Scope,9
+generate a rotatable 3D view of the chloroplast,Biology,8
+build a 3D molecular model of aspirin acetylsalicylic acid,Chemistry,9
+animal cell 3D,Biology,3
+axial resistor,Physics,2
+pendulum bob,Physics,2
+sun planet gear,Mechanical_Engineering,3
+guitar,Out_Of_Scope,1
+show friction lining torsion springs and hub on a clutch plate,Mechanical_Engineering,11
+methyl alcohol,Chemistry,2
+how does a stainless steel vernier caliper operate in three dimensions,Mechanical_Engineering,11
+build a workshop 3D model of the horizontal axis wind turbine,Mechanical_Engineering,11
+produce a neat 3D illustration of a solar system,Physics,9
+help me understand the Linear Regression plane in 3D,ML_and_Math,9
+show a golden championship sports trophy cup in 3D,Out_Of_Scope,9
+make a 3D cutaway diagram of the human brain,Biology,9
+make a labeled 3D diagram of the heliocentric solar system,Physics,10
+please generate a cozy bean bag in 3D for fun,Out_Of_Scope,10
+help me study the curved spacetime gravity well using a 3D render,Physics,12
+help me understand how a step-up transformer increases voltage in 3D,Physics,11
+build a workshop 3D model of the rack and pinion drive,Mechanical_Engineering,11
+U-joint 3D,Mechanical_Engineering,2
+decision boundary,ML_and_Math,2
+plot a rippling 3D sine wave surface over an XY grid,ML_and_Math,11
+heart chambers,Biology,2
+show the aromatic ring and amine tail of dopamine in 3D,Chemistry,11
+visualize the internal organs of the nephron in 3D,Biology,9
+benzene C6H6,Chemistry,2
+let me inspect the stationary standing wave from multiple angles,Physics,10
+rack and pinion,Mechanical_Engineering,3
+can you display a leaf cross section for my assignment,Biology,10
+render a refracting telescope with light rays clearly shown,Physics,9
+visualize the piston connecting rod in 3D for mechanical engineering,Mechanical_Engineering,10
+create an interactive 3D K-Means clustering plot,ML_and_Math,7
+I need a detailed 3D visualization of the single plate clutch,Mechanical_Engineering,11
+I need a detailed 3D visualization of the semiconductor diode,Physics,10
+show me a 3D model of a human brain,Biology,9
+sasuke,Out_Of_Scope,1
+display a colorful 3D mesh of a Logistic Regression sigmoid,ML_and_Math,10
+visualize the geometric cylinder in 3D space,ML_and_Math,7
+cholesterol molecule,Chemistry,2
+display a pair of colorful running sneakers for fashion design,Out_Of_Scope,10
+visualize mRNA strand folding in 3D for molecular biology,Biology,9
+tell me a riddle that will stump my classmates,Out_Of_Scope,9
+give me an educational 3D model of a DNA double helix,Biology,11
+render a cutaway human eye showing cornea iris lens and retina,Biology,11
+generate a rotatable 3D plot of the Linear Regression plane,ML_and_Math,10
+torus,ML_and_Math,1
+give me a clear 3D render of standard VSEPR geometries,Chemistry,10
+beanie hat,Out_Of_Scope,2
+help me study the human heart using a 3D model,Biology,10
+give me five fun dares for truth or dare night,Out_Of_Scope,10
+visualize SVM decision boundary and margin vectors in 3D,ML_and_Math,9
+please render a clean 3D Linear Regression plane,ML_and_Math,8
+armature motor,Physics,2
+render an electromagnet showing magnetic field lines,Physics,7
+build a workshop 3D model of the angled helical gear,Mechanical_Engineering,10
+visualize the working principle of the semiconductor diode in 3D,Physics,10
+show probability transition zone on a Logistic Regression sigmoid surface,ML_and_Math,10
+who is your favorite cricketer in the Indian team,Out_Of_Scope,9
+display a colorful 3D mesh of a KNN neighborhood sphere,ML_and_Math,10
+t-shirt,Out_Of_Scope,1
+help me study the nephron using a 3D model,Biology,9
+show centrifugal pump in 3D for my machine design lab,Mechanical_Engineering,10
+four jaw chuck,Mechanical_Engineering,3
+visualize the geometric cone in 3D space,ML_and_Math,7
+ATP synthase,Biology,2
+display a 3D cylinder intersecting a coordinate plane in calculus,ML_and_Math,10
+gaming chair,Out_Of_Scope,2
+create an interactive 3D KNN neighborhood plot,ML_and_Math,7
+visualize a leather football in 3D just to see how it looks,Out_Of_Scope,12
+I need a clear 3D view of the geometric cylinder,ML_and_Math,10
+I need a clear 3D view of the geometric cone,ML_and_Math,10
+produce a neat 3D illustration of a compound microscope,Physics,9
+show gradient vectors pointing uphill on a 3D loss landscape,ML_and_Math,10
+I want a realistic 3D render of a red party dress,Out_Of_Scope,11
+build a classroom 3D setup of the carbon film resistor,Physics,10
+what movie should I watch tonight with my roommates,Out_Of_Scope,9
+show surface area and volume dimensions on a 3D cube,ML_and_Math,10
+show high energy phosphate bonds in adenosine triphosphate,Chemistry,8
+spur gear 3D,Mechanical_Engineering,3
+show me a 3D visualization of a gradient descent loss landscape,ML_and_Math,11
+illustrate the PCA dimensionality reduction in 3D for machine learning lab,ML_and_Math,11
+display a colorful 3D mesh of a mathematical torus,ML_and_Math,9
+display primary and secondary copper windings on a step-up transformer,Physics,10
+display compressor fan blades inside an aircraft jet engine,Mechanical_Engineering,9
+iron core transformer,Physics,3
+visualize mechanical joints inside an industrial robotic arm,Mechanical_Engineering,8
+render laminated iron core layers inside a step-up electrical transformer,Physics,10
+make a cutaway mechanical diagram of the hydraulic Pelton wheel,Mechanical_Engineering,10
+backpack,Out_Of_Scope,1
+hello friend,Out_Of_Scope,2
+goku,Out_Of_Scope,1
+visualize inner ear cochlea and ossicles inside the human ear,Biology,10
+ethanoic acid,Chemistry,2
+liver 3D,Biology,2
+give me an educational 3D view of a refracting telescope,Physics,10
+aspirin molecule,Chemistry,2
+render Naruto holding a glowing blue rasengan in 3D,Out_Of_Scope,9
+say something motivational because I woke up late today,Out_Of_Scope,9
+matrix transformation 3D,ML_and_Math,3
+visualize the semiconductor diode in 3D for engineering physics,Physics,9
+plot a PCA projection with clear axis labels,ML_and_Math,8
+sinc surface,ML_and_Math,2
+generate a rotatable CAD assembly of a double acting hydraulic cylinder,Mechanical_Engineering,11
+show bond angles and atoms in an alanine amino acid,Chemistry,10
+generate a rotatable 3D view of the human brain,Biology,9
+brainstem,Biology,1
+please generate a pepperoni pizza in 3D for fun,Out_Of_Scope,9
+visualize the biconvex converging lens in 3D for engineering physics,Physics,10
+show human brain in 3D for viva preparation,Biology,8
+generate a rotatable 3D structure of the adenosine triphosphate molecule,Chemistry,10
+basketball,Out_Of_Scope,1
+generate a stylish black biker leather jacket in 3D,Out_Of_Scope,9
+make a labeled 3D diagram of the geometric pyramid,ML_and_Math,9
+plot a gradient descent loss landscape with clear axis labels,ML_and_Math,10
+let me rotate the C60 fullerene buckyball in 3D space,Chemistry,10
+give me an educational 3D view of a standing wave,Physics,10
+cylinder 3D,ML_and_Math,2
+generate a rotatable 3D model of the iron core electromagnet,Physics,10
+brake caliper,Mechanical_Engineering,2
+electric guitar,Out_Of_Scope,2
+ozone O3,Chemistry,2
+display ammonia in 3D for chemistry lab,Chemistry,7
+visualize complete flower anatomy with petals sepals stamen and pistil,Biology,10
+give me a 3D engineering model of a deep groove ball bearing,Mechanical_Engineering,12
+who are you,Out_Of_Scope,3
+visualize the rack and pinion drive in 3D for mechanical engineering,Mechanical_Engineering,11
+linear regression,ML_and_Math,2
+produce an educational 3D model of the glycine molecule,Chemistry,9
+IC engine,Mechanical_Engineering,2
+pubg gun,Out_Of_Scope,2
+light prism,Physics,2
+can you display a plant cell for my assignment,Biology,9
+render a gradient descent loss landscape on XYZ coordinate axes,ML_and_Math,10
+generate a rotatable 3D solid of the trigonometric sine wave,ML_and_Math,10
+build a 3D badminton racket and white feather shuttlecock,Out_Of_Scope,9
+chicken biryani,Out_Of_Scope,2
+please render a clean 3D sine wave mesh,ML_and_Math,8
+tangent plane,ML_and_Math,2
+brake rotor,Mechanical_Engineering,2
+build an educational 3D model of the geometric cube,ML_and_Math,9
+base pairs,Biology,2
+highlight support vectors touching the margin planes of an SVM,ML_and_Math,10
+show solenoid in 3D for first year physics,Physics,8
+create a 3D vintage blue denim jacket with silver buttons,Out_Of_Scope,10
+lightsaber,Out_Of_Scope,1
+show a wooden ukulele guitar in 3D view,Out_Of_Scope,8
+create an interactive 3D pyramid solid,ML_and_Math,6
+let me rotate and inspect the hyperbolic paraboloid in 3D,ML_and_Math,10
+generate a rotatable 3D structure of the C60 fullerene buckyball,Chemistry,10
+display truss bridge assembly with labeled components,Mechanical_Engineering,7
+cricket helmet,Out_Of_Scope,2
+3D K-Means,ML_and_Math,2
+create a twisted DNA double helix with complementary base pairs,Biology,10
+render a universal Hooke joint connecting two misaligned shafts,Mechanical_Engineering,9
+ridge regression,ML_and_Math,2
+I need a detailed 3D visualization of the heliocentric solar system,Physics,11
+stationary wave,Physics,2
+mRNA strand,Biology,2
+display planetary gear train assembly with labeled components,Mechanical_Engineering,8
+let me rotate and inspect the trigonometric sine wave in 3D,ML_and_Math,11
+tell a joke,Out_Of_Scope,3
+build a classroom 3D setup of the block and tackle pulley system,Physics,12
+generate a rotatable 3D solid of the geometric cube,ML_and_Math,9
+how does a methanol molecule look in three dimensions,Chemistry,9
+help me understand PCA projection using a rotatable 3D scatter plot,ML_and_Math,11
+thank you,Out_Of_Scope,2
+please generate a 3D render of the heliocentric solar system,Physics,10
+cell membrane,Biology,2
+create an interactive 3D ribosome,Biology,5
+ATP molecule,Chemistry,2
+create a 3D Minecraft creeper standing on grass blocks,Out_Of_Scope,9
+visualize the working principle of the compound optical microscope in 3D,Physics,11
+let me rotate the sodium chloride crystal lattice in 3D space,Chemistry,11
+build a workshop 3D model of the piston connecting rod,Mechanical_Engineering,10
+show the hydraulic fluid chambers inside a double acting cylinder,Mechanical_Engineering,10
+spacetime curvature,Physics,2
+bookshelf,Out_Of_Scope,1
+let me examine the volute centrifugal pump from every angle,Mechanical_Engineering,10
+display a high detail render of a human kidney,Biology,9
+render a rock electric guitar with neon lighting in 3D,Out_Of_Scope,10
+can you show the aspirin compound in 3D for my assignment,Chemistry,11
+show me a 3D model of a benzene ring,Chemistry,9
+solar cell,Physics,2
+visualize a Naruto figurine in 3D just to see how it looks,Out_Of_Scope,12
+create a 3D assembly of piston connecting rod and crankshaft,Mechanical_Engineering,10
+hexahedron,ML_and_Math,1
+french fries,Out_Of_Scope,2
+render a blue denim jacket with neon lighting in 3D,Out_Of_Scope,10
+oscillating pendulum,Physics,2
+help me understand the geometric cylinder in 3D,ML_and_Math,8
+brain,Biology,1
+pepperoni pizza,Out_Of_Scope,2
+flange coupling,Mechanical_Engineering,2
+solenoid coil,Physics,2
+loss landscape,ML_and_Math,2
+Warren truss bridge,Mechanical_Engineering,3
+I want a realistic 3D render of a cozy bean bag,Out_Of_Scope,11
+visualize the adenosine triphosphate molecule in 3D for engineering chemistry,Chemistry,10
+seesaw geometry,Chemistry,2
+animal cell,Biology,2
+render the coiled triple helix of collagen protein,Biology,8
+visualize structural members of a Pratt steel truss bridge,Mechanical_Engineering,9
+show RNA strand in 3D for viva preparation,Biology,8
+let me inspect the neuron from all angles in 3D,Biology,10
+wind turbine,Mechanical_Engineering,2
+illustrate the gradient descent loss landscape in 3D for machine learning lab,ML_and_Math,12
+visualize the forged steel crankshaft in 3D for mechanical engineering,Mechanical_Engineering,10
+visualize the working principle of the laminated step-up transformer in 3D,Physics,11
+hi there,Out_Of_Scope,2
+make a labeled 3D diagram of the bar magnet with field lines,Physics,12
+cargo pants,Out_Of_Scope,2
+Zener diode,Physics,2
+hemisphere,ML_and_Math,1
+relativity grid,Physics,2
+create an interactive 3D chemistry model of an NaCl crystal lattice,Chemistry,11
+how does a turbofan jet engine operate in three dimensions,Mechanical_Engineering,10
+display a high detail render of a human eye,Biology,9
+let me examine the hydraulic Pelton wheel from every angle,Mechanical_Engineering,10
+please generate a clean CAD model of the industrial heat exchanger,Mechanical_Engineering,11
+display a cute 3D model of a wooden cricket bat,Out_Of_Scope,10
+how does a unit cube look in three dimensions,ML_and_Math,9
+how does an insulin protein look in three dimensions,Biology,9
+can you display a multi-cylinder crankshaft for engineering drawing,Mechanical_Engineering,9
+square pyramid,ML_and_Math,2
+give me an educational 3D view of an LED component,Physics,10
+caffeine structure,Chemistry,2
+produce an educational 3D model of the acetic acid compound,Chemistry,10
+plot a best fit Linear Regression plane through 3D scatter points,ML_and_Math,11
+generate a rotatable 3D structure of the layered graphite sheets,Chemistry,10
+visualize the 3D shape of the C60 fullerene buckyball for exam prep,Chemistry,12
+generate a rotatable 3D model of the triangular optical prism,Physics,10
+render a realistic 3D atom for my physics presentation,Physics,9
+create an interactive 3D PCA projection plot,ML_and_Math,7
+make a labeled 3D diagram of the acetic acid compound,Chemistry,10
+display a colorful 3D mesh of a square pyramid,ML_and_Math,9
+ribosome,Biology,1
+render a detailed brain highlighting hippocampus and cerebellum,Biology,8
+create a colorful CPK model of sulfuric acid H2SO4,Chemistry,9
+sp2 orbital,Chemistry,2
+render a ball and stick model of a glycine amino acid,Chemistry,11
+display impeller vanes inside a cutaway centrifugal pump casing,Mechanical_Engineering,9
+produce a teaching diagram of an insulin protein in 3D,Biology,10
+visualize the mechanical design of the automotive disc brake,Mechanical_Engineering,9
+produce an engineering drawing style 3D model of a bevel gear,Mechanical_Engineering,11
+generate a rotatable CAD assembly of a three jaw lathe chuck,Mechanical_Engineering,11
+how long should I bake a vanilla sponge cake,Out_Of_Scope,9
+let me examine the engine valve camshaft from every angle,Mechanical_Engineering,10
+generate a rotatable 3D plot of the gradient descent loss landscape,ML_and_Math,11
+lab distillation,Chemistry,2
+cluster centroids,ML_and_Math,2
+atom,Physics,1
+render an exploded 3D view of the volute centrifugal pump,Mechanical_Engineering,10
+visualize how PCA rotates coordinate axes along maximum data variance,ML_and_Math,10
+visualize an orange basketball in 3D just to see how it looks,Out_Of_Scope,12
+create an interactive 3D insulin protein,Biology,6
+display counterweights and crankpins on a four cylinder crankshaft,Mechanical_Engineering,9
+display robotic arm assembly with labeled components,Mechanical_Engineering,7
+build a cute 3D glazed donut with colorful sprinkles,Out_Of_Scope,9
+visualize myelin sheath nodes along a motor neuron in 3D,Biology,10
+create a 3D cutaway of a silicon solar cell module,Physics,10
+display glucose in 3D for chemistry lab,Chemistry,7
+please generate a Batman mask in 3D for fun,Out_Of_Scope,9
+let me examine the self centering lathe chuck from every angle,Mechanical_Engineering,11
+hydrogen chloride,Chemistry,2
+neural network 3D,ML_and_Math,3
+display oxygen binding sites on a hemoglobin tetramer,Biology,8
+display a high detail render of a hibiscus flower,Biology,9
+show animal cell in 3D for viva preparation,Biology,8
+eye 3D,Biology,2
+pokemon ball,Out_Of_Scope,2
+anime sword,Out_Of_Scope,2
+help me study the geometry of the D-glucose molecule in 3D,Chemistry,11
+vernier scale,Mechanical_Engineering,2
+epicyclic gear,Mechanical_Engineering,2
+carbon resistor,Physics,2
+I need a clear 3D view of the SVM separating hyperplane,ML_and_Math,11
+methane molecule,Chemistry,2
+visualize the molecular shapes of carbon dioxide and ammonia,Chemistry,9
+how does a right circular cylinder look in three dimensions,ML_and_Math,10
+draw a street skateboard in 3D right now,Out_Of_Scope,8
+display a pair of casual blue cargo pants in 3D,Out_Of_Scope,10
+visualize the 3D shape of the L-alanine molecule for exam prep,Chemistry,11
+help me inspect the parts of the automotive disc brake in 3D,Mechanical_Engineering,12
+please render a cutaway centrifugal pump for my mechanical seminar,Mechanical_Engineering,10
+digital vernier caliper,Mechanical_Engineering,3
+render a ribosome showing its molecular conformation,Biology,7
+generate a 3D bucket of salted french fries,Out_Of_Scope,8
+glucose molecule,Chemistry,2
+visualize the stationary standing wave in 3D for engineering physics,Physics,10
+how does a gradient descent loss landscape look in three dimensions,ML_and_Math,11
+where can I get a cheap sofa for my rented flat,Out_Of_Scope,11
+can you make a cool 3D model of a ceramic coffee mug,Out_Of_Scope,12
+generate a ribbon view of the human insulin protein,Biology,9
+Bohr atom,Physics,2
+can you display a color coded resistor for my physics lab,Physics,11
+create a 3D magic wand inspired by Harry Potter,Out_Of_Scope,9
+how does a tapered roller bearing operate in three dimensions,Mechanical_Engineering,10
+display glucose in 3D with standard CPK colors,Chemistry,8
+create a 3D shiny red leather cricket ball with seam,Out_Of_Scope,10
+good morning hope you are doing great today,Out_Of_Scope,8
+show a 3D refracting telescope mounted on an equatorial tripod,Physics,10
+human heart,Biology,2
+render a single stranded RNA showing nucleotide bases,Biology,8
+produce a high precision 3D model of a micrometer screw gauge,Mechanical_Engineering,11
+human eye,Biology,2
+skeleton,Biology,1
+show roller bearing in 3D for my machine design lab,Mechanical_Engineering,10
+build an educational 3D pyramid for engineering mathematics,ML_and_Math,8
+ReLU surface,ML_and_Math,2
+Faraday cage,Physics,2
+plot a smooth paraboloid surface with tangent plane at a point,ML_and_Math,11
+make a 3D ribbon diagram of the ribosome complex,Biology,9
+let me inspect the mitochondria from all angles in 3D,Biology,10
+show me a 3D model of an ethanol molecule,Chemistry,9
+visualize the cholesterol steroid in 3D for engineering chemistry,Chemistry,9
+thanks a lot you were super helpful today,Out_Of_Scope,8
+render a square pyramid on XYZ coordinate axes,ML_and_Math,8
+please generate a 3D chemical model of an alanine amino acid,Chemistry,11
+show me a 3D model of a glucose ring,Chemistry,9
+can you make a cool 3D model of a Minecraft house,Out_Of_Scope,11
+show triangular optical prism in 3D for first year physics,Physics,10
+I need a clear 3D view of the geometric pyramid,ML_and_Math,10
+display ATP in 3D for chemistry lab,Chemistry,7
+please generate a 3D render of the semiconductor diode,Physics,9
+how do carbon atoms arrange inside a diamond crystal lattice,Chemistry,10
+what songs should I learn first on acoustic guitar,Out_Of_Scope,9
+help me understand the K-Means clustering result in 3D,ML_and_Math,9
+visualize protons neutrons and orbiting electrons inside a 3D atom,Physics,10
+I need a detailed 3D visualization of the aluminum engine piston,Mechanical_Engineering,11
+help me study the triangular optical prism using a 3D render,Physics,11
+silicon solar panel,Physics,3
+DNA 3D,Biology,2
+LED bulb 3D,Physics,3
+create a fun 3D version of a Batman mask,Out_Of_Scope,9
+phenol ring,Chemistry,2
+yo bro,Out_Of_Scope,2
+K-Means centroids,ML_and_Math,2
+display atomic orbitals in 3D for chemistry lab,Chemistry,8
+render a trendy college backpack with multiple zippers,Out_Of_Scope,8
+display a metallic 3D render of a steel truss bridge,Mechanical_Engineering,10
+visualize the working principle of the heliocentric solar system in 3D,Physics,11
+create an interactive 3D chemistry model of a glucose ring,Chemistry,10
+teddy bear,Out_Of_Scope,2
+show cam lobes opening intake valves along an overhead camshaft,Mechanical_Engineering,10
+show hibiscus flower in 3D for viva preparation,Biology,8
+make a 3D cross section of the plant cell,Biology,9
+visualize the working principle of the light emitting diode in 3D,Physics,11
+create a 3D pair of red party high heels,Out_Of_Scope,9
+which acoustic guitar is best for complete beginners,Out_Of_Scope,8
+show piston rod seals and fluid ports in a hydraulic cylinder,Mechanical_Engineering,11
+atomic nucleus,Physics,2
+show copper wire coils wrapped around an iron core electromagnet,Physics,10
+show a Naruto figurine in 3D for my personal wallpaper,Out_Of_Scope,10
+generate a detailed T4 bacteriophage with capsid tail and fibers,Biology,10
+skull 3D,Biology,2
+draw a sinusoidal wave with wireframe and shaded faces,ML_and_Math,9
+produce a high precision 3D model of a three-blade wind turbine,Mechanical_Engineering,11
+can you display an elliptic paraboloid for my math assignment,ML_and_Math,10
+draw an RGB gaming chair in 3D right now,Out_Of_Scope,9
+show me a 3D model of a mass spring oscillator,Physics,10
+nike sneakers,Out_Of_Scope,2
+let me rotate and inspect the Logistic Regression sigmoid curve in 3D,ML_and_Math,12
+compare learning rate steps on a 3D gradient descent surface,ML_and_Math,10
+visualize the 3D shape of the ethanol molecule for exam prep,Chemistry,11
+please generate a clean CAD model of the self centering lathe chuck,Mechanical_Engineering,12
+render a right circular cone on XYZ coordinate axes,ML_and_Math,9
+wind turbine blades,Mechanical_Engineering,3
+batman,Out_Of_Scope,1
+produce a smooth 3D surface for the geometric pyramid,ML_and_Math,9
+please generate a clean 3D structure of the enzyme active site,Biology,11
+3D regression plane,ML_and_Math,3
+skeleton 3D,Biology,2
+please generate a clean 3D structure of the human antibody,Biology,10
+show hemoglobin in 3D for viva preparation,Biology,7
+can you display an insulin protein for my assignment,Biology,9
+convex loss surface,ML_and_Math,3
+make a labeled 3D diagram of the dopamine neurotransmitter,Chemistry,9
+give me a 3D engineering model of a bolted flange coupling,Mechanical_Engineering,11
+help me study the inclined plane physics setup using a 3D render,Physics,12
+f orbitals,Chemistry,2
+give me a 3D engineering model of a multi-cylinder crankshaft,Mechanical_Engineering,10
+unit sphere,ML_and_Math,2
+display a shiny electric guitar in sunburst rock colors,Out_Of_Scope,9
+VSEPR geometries,Chemistry,2
+kidney 3D,Biology,2
+show a leather football in 3D for my personal wallpaper,Out_Of_Scope,10
+visualize the internal organelles of the synapse in 3D,Biology,9
+show me a 3D visualization of a right circular cone,ML_and_Math,10
+outside micrometer,Mechanical_Engineering,2
+overhead camshaft,Mechanical_Engineering,2
+display heat exchanger assembly with labeled components,Mechanical_Engineering,7
+fortnite skin,Out_Of_Scope,2
+display a high detail render of a human brain,Biology,9
+magnetic dipole,Physics,2
+help me inspect the parts of the industrial robotic arm in 3D,Mechanical_Engineering,12
+bowman capsule,Biology,2
+create a 3D worm gear mechanism showing high torque reduction,Mechanical_Engineering,10
+geodesic sphere,ML_and_Math,2
+produce an educational 3D model of the L-alanine molecule,Chemistry,9
+eigenvalue vectors,ML_and_Math,2
+display a colorful 3D mesh of a sphere with latitude lines,ML_and_Math,11
+create a 3D space filling model of dopamine,Chemistry,8
+render an exploded 3D view of the piston connecting rod,Mechanical_Engineering,10
+show the optical ray path inside a refracting telescope in 3D,Physics,11
+ethanol,Chemistry,1
+show me a 3D model of an animal cell,Biology,9
+visualize the knee joint in 3D for my biology class,Biology,10
+build a classroom 3D setup of the inclined plane physics setup,Physics,11
+how does an acetic acid molecule look in three dimensions,Chemistry,10
+finned heat exchanger,Mechanical_Engineering,3
+buckyball,Chemistry,1
+D-glucose,Chemistry,1
+fixed pulley,Physics,2
+visualize light refraction angles inside a glass triangular prism,Physics,9
+Cartesian axes,ML_and_Math,2
+I need a detailed 3D visualization of the DC electric motor,Physics,11
+I need a detailed 3D visualization of the laminated step-up transformer,Physics,11
+electromagnet 3D,Physics,2
+give me an educational 3D view of a solar system,Physics,10
+give me an educational 3D model of human lungs,Biology,9
+aspirin 3D,Chemistry,2
+visualize the curved spacetime gravity well in 3D for engineering physics,Physics,11
+cuboid,ML_and_Math,1
+solar system,Physics,2
+show the bent geometry and lone pairs of water H2O,Chemistry,10
+illustrate the Logistic Regression sigmoid curve in 3D for machine learning lab,ML_and_Math,12
+visualize a massive planet bending a 3D spacetime curvature grid,Physics,10
+visualize the 3D shape of the glycine molecule for exam prep,Chemistry,11
+I want a realistic 3D render of a Spiderman statue,Out_Of_Scope,10
+office chair,Out_Of_Scope,2
+display methane in 3D for chemistry lab,Chemistry,7
+what are some good budget hoodies for winter wear,Out_Of_Scope,9
+produce a smooth 3D surface for the Logistic Regression sigmoid curve,ML_and_Math,11
+Pratt truss,Mechanical_Engineering,2
+show human heart in 3D for viva preparation,Biology,8
+generate a rotatable 3D view of the flower reproductive parts,Biology,10
+display a colorful 3D prism splitting light into seven wavelengths,Physics,10
+generate a complete chemistry lab distillation apparatus in 3D,Chemistry,9
+show me a 3D model of a methanol molecule,Chemistry,9
+mitochondrion,Biology,1
+please render a clean 3D SVM hyperplane,ML_and_Math,7
+VSEPR geometry,Chemistry,2
+show me a 3D model of a human spine,Biology,9
+jet engine 3D,Mechanical_Engineering,3
+produce a neat 3D illustration of a color coded resistor,Physics,10
+render all eight planets orbiting the sun in our solar system,Physics,11
+how does a three-blade wind turbine operate in three dimensions,Mechanical_Engineering,10
+display a clean 3D physics model of a color coded resistor,Physics,11
+spine,Biology,1
+create an interactive 3D chemistry model of a methane CH4 molecule,Chemistry,11
+create an interactive 3D human skull,Biology,6
+generate a rotatable 3D view of the insulin protein,Biology,9
+I need a detailed 3D visualization of the mechanical universal joint,Mechanical_Engineering,11
+show solar cell in 3D for first year physics,Physics,9
+illustrate the layered graphite sheets for first year chemistry revision,Chemistry,10
+please generate a 3D render of the rotating AC generator,Physics,10
+please visualize a simple pendulum swinging with force vectors,Physics,9
+centrifugal pump,Mechanical_Engineering,2
+I want a realistic 3D render of a rolling travel suitcase,Out_Of_Scope,11
+show cooling fins and fluid channels inside a heat exchanger,Mechanical_Engineering,10
+ethanol 3D,Chemistry,2
+I want a realistic 3D render of a pair of cool sunglasses,Out_Of_Scope,12
+build a classroom 3D model of the knee joint,Biology,9
+flower anatomy,Biology,2
+geometric torus,ML_and_Math,2
+render a ball and stick model of a water H2O molecule,Chemistry,11
+AC generator,Physics,2
+cheese burger,Out_Of_Scope,2
+helical gear,Mechanical_Engineering,2
+show space filling and wireframe views of a water molecule,Chemistry,10
+generate a rotatable 3D structure of the glycine molecule,Chemistry,9
+display a tall wooden bookshelf filled with colorful novels,Out_Of_Scope,9
+visualize angled teeth on a pair of steel helical gears,Mechanical_Engineering,10
+make a 3D model of a spicy paneer burger,Out_Of_Scope,9
+display a 3D model of SARS-CoV-2 spike glycoprotein,Biology,8
+show ACL and meniscus cartilage inside a human knee joint,Biology,10
+make a labeled 3D diagram of the hyperbolic paraboloid,ML_and_Math,9
+minecraft,Out_Of_Scope,1
+create an interactive 3D Logistic Regression sigmoid plot,ML_and_Math,8
+build a stylish 3D electric guitar for my game project,Out_Of_Scope,10
+cell nucleus,Biology,2
+show pulley system in 3D for first year physics,Physics,9
+make a labeled 3D diagram of the PCA dimensionality reduction,ML_and_Math,10
+show me a 3D model of a human ear,Biology,9
+please generate a black streetwear hoodie in 3D for fun,Out_Of_Scope,10
+electromagnet,Physics,1
+create an interactive 3D leaf cross section,Biology,7
+show a Minecraft house in 3D for my personal wallpaper,Out_Of_Scope,10
+generate a rotatable 3D plot of the KNN neighborhood region,ML_and_Math,10
+show cone in 3D for first year B.Tech,ML_and_Math,8
+display how a concave lens diverges incoming parallel light beams,Physics,10
+hoodie,Out_Of_Scope,1
+show me a 3D CAD model of an engine piston,Mechanical_Engineering,10
+display NaCl crystal lattice in 3D for chemistry lab,Chemistry,9
+visualize the KNN neighborhood region in 3D space,ML_and_Math,8
+please generate a 3D chemical model of a methane CH4 molecule,Chemistry,11
+display disc brake assembly with labeled components,Mechanical_Engineering,7
+bevel gear,Mechanical_Engineering,2
+illustrate the geometric sphere in 3D for solid geometry,ML_and_Math,9
+render a ball and stick model of a methane CH4 molecule,Chemistry,11
+render a Minecraft house with neon lighting in 3D,Out_Of_Scope,9
+can you show the sucrose molecule in 3D for my assignment,Chemistry,11
+suggest some chill lofi songs for late night coding,Out_Of_Scope,9
+Pelton turbine,Mechanical_Engineering,2
+can you display a sphere with latitude lines for my math assignment,ML_and_Math,12
+glucose,Chemistry,1
+concave lens,Physics,2
+let me inspect the flower reproductive parts from all angles in 3D,Biology,12
+let me inspect the human skeleton from all angles in 3D,Biology,11
+make a cutaway mechanical diagram of the industrial heat exchanger,Mechanical_Engineering,10
+display a clean 3D physics model of a standing wave,Physics,10
+I need a detailed 3D visualization of the cylindrical roller bearing,Mechanical_Engineering,11
+can you show standard VSEPR geometries in 3D for my assignment,Chemistry,11
+give me an educational 3D view of spacetime curvature,Physics,9
+can you display a unit cube for my math assignment,ML_and_Math,10
+show sphere in 3D for first year B.Tech,ML_and_Math,8
+display a colorful 3D mesh of a PCA projection,ML_and_Math,9
+visualize a festive box of gulab jamun sweets,Out_Of_Scope,8
+display wind turbine assembly with labeled components,Mechanical_Engineering,7
+let me inspect the block and tackle pulley system from multiple angles,Physics,12
+can you display a shell and tube heat exchanger for engineering drawing,Mechanical_Engineering,12
+create a modern sliding door wardrobe for bedroom decor,Out_Of_Scope,9
+I want a realistic 3D render of a pepperoni pizza,Out_Of_Scope,10
+help me decide between pepperoni pizza and cheese burger,Out_Of_Scope,9
+can I rotate a 3D human brain to study the frontal lobe,Biology,12
+local minima,ML_and_Math,2
+render a DC electric motor showing magnetic field lines,Physics,9
+I want a realistic 3D render of a Minecraft house,Out_Of_Scope,10
+visualize the synapse in 3D for my biology class,Biology,9
+bye bye,Out_Of_Scope,2
+what is the current gold price in Pune today,Out_Of_Scope,9
+how does a plant cell look in three dimensions,Biology,9
+let me rotate the benzene C6H6 ring in 3D space,Chemistry,10
+visualize the internal organs of the human lungs in 3D,Biology,10
+how does a solar system work visually in 3D,Physics,9
+produce a teaching diagram of a chloroplast in 3D,Biology,9
+synapse,Biology,1
+build a classroom 3D model of the human liver,Biology,9
+show internal rollers and raceway of a cylindrical roller bearing,Mechanical_Engineering,10
+Rutherford atom,Physics,2
+show me a 3D model of a neuron,Biology,8
+display engine piston assembly with labeled components,Mechanical_Engineering,7
+produce an educational 3D model of the ethanol molecule,Chemistry,9
+build a workshop 3D model of the engine valve camshaft,Mechanical_Engineering,10
+create a 3D layered chocolate birthday cake with candles,Out_Of_Scope,9
+display a high detail render of a DNA double helix,Biology,10
+generate a realistic willow cricket bat with rubber grip,Out_Of_Scope,9
+let me rotate the hydrochloric acid molecule in 3D space,Chemistry,10
+pyramid,ML_and_Math,1
+gradient vector 3D,ML_and_Math,3
+convex lens,Physics,2
+whats up bro did you watch the match yesterday,Out_Of_Scope,9
+K-Means clustering,ML_and_Math,2
+show orthogonal eigenvectors as arrows in a PCA 3D plot,ML_and_Math,10
+prism dispersion,Physics,2
+give me a clear 3D render of the tetrahedral diamond lattice,Chemistry,11
+produce a neat 3D illustration of a mass spring oscillator,Physics,10
+display a 3D block and tackle pulley system lifting a weight,Physics,11
+how does a Bohr atomic structure work visually in 3D,Physics,10
+create an interactive 3D simple pendulum demonstration,Physics,7
+build a stylish 3D blue umbrella for my game project,Out_Of_Scope,10
+worm gear set,Mechanical_Engineering,3
+visualize the L-alanine molecule in 3D for engineering chemistry,Chemistry,9
+turbofan jet engine,Mechanical_Engineering,3
+valorant knife,Out_Of_Scope,2
+how does atomic orbitals look in three dimensions,Chemistry,8
+show me a 3D model of a sucrose disaccharide,Chemistry,9
+please generate a clean CAD model of the engine valve camshaft,Mechanical_Engineering,11
+produce a teaching diagram of a human heart in 3D,Biology,10
+visualize the angled helical gear in 3D for mechanical engineering,Mechanical_Engineering,10
+create an interactive 3D jet engine CAD model,Mechanical_Engineering,8
+build a classroom 3D setup of the NPN semiconductor transistor,Physics,10
+render a steel Warren truss bridge showing triangular load members,Mechanical_Engineering,10
+burger,Out_Of_Scope,1
+help me study the stationary standing wave using a 3D render,Physics,11
+coil suspension,Mechanical_Engineering,2
+display rack and pinion assembly with labeled components,Mechanical_Engineering,8
+render a vertical mass spring oscillator demonstrating simple harmonic motion,Physics,10
+ear cochlea,Biology,2
+mass spring,Physics,2
+plate heat exchanger,Mechanical_Engineering,3
+can you translate happy birthday into Japanese for me,Out_Of_Scope,9
+I want a realistic 3D render of a rock electric guitar,Out_Of_Scope,11
+display cholesterol in 3D for chemistry lab,Chemistry,7
+display a spherical KNN 3D neighborhood around a query data point,ML_and_Math,11
+visualize nodes and antinodes on a vibrating 3D standing wave,Physics,10
+cam lobe,Mechanical_Engineering,2
+rectangular prism,ML_and_Math,2
+render a cute brown plush teddy bear holding a heart,Out_Of_Scope,10
+can you show the benzene C6H6 ring in 3D for my assignment,Chemistry,12
+help me study the collagen fiber using a 3D model,Biology,10
+I need a detailed 3D visualization of the human skeleton,Biology,10
+give me an educational 3D view of an AC generator,Physics,10
+can you display a right circular cylinder for my math assignment,ML_and_Math,11
+piston conrod,Mechanical_Engineering,2
+help me inspect the parts of the single plate clutch in 3D,Mechanical_Engineering,12
+leather sofa,Out_Of_Scope,2
+please render the chemical structure of aspirin for lab notes,Chemistry,10
+create an interactive 3D refracting telescope demonstration,Physics,7
+make a cutaway mechanical diagram of the automotive disc brake,Mechanical_Engineering,10
+visualize the working principle of the curved spacetime gravity well in 3D,Physics,12
+show the synaptic vesicles fusing at a neural synapse,Biology,9
+visualize the geometric torus in 3D space,ML_and_Math,7
+render a convex lens with light rays clearly shown,Physics,9
+create an interactive 3D inclined plane demonstration,Physics,7
+engine piston,Mechanical_Engineering,2
+Pelton wheel,Mechanical_Engineering,2
+how does a PN junction diode work visually in 3D,Physics,10
+display a colorful 3D mesh of a gradient descent loss landscape,ML_and_Math,11
+render a human ear with clearly labeled anatomical parts,Biology,9
+generate a 3D action figure of Spiderman swinging on webs,Out_Of_Scope,10
+visualize the human heart in 3D for my biology class,Biology,10
+show a Y shaped IgG antibody binding to an antigen,Biology,10
+caffeine 3D,Chemistry,2
+render a 3D sine wave surface with height color gradient,ML_and_Math,10
+tell me the best street momos stall in Delhi,Out_Of_Scope,9
+show me a classic black and white leather football,Out_Of_Scope,9
+render a detailed engine piston with compression rings and wrist pin,Mechanical_Engineering,11
+make a 3D tennis racket with strings and yellow ball,Out_Of_Scope,10
+create a cutaway 3D compound microscope showing objective and eyepiece lenses,Physics,11
+generate a rotatable 3D model of the human liver and gallbladder,Biology,11
+double cone,ML_and_Math,2
+visualize the tetrahedral diamond lattice in 3D for engineering chemistry,Chemistry,10
+bronchial tree,Biology,2
+cone 3D,ML_and_Math,2
+bevel gear 3D,Mechanical_Engineering,3
+display a cute 3D model of an RGB gaming chair,Out_Of_Scope,10
+visualize the chloroplast in 3D for my biology class,Biology,9
+visualize hydrogen bonding between multiple water molecules in 3D,Chemistry,9
+CH3COOH,Chemistry,1
+liver,Biology,1
+can you display a six axis robotic arm for engineering drawing,Mechanical_Engineering,11
+generate a cubic unit cell of an NaCl ionic crystal,Chemistry,10
+visualize the mechanical design of the mechanical universal joint,Mechanical_Engineering,9
+render a triangular optical prism with light rays clearly shown,Physics,10
+keychain,Out_Of_Scope,1
+show me stylish black aviator sunglasses with reflective lenses,Out_Of_Scope,9
+study lamp,Out_Of_Scope,2
+make a labeled 3D diagram of the helical solenoid coil,Physics,10
+produce a smooth 3D surface for the hyperbolic paraboloid,ML_and_Math,9
+please generate a red party dress in 3D for fun,Out_Of_Scope,10
+help me study the geometry of the acetic acid compound in 3D,Chemistry,12
+lung alveoli,Biology,2
+mesophyll layer,Biology,2
+help me inspect the parts of the hydraulic Pelton wheel in 3D,Mechanical_Engineering,12
+generate a cutaway animal cell displaying nucleus and golgi body,Biology,10
+cholesterol,Chemistry,1
+how does a square pyramid look in three dimensions,ML_and_Math,9
+normal distribution 3D,ML_and_Math,3
+show me a 3D visualization of a sinusoidal wave,ML_and_Math,9
+generate a rotatable 3D view of the leaf cross section,Biology,10
+show me a 3D model of a hemoglobin protein,Biology,9
+CO2 molecule,Chemistry,2
+give me an educational 3D view of a bar magnet,Physics,10
+kidney,Biology,1
+can you display a Logistic Regression sigmoid for my AI assignment,ML_and_Math,11
+trophy cup,Out_Of_Scope,2
+micrometer screw gauge,Mechanical_Engineering,3
+show a non-linear RBF kernel mapping data to an SVM hyperplane,ML_and_Math,11
+right circular cone,ML_and_Math,3
+make a cutaway mechanical diagram of the cylindrical roller bearing,Mechanical_Engineering,10
+heat exchanger,Mechanical_Engineering,2
+show me a 3D model of a cheesy pepperoni pizza,Out_Of_Scope,10
+visualize the D-glucose molecule in 3D for engineering chemistry,Chemistry,9
+show Pelton wheel in 3D for my machine design lab,Mechanical_Engineering,10
+please render a clean 3D PCA projection,ML_and_Math,7
+show me a 3D model of a plant cell,Biology,9
+visualize the three phosphate groups attached to an ATP molecule,Chemistry,10
+I need a 3D visualization of the layered graphite sheets,Chemistry,10
+p orbitals,Chemistry,2
+let me examine the piston connecting rod from every angle,Mechanical_Engineering,10
+visualize forward bias current flow through a PN junction diode,Physics,10
+render a fluffy teddy bear with neon lighting in 3D,Out_Of_Scope,10
+please generate a 3D render of the light emitting diode,Physics,10
+surface integral,ML_and_Math,2
+let me inspect the bar magnet with field lines from multiple angles,Physics,12
+can you display a helical gear for engineering drawing,Mechanical_Engineering,9
+table salt crystal,Chemistry,3
+display the carboxyl group in an acetic acid molecule,Chemistry,9
+create an interactive 3D antibody,Biology,5
+display four-stroke IC engine assembly with labeled components,Mechanical_Engineering,8
+make a 3D cutaway diagram of the human skeleton,Biology,9
+logistic surface,ML_and_Math,2
+let me rotate and inspect the geometric cone in 3D,ML_and_Math,10
+give me an educational 3D model of a kidney nephron,Biology,10
+momos,Out_Of_Scope,1
+70S ribosome,Biology,2
+oblique cylinder,ML_and_Math,2
+wave mesh 3D,ML_and_Math,3
+spur gear,Mechanical_Engineering,2
+make a labeled 3D diagram of the semiconductor diode,Physics,9
+inner planets,Physics,2
+vertebral column,Biology,2
+please generate an anime sword in 3D for fun,Out_Of_Scope,9
+render a neuron with clearly labeled cellular parts,Biology,8
+methanol molecule,Chemistry,2
+brain lobes,Biology,2
+show me a 3D anime figurine of Sasuke Uchiha,Out_Of_Scope,9
+alarm clock,Out_Of_Scope,2
+build a classroom 3D setup of the biconvex converging lens,Physics,10
+I need a 3D DC electric motor for my engineering physics viva,Physics,12
+visualize a 3D bivariate Gaussian normal distribution bell surface,ML_and_Math,9
+samosa,Out_Of_Scope,1
+build an educational 3D model of the trigonometric sine wave,ML_and_Math,10
+how does a human ear look in three dimensions,Biology,9
+make a cutaway mechanical diagram of the mechanical universal joint,Mechanical_Engineering,10
+show pyramid in 3D for first year B.Tech,ML_and_Math,8
+build a classroom 3D setup of the iron core electromagnet,Physics,10
+disc brake,Mechanical_Engineering,2
+helical curve 3D,ML_and_Math,3
+display a 3D Pikachu figurine waving happily,Out_Of_Scope,7
+differential gearbox,Mechanical_Engineering,2
+lysosome,Biology,1
+show me a 3D model of an HCl molecule,Chemistry,9
+render a color coded resistor with clearly labeled electronic parts,Physics,10
+convex lens 3D,Physics,3
+how does a three jaw lathe chuck operate in three dimensions,Mechanical_Engineering,11
+how does a six axis robotic arm operate in three dimensions,Mechanical_Engineering,11
+can you show an exploded view of a single plate clutch,Mechanical_Engineering,11
+Young double slit,Physics,3
+help me inspect the parts of the steel ball bearing in 3D,Mechanical_Engineering,12
+visualize the folded chains of the enzyme active site in 3D,Biology,11
+which pizza toppings taste best with extra mozzarella cheese,Out_Of_Scope,9
+visualize a crispy golden masala dosa on a banana leaf,Out_Of_Scope,10
+can you roast my friend who always skips morning lectures,Out_Of_Scope,10
+centrifugal pump 3D,Mechanical_Engineering,3
+make a vintage twin bell bedside alarm clock in 3D,Out_Of_Scope,10
+generate a rotatable CAD assembly of a shell and tube heat exchanger,Mechanical_Engineering,12
+benzene,Chemistry,1
+make a labeled 3D diagram of the gradient descent loss landscape,ML_and_Math,11
+conic sections 3D,ML_and_Math,3
+please render a clean 3D K-Means clustering,ML_and_Math,7
+sucrose,Chemistry,1
+I need a detailed 3D visualization of the NPN semiconductor transistor,Physics,11
+produce an educational 3D model of the caffeine compound,Chemistry,9
+build a stylish 3D chocolate cake for my game project,Out_Of_Scope,10
+show paraboloid in 3D for first year B.Tech,ML_and_Math,8
+please generate a chocolate cake in 3D for fun,Out_Of_Scope,9
+let me rotate standard VSEPR geometries in 3D space,Chemistry,9
+how does a step-up transformer work visually in 3D,Physics,9
+display a 3D waffle cone with strawberry ice cream,Out_Of_Scope,9
+dodecahedron,ML_and_Math,1
+visualize the geometric cube in 3D space,ML_and_Math,7
+flywheel,Mechanical_Engineering,1
+Klein bottle,ML_and_Math,2
+visualize layered carbon atoms inside graphite sheets in 3D,Chemistry,9
+show clutch plate in 3D for my machine design lab,Mechanical_Engineering,10
+retina layers,Biology,2
+endoplasmic reticulum,Biology,2
+produce an educational 3D render of a T4 bacteriophage virus,Biology,10
+I need a 3D visualization of the L-alanine molecule,Chemistry,9
+linear rack gear,Mechanical_Engineering,3
+help me inspect the spinal cord running through human vertebrae,Biology,10
+how does a standing wave work visually in 3D,Physics,9
+create an interactive 3D planetary gear train CAD model,Mechanical_Engineering,9
+can you make a cool 3D model of a wooden cricket bat,Out_Of_Scope,12
+brain 3D,Biology,2
+cyclohexane chair,Chemistry,2
+flower parts,Biology,2
+show me a 3D CAD model of a ventilated disc brake,Mechanical_Engineering,11
+van de graaff,Physics,3
+help me inspect the parts of the cylindrical roller bearing in 3D,Mechanical_Engineering,12
+create an interactive 3D spring oscillator demonstration,Physics,7
+can you write a casual excuse email for skipping practice,Out_Of_Scope,10
+deep groove bearing,Mechanical_Engineering,3
+render the glycosidic linkage in a 3D sucrose molecule,Chemistry,9
+render an exploded 3D view of the hydraulic Pelton wheel,Mechanical_Engineering,10
+make a minimalist Scandinavian coffee table in 3D,Out_Of_Scope,8
+render an LED component with clearly labeled electronic parts,Physics,9
+make a labeled 3D diagram of the KNN neighborhood region,ML_and_Math,10
+build a 3D physics demonstration of a spring oscillator with weight,Physics,11
+display a cute 3D model of a pepperoni pizza,Out_Of_Scope,9
+support vectors,ML_and_Math,2
+coffee table,Out_Of_Scope,2
+show the ball and stick 3D structure of caffeine,Chemistry,9
+please generate an RGB gaming chair in 3D for fun,Out_Of_Scope,10
+show me a 3D model of an AC generator,Physics,9
+generate a 3D chair conformation of a glucose molecule,Chemistry,9
+OLS plane,ML_and_Math,2
+show solar panels and dish antenna on an orbiting communication satellite,Physics,11
+hyperboloid,ML_and_Math,1
+help me study the electrolytic capacitor using a 3D render,Physics,10
+produce a smooth 3D surface for the geometric cylinder,ML_and_Math,9
+steel truss bridge,Mechanical_Engineering,3
+show a rolling travel suitcase in 3D for my personal wallpaper,Out_Of_Scope,11
+I need a detailed 3D visualization of the industrial robotic arm,Mechanical_Engineering,11
+display intersecting shafts driven by a 90 degree bevel gear,Mechanical_Engineering,10
+show me a 3D CAD model of a double acting hydraulic cylinder,Mechanical_Engineering,12
+spike protein,Biology,2
+tell me some fun trivia facts about Hollywood superheroes,Out_Of_Scope,9
+can you display a step-up transformer for my physics lab,Physics,10
+build a stylish 3D fluffy teddy bear for my game project,Out_Of_Scope,11
+electromagnet coil,Physics,2
+I need a detailed 3D visualization of the steel ball bearing,Mechanical_Engineering,11
+ear anatomy,Biology,2
+help me study the neuron using a 3D model,Biology,9
+hydraulic piston,Mechanical_Engineering,2
+chloroplast,Biology,1
+clutch assembly,Mechanical_Engineering,2
+show a saddle shaped hyperbolic paraboloid in 3D coordinate space,ML_and_Math,10
+display a clean 3D physics model of an LED component,Physics,10
+show bond angles and atoms in a carbon dioxide molecule,Chemistry,10
+visualize fractional distillation glassware for organic chemistry lab,Chemistry,8
+probability surface,ML_and_Math,2
+display ATP in 3D with standard CPK colors,Chemistry,8
+create a 3D ceramic coffee mug with funny text,Out_Of_Scope,9
+display the chemical bonding of acetic acid in 3D,Chemistry,9
+show internal parts of a light emitting diode for electronics lab,Physics,11
+visualize the animal cell in 3D for my biology class,Biology,10
+show how a bacteriophage attaches to a bacterial cell wall,Biology,10
+show antibody in 3D for viva preparation,Biology,7
+create a 3D ribosome showing large and small subunits,Biology,9
+render a ball and stick model of an ATP molecule,Chemistry,10
+display the 3D atomic arrangement of the layered graphite sheets,Chemistry,10
+generate a rotatable CAD assembly of a four-stroke IC engine,Mechanical_Engineering,10
+make a cutaway mechanical diagram of the self centering lathe chuck,Mechanical_Engineering,11
+plant cell,Biology,2
+graphite,Chemistry,1
+render a realistic 3D Deadpool mask for my desktop wallpaper,Out_Of_Scope,10
+make a labeled 3D diagram of the SVM separating hyperplane,ML_and_Math,10
+saddle point,ML_and_Math,2
+display a 3D cube sliced diagonally into two triangular prisms,ML_and_Math,10
+display a mathematical torus knot wrapped around a 3D torus,ML_and_Math,10
+help me understand octahedral VSEPR geometry using a 3D model,Chemistry,10
+how does a silicon solar cell work visually in 3D,Physics,10
+create an interactive 3D hemoglobin,Biology,5
+ethyl alcohol,Chemistry,2
+display a colorful 3D mesh of a unit cube,ML_and_Math,9
+display forces and tension ropes in a four pulley system,Physics,10
+give me a 3D visual of a square pyramid for exam prep,ML_and_Math,12
+visualize pentagons and hexagons in a C60 fullerene molecule,Chemistry,9
+friction clutch,Mechanical_Engineering,2
+build a classroom 3D setup of the laminated step-up transformer,Physics,10
+visualize four heme subunits inside a 3D hemoglobin protein,Biology,9
+show wind turbine in 3D for my machine design lab,Mechanical_Engineering,10
+hemoglobin 3D,Biology,2
+render a space filling 3D view of the caffeine compound,Chemistry,10
+visualize the volute centrifugal pump in 3D for mechanical engineering,Mechanical_Engineering,10
+how does a K-Means clustering look in three dimensions,ML_and_Math,9
+visualize the 3D shape of the benzene C6H6 ring for exam prep,Chemistry,12
+visualize the steroid backbone of cholesterol in 3D space,Chemistry,9
+I need a clear 3D view of the PCA dimensionality reduction,ML_and_Math,11
+create an interactive 3D chemistry model of an HCl molecule,Chemistry,10
+build an educational 3D plot of the K-Means clustering result,ML_and_Math,10
+can you show the acetic acid compound in 3D for my assignment,Chemistry,12
+collagen,Biology,1
+show spacetime curvature in 3D for first year physics,Physics,9
+build a workshop 3D model of the self centering lathe chuck,Mechanical_Engineering,11
+how do I build a secret underground base in Minecraft,Out_Of_Scope,10
+please generate a 3D chemical model of a carbon dioxide molecule,Chemistry,11
+show me a bright red folding umbrella opened in 3D,Out_Of_Scope,10
+bell curve 3D,ML_and_Math,3
+knee anatomy,Biology,2
+activation surface,ML_and_Math,2
+leaf spring,Mechanical_Engineering,2
+display a high detail render of an RNA strand,Biology,9
+show the trigonal pyramidal shape of an ammonia NH3 molecule,Chemistry,10
+let me rotate and inspect the geometric cylinder in 3D,ML_and_Math,10
+show me a 3D slice of red velvet cake,Out_Of_Scope,9
+generate a clean 3D model of an electrolytic capacitor for electronics,Physics,11
+show binary classification probabilities on a 3D sigmoid surface,ML_and_Math,9
+linear plane 3D,ML_and_Math,3
+namaste,Out_Of_Scope,1
+help me understand the geometric cone in 3D,ML_and_Math,8
+make a 3D ribbon diagram of the insulin protein,Biology,9
+make a labeled 3D diagram of the aspirin compound,Chemistry,9
+wireframe cube,ML_and_Math,2
+see you soon,Out_Of_Scope,3
+please generate a leather football in 3D for fun,Out_Of_Scope,9
+build a clean 3D plant cell for my first year project,Biology,11
+help me study the NPN semiconductor transistor using a 3D render,Physics,11
+four bar linkage,Mechanical_Engineering,3
+display a 3D leaf cross section with stomata and spongy mesophyll,Biology,11
+let me examine the aluminum engine piston from every angle,Mechanical_Engineering,10
+build a flashy neon sports car from GTA in 3D,Out_Of_Scope,10
+3D confusion matrix,ML_and_Math,3
+I need a detailed 3D visualization of the DNA double helix,Biology,11
+visualize the mechanical design of the cutaway four-stroke IC engine,Mechanical_Engineering,10
+create a fun 3D version of an RGB gaming chair,Out_Of_Scope,10
+create a 3D glowing red lightsaber from Star Wars,Out_Of_Scope,9
+please render a clean 3D Logistic Regression sigmoid,ML_and_Math,8
+generate a rotatable CAD assembly of a rack and pinion mechanism,Mechanical_Engineering,11
+illustrate the D-glucose molecule for first year chemistry revision,Chemistry,9
+wall clock,Out_Of_Scope,2
+please generate a 3D chemical model of an aspirin molecule,Chemistry,10
+create an interactive 3D compound microscope demonstration,Physics,7
+help me inspect the parts of the precision vernier caliper in 3D,Mechanical_Engineering,12
+gyroscope,Physics,1
+render a colorful 3D mesh of a trigonometric sine wave,ML_and_Math,10
+help me study the geometry of the H2SO4 molecule in 3D,Chemistry,11
+knuckle joint,Mechanical_Engineering,2
+diamond structure,Chemistry,2
+can you build a 3D optical bench with a convex lens,Physics,11
+I need a clear 3D view of the trigonometric sine wave,ML_and_Math,11
+produce an educational 3D model of the dopamine neurotransmitter,Chemistry,9
+how does a bolted flange coupling operate in three dimensions,Mechanical_Engineering,10
+see you later I am heading to the canteen now,Out_Of_Scope,10
+eukaryotic cell,Biology,2
+produce a high precision 3D model of a ventilated disc brake,Mechanical_Engineering,11
+generate an exploded 3D DC electric motor with commutator and brushes,Physics,11
+diode,Physics,1
+render an exploded 3D view of the self centering lathe chuck,Mechanical_Engineering,11
+PN junction diode,Physics,3
+render an exploded 3D view of the precision vernier caliper,Mechanical_Engineering,10
+display cholesterol in 3D with standard CPK colors,Chemistry,8
+graphite layers,Chemistry,2
+build a classroom 3D setup of the photovoltaic solar cell,Physics,10
+how does a methane CH4 molecule look in three dimensions,Chemistry,10
+visualize an acoustic guitar in 3D just to see how it looks,Out_Of_Scope,12
+build a shopping tote bag with cute cartoon print,Out_Of_Scope,9
+I want a realistic 3D render of a chocolate cake,Out_Of_Scope,10
+visualize the triangulated truss bridge in 3D for mechanical engineering,Mechanical_Engineering,10
+visualize armature coil rotation inside a magnetic field in an AC generator,Physics,12
+insulin,Biology,1
+make a labeled 3D diagram of the tetrahedral diamond lattice,Chemistry,10
+let me examine the outside micrometer screw gauge from every angle,Mechanical_Engineering,11
+illustrate the sucrose molecule for first year chemistry revision,Chemistry,9
+I need a 3D visualization of the dopamine neurotransmitter,Chemistry,9
+illustrate the ammonia molecule for first year chemistry revision,Chemistry,9
+show bar magnet in 3D for first year physics,Physics,9
+render a 3D cylinder solid for engineering mathematics class,ML_and_Math,9
+how does a sulfuric acid molecule look in three dimensions,Chemistry,10
+make a labeled 3D diagram of the geometric cube,ML_and_Math,9
+inclined wedge,Physics,2
+display a colorful 3D mesh of a K-Means clustering,ML_and_Math,9
+I need a 3D visualization of the D-glucose molecule,Chemistry,9
+generate a rotatable 3D model of the stationary standing wave,Physics,10
+spiral bevel gear,Mechanical_Engineering,3
+create a fun 3D version of a red party dress,Out_Of_Scope,10
+let me inspect the insulin protein from all angles in 3D,Biology,11
+show margin width between parallel planes in a 3D SVM,ML_and_Math,10
+single plate clutch,Mechanical_Engineering,3
+pani puri,Out_Of_Scope,2
+curved spacetime,Physics,2
+make a labeled 3D diagram of the compound optical microscope,Physics,10
+cone,ML_and_Math,1
+four-stroke IC engine,Mechanical_Engineering,3
+what time does the college cafeteria close on Sundays,Out_Of_Scope,9
+show micrometer screw gauge in 3D for my machine design lab,Mechanical_Engineering,11
+draw a unit cube with wireframe and shaded faces,ML_and_Math,9
+visualize the mechanical design of the self centering lathe chuck,Mechanical_Engineering,10
+SVM hyperplane,ML_and_Math,2
+polyhedron,ML_and_Math,1
+light emitting diode,Physics,3
+bench vice,Mechanical_Engineering,2
+create a 3D model of ethanol showing the hydroxyl group,Chemistry,10
+show bond angles and atoms in an ATP molecule,Chemistry,9
+deadpool,Out_Of_Scope,1
+help me study the communication satellite using a 3D render,Physics,10
+let me rotate the cholesterol steroid in 3D space,Chemistry,9
+make a 3D bowl of steaming hot veg momos,Out_Of_Scope,9
+make a cutaway mechanical diagram of the forged steel crankshaft,Mechanical_Engineering,10
+build a workshop 3D model of the steel ball bearing,Mechanical_Engineering,10
+can you display a concave lens for my physics lab,Physics,10
+coffee mug,Out_Of_Scope,2
+H2O 3D,Chemistry,2
+show me the molecular shapes of d orbitals in 3D,Chemistry,10
+chai cup,Out_Of_Scope,2
+KNN sphere,ML_and_Math,2
+wave nodes,Physics,2
+render a linear carbon dioxide CO2 molecule with double bonds,Chemistry,10
+compare tetrahedral trigonal planar and octahedral VSEPR geometries,Chemistry,8
+make a 3D model of Goku powering up in anime style,Out_Of_Scope,11
+can you make a cool 3D model of a rolling travel suitcase,Out_Of_Scope,12
+planetary orbits,Physics,2
+render the trimeric coronavirus spike protein with receptor domain,Biology,9
+vector field 3D,ML_and_Math,3
+display hydrochloric acid in 3D for chemistry lab,Chemistry,8
+generate a rotatable 3D model of the biconvex converging lens,Physics,10
+render uniform magnetic field lines inside a long copper solenoid,Physics,10
+render a mathematical torus on XYZ coordinate axes,ML_and_Math,8
+insulin protein,Biology,2
+ripple surface,ML_and_Math,2
+magnetic field lines,Physics,3
+render a 3D knee joint showing femur tibia patella and ligaments,Biology,11
+how does a planetary gear train work visually in 3D,Mechanical_Engineering,10
+produce a high precision 3D model of a three jaw lathe chuck,Mechanical_Engineering,12
+render a ball and stick model of a sulfuric acid molecule,Chemistry,11
+double helical gear,Mechanical_Engineering,3
+display universal joint assembly with labeled components,Mechanical_Engineering,7
+build a stylish 3D Naruto figurine for my game project,Out_Of_Scope,10
+regression plane,ML_and_Math,2
+generate a rotatable 3D solid of the geometric sphere,ML_and_Math,9
+show me a 3D model of a glycine amino acid,Chemistry,10
+show DNA double helix in 3D for viva preparation,Biology,9
+please generate a clean 3D structure of the human kidney,Biology,10
+visualize the mechanical design of the engine valve camshaft,Mechanical_Engineering,9
+needle bearing,Mechanical_Engineering,2
+display a colorful 3D mesh of a Linear Regression plane,ML_and_Math,10
+build a classroom 3D setup of the harmonic spring oscillator,Physics,10
+3D hyperplane,ML_and_Math,2
+render a smooth rotating 3D torus mesh on XYZ axes,ML_and_Math,10
+make a 3D cross section of the chloroplast,Biology,8
+illustrate the acetic acid compound for first year chemistry revision,Chemistry,10
+how does a BJT transistor work visually in 3D,Physics,9
+please generate a clean 3D structure of the plant cell,Biology,10
+build a workshop 3D model of the worm and wheel gear,Mechanical_Engineering,11
+visualize the hemoglobin tetramer in 3D for my biology class,Biology,10
+toroid surface,ML_and_Math,2
+display the 3D atomic arrangement of the sodium chloride crystal lattice,Chemistry,11
+produce an educational 3D model of the sucrose molecule,Chemistry,9
+visualize the working principle of the communication satellite in 3D,Physics,10
+show me a 3D visualization of a right circular cylinder,ML_and_Math,10
+parametric surface,ML_and_Math,2
+let me inspect the harmonic spring oscillator from multiple angles,Physics,10
+display a clean 3D physics model of a step-up transformer,Physics,10
+generate a stylish bedside table lamp with warm glow,Out_Of_Scope,9
+helical gear 3D,Mechanical_Engineering,3
+render an orange textured basketball on a wooden court,Out_Of_Scope,9
+create an interactive 3D cone solid,ML_and_Math,6
+visualize the Logistic Regression sigmoid curve in 3D space,ML_and_Math,9
+visualize four colored clusters with centroids in 3D K-Means clustering,ML_and_Math,10
+show sugar phosphate backbone and hydrogen bonds in DNA,Biology,9
+let me inspect the photovoltaic solar cell from multiple angles,Physics,10
+display a metallic 3D render of a universal joint,Mechanical_Engineering,9
+visualize the 3D shape of the layered graphite sheets for exam prep,Chemistry,12
+draw a modern living room sofa in 3D right now,Out_Of_Scope,10
+can you display a triangular optical prism for my physics lab,Physics,11
+produce a teaching diagram of a human ear in 3D,Biology,10
+buckminsterfullerene,Chemistry,1
+help me inspect the parts of the cutaway jet engine in 3D,Mechanical_Engineering,12
+please generate a clean CAD model of the cutaway four-stroke IC engine,Mechanical_Engineering,12
+help me study the geometry of the sucrose molecule in 3D,Chemistry,11
+generate a 3D Batmobile parked on a city street,Out_Of_Scope,9
+help me understand the geometric sphere in 3D,ML_and_Math,8
+show a Batman mask in 3D for my personal wallpaper,Out_Of_Scope,10
+produce a neat 3D illustration of an atomic nucleus with electrons,Physics,11
+acetic acid 3D,Chemistry,3
+create an interactive 3D human liver,Biology,6
+T4 bacteriophage,Biology,2
+party dress,Out_Of_Scope,2
+triangular prism,Physics,2
+worm gear,Mechanical_Engineering,2
+rock salt crystal,Chemistry,3
+distillation apparatus,Chemistry,2
+give me a 3D engineering model of a friction clutch plate,Mechanical_Engineering,11
+draw a Spiderman statue in 3D right now,Out_Of_Scope,8
+optical prism,Physics,2
+I need a 3D visualization of the aspirin compound,Chemistry,9
+render a Spiderman statue with neon lighting in 3D,Out_Of_Scope,9
+plush bunny,Out_Of_Scope,2
+triangular pyramid,ML_and_Math,2
+build a clean 3D diagram of an HCl molecule,Chemistry,9
+produce a high precision 3D model of a multi-cylinder crankshaft,Mechanical_Engineering,10
+please generate a 3D render of the compound optical microscope,Physics,10
+render a Naruto figurine with neon lighting in 3D,Out_Of_Scope,9
+generate a rotatable 3D model of the curved spacetime gravity well,Physics,11
+semiconductor diode,Physics,2
+I need a clear 3D view of the gradient descent loss landscape,ML_and_Math,12
+create a cozy striped bedroom pillow in 3D,Out_Of_Scope,8
+acoustic guitar,Out_Of_Scope,2
+generate a rotatable 3D solid of the geometric cylinder,ML_and_Math,9
+please visualize a hyperbolic paraboloid saddle for multivariable calculus,ML_and_Math,9
+okay cool,Out_Of_Scope,2
+please generate a 3D render of the stationary standing wave,Physics,10
+render a sphere with latitude lines on XYZ coordinate axes,ML_and_Math,10
+volleyball,Out_Of_Scope,1
+compound microscope,Physics,2
+create a cutaway turbofan jet engine showing compressor and turbine stages,Mechanical_Engineering,11
+cylindrical roller bearing,Mechanical_Engineering,3
+display a 3D vernier caliper measuring an external cylinder diameter,Mechanical_Engineering,10
+produce a smooth 3D surface for the SVM separating hyperplane,ML_and_Math,10
+electrical transformer,Physics,2
+help me pick sunglasses that suit a round face,Out_Of_Scope,9
+generate a CAD model of a forged I-beam connecting rod,Mechanical_Engineering,10
+carbon diamond,Chemistry,2
+visualize a colorful street skateboard with graphic deck,Out_Of_Scope,8
+write a short poem about rainy evenings and hot chai,Out_Of_Scope,10
+diffraction grating,Physics,2
+give me an anatomical cutaway of the human eye in 3D,Biology,11
+generate a rotatable CAD assembly of a tapered roller bearing,Mechanical_Engineering,10
+NPN transistor,Physics,2
+I need a detailed 3D visualization of the human antibody,Biology,10
+create an interactive 3D micrometer screw gauge CAD model,Mechanical_Engineering,9
+make a 3D printed graphic hoodie for my clothing brand,Out_Of_Scope,10
+knee joint,Biology,2
+help me inspect the unit cell of the tetrahedral diamond lattice,Chemistry,11
+show me a 3D visualization of a square pyramid,ML_and_Math,9
+visualize the depletion region inside a PN junction semiconductor diode,Physics,10
+converging lens,Physics,2
+help me study the human ear using a 3D model,Biology,10
+show sun planet and ring gears inside a planetary gear train,Mechanical_Engineering,11
+Wheatstone bridge,Physics,2
+let me inspect the nephron from all angles in 3D,Biology,10
+create an interactive 3D chemistry model of an acetic acid molecule,Chemistry,11
+phage virus,Biology,2
+H2SO4,Chemistry,1
+let me inspect the leaf cross section from all angles in 3D,Biology,12
+icosahedron,ML_and_Math,1
+show quantized electron orbits around a nucleus in the Bohr atomic model,Physics,12
+how does a centrifugal pump operate in three dimensions,Mechanical_Engineering,9
+visualize thimble sleeve anvil and spindle on a micrometer screw gauge,Mechanical_Engineering,11
+please generate a clean CAD model of the horizontal axis wind turbine,Mechanical_Engineering,12
+why does my hostel wifi stop working every evening,Out_Of_Scope,9
+how does a concave lens work visually in 3D,Physics,9
+helical spring physics,Physics,3
+show a Spiderman statue in 3D for my personal wallpaper,Out_Of_Scope,10
+produce a teaching diagram of a human skeleton in 3D,Biology,10
+what should I order for dinner pizza or paneer biryani,Out_Of_Scope,10
+create an interactive 3D chemistry model of an ammonia NH3 molecule,Chemistry,11
+build a stylish 3D RGB gaming chair for my game project,Out_Of_Scope,11
+help me study the geometry of the linear CO2 molecule in 3D,Chemistry,12
+ATP 3D,Chemistry,2
+display ammonia in 3D with standard CPK colors,Chemistry,8
+sulfuric acid 3D,Chemistry,3
+render high dimensional points projected onto three PCA principal components,ML_and_Math,10
+shell tube exchanger,Mechanical_Engineering,3
+show me a 3D CAD model of a worm gear mechanism,Mechanical_Engineering,11
+screw jack,Mechanical_Engineering,2
+microscope 3D,Physics,2
+display a cute 3D model of a hot samosa plate,Out_Of_Scope,10
+contour plot 3D,ML_and_Math,3
+let me inspect the rotating AC generator from multiple angles,Physics,10
+renal cortex,Biology,2
+superman,Out_Of_Scope,1
+let me inspect the triangular optical prism from multiple angles,Physics,10
+how does a human skeleton look in three dimensions,Biology,9
+let me inspect the collagen fiber from all angles in 3D,Biology,11
+build a classroom 3D model of the human eye,Biology,9
+visualize longitude and latitude wireframe rings on a 3D sphere,ML_and_Math,10
+create an interactive 3D solar system showing Saturn rings,Physics,9
+make a labeled 3D diagram of the geometric sphere,ML_and_Math,9
+please generate a clean CAD model of the steel ball bearing,Mechanical_Engineering,11
+build a cool 3D Minecraft castle with stone towers,Out_Of_Scope,9
+show sine wave mesh in 3D for first year B.Tech,ML_and_Math,10
+I need a clear 3D view of the Linear Regression plane,ML_and_Math,11
+cervical vertebrae,Biology,2
+visualize palisade cells and vascular bundle in a leaf cross section,Biology,11
+show hydraulic cylinder in 3D for my machine design lab,Mechanical_Engineering,10
+build an educational 3D model of the geometric pyramid,ML_and_Math,9
+render the five cloverleaf shapes of 3d atomic orbitals,Chemistry,9
+cold coffee,Out_Of_Scope,2
+help me study the biconvex converging lens using a 3D render,Physics,11
+help me study the geometry of the dopamine neurotransmitter in 3D,Chemistry,11
+render a human eye with clearly labeled anatomical parts,Biology,9
+can you display a Bohr atomic structure for my physics lab,Physics,11
+NaCl crystal,Chemistry,2
+create an interactive 3D robotic arm CAD model,Mechanical_Engineering,8
+please generate a 3D chemical model of a glucose ring,Chemistry,10
+visualize the human eye in 3D for my biology class,Biology,10
+show me a 3D model of a C60 buckyball,Chemistry,9
+insulin hexamer,Biology,2
+make a clean ball and stick ethanol molecule for my presentation,Chemistry,11
+show trigonal bipyramidal and square planar VSEPR shapes in 3D,Chemistry,10
+roller bearing,Mechanical_Engineering,2
+best fit plane,ML_and_Math,3
+electric generator,Physics,2
+red umbrella,Out_Of_Scope,2
+build a classroom 3D setup of the bar magnet with field lines,Physics,12
+show me a fluffy white teddy bear toy in 3D,Out_Of_Scope,10
+give me a clear 3D render of the caffeine compound,Chemistry,10
+magnet 3D,Physics,2
+crankshaft 3D,Mechanical_Engineering,2
+make a 3D cutaway diagram of the nephron,Biology,8
+unit cube,ML_and_Math,2
+methane CH4,Chemistry,2
+I just want to pass time before my bus arrives,Out_Of_Scope,10
+display round bottom flask condenser and receiver in distillation setup,Chemistry,10
+visualize the ethanol molecule in 3D for engineering chemistry,Chemistry,9
+create an interactive 3D chemistry model of a water H2O molecule,Chemistry,11
+toluene molecule,Chemistry,2
+create a fun 3D version of a blue folding umbrella,Out_Of_Scope,10
+nitric acid,Chemistry,2
+please render a clean 3D paraboloid,ML_and_Math,6
+display a cute 3D model of a ceramic coffee mug,Out_Of_Scope,10
+plot a 3D linear regression surface predicting output from two features,ML_and_Math,11
+please generate a bowl of chicken biryani in 3D for fun,Out_Of_Scope,11
+robotic arm,Mechanical_Engineering,2
+skeletal system,Biology,2
+display clutch plate assembly with labeled components,Mechanical_Engineering,7
+visualize the water H2O molecule in 3D for engineering chemistry,Chemistry,10
+visualize k-nearest neighbors voting inside a 3D feature space,ML_and_Math,9
+visualize the helical solenoid coil in 3D for engineering physics,Physics,10
+thanks bro,Out_Of_Scope,2
+generate a wooden acoustic guitar with six metal strings,Out_Of_Scope,9
+how are you,Out_Of_Scope,3
+sphere 3D,ML_and_Math,2
+render a smooth S-shaped Logistic Regression sigmoid surface in 3D,ML_and_Math,10
+spinal cord,Biology,2
+give me a 3D engineering model of a stainless steel vernier caliper,Mechanical_Engineering,12
+produce a teaching diagram of a DNA double helix in 3D,Biology,11
+produce a smooth 3D surface for the geometric torus,ML_and_Math,9
+sucrose 3D,Chemistry,2
+plot a Logistic Regression sigmoid with clear axis labels,ML_and_Math,9
+create an interactive 3D cube solid,ML_and_Math,6
+I need a 3D benzene ring for my engineering chemistry assignment,Chemistry,11
+let me inspect the laminated step-up transformer from multiple angles,Physics,10
+create a cutaway NPN transistor showing emitter base and collector regions,Physics,11
+render a DNA double helix showing its molecular conformation,Biology,9
+give me a 3D visual of a PCA projection for exam prep,ML_and_Math,12
+help me study the geometry of the water H2O molecule in 3D,Chemistry,12
+make a labeled 3D diagram of the electrolytic capacitor,Physics,9
+I need a clear 3D view of the geometric torus,ML_and_Math,10
+give me an educational 3D view of a simple pendulum,Physics,10
+show four-stroke IC engine in 3D for my machine design lab,Mechanical_Engineering,11
+sunglasses,Out_Of_Scope,1
+visualize the SVM separating hyperplane in 3D space,ML_and_Math,8
+gravity well,Physics,2
+display a metallic 3D render of a six axis robotic arm,Mechanical_Engineering,11
+help me study the geometry of the caffeine compound in 3D,Chemistry,11
+involute spur gear,Mechanical_Engineering,3
+build a clean 3D diagram of a glycine amino acid,Chemistry,10
+sigmoid surface,ML_and_Math,2
+show ball bearing in 3D for my machine design lab,Mechanical_Engineering,10
+muff coupling,Mechanical_Engineering,2
+are you a human or a smart robot,Out_Of_Scope,8
+build a classroom 3D model of the DNA double helix,Biology,10
+HCl molecule,Chemistry,2
+generate a rotatable 3D view of the human spine,Biology,9
+create an interactive 3D Pelton wheel CAD model,Mechanical_Engineering,8
+give me a quick recipe for spicy chicken biryani,Out_Of_Scope,9
+display acetic acid in 3D for chemistry lab,Chemistry,8
+thylakoid stacks,Biology,2
+visualize the trigonometric sine wave in 3D space,ML_and_Math,8
+create a cute panda keychain charm in 3D,Out_Of_Scope,8
+how does a Linear Regression plane look in three dimensions,ML_and_Math,10
+how does VSEPR molecular shapes look in three dimensions,Chemistry,9
+micrometer,Mechanical_Engineering,1
+magnetic solenoid,Physics,2
+show simple pendulum in 3D for first year physics,Physics,9
+give me an educational 3D model of a hemoglobin protein,Biology,10
+build a classroom 3D setup of the stationary standing wave,Physics,10
+diesel engine CAD,Mechanical_Engineering,3
+show a fluffy teddy bear in 3D for my personal wallpaper,Out_Of_Scope,11
+visualize hexagonal carbon sheets stacked in a graphite crystal,Chemistry,9
+how does a worm gear mechanism operate in three dimensions,Mechanical_Engineering,10
+render a rigid 3D diamond lattice showing covalent carbon bonds,Chemistry,10
+logic gate,Physics,2
+display a KNN neighborhood with five nearest colored points in 3D,ML_and_Math,11
+visualize the conical bevel gear in 3D for mechanical engineering,Mechanical_Engineering,10
+hello,Out_Of_Scope,1
+display crankshaft assembly with labeled components,Mechanical_Engineering,6
+skull,Biology,1
+show gradient descent loss landscape in 3D for first year B.Tech,ML_and_Math,11
+display a clean 3D physics model of an electromagnet,Physics,9
+methane,Chemistry,1
+visualize the quaternary folding of human hemoglobin in 3D,Biology,9
+please generate a clean 3D structure of the ribosome complex,Biology,10
+gta car,Out_Of_Scope,2
+veg biryani,Out_Of_Scope,2
+visualize high velocity water jet hitting buckets on a Pelton wheel,Mechanical_Engineering,11
+dopamine 3D,Chemistry,2
+render an exploded 3D view of the rigid flange shaft coupling,Mechanical_Engineering,11
+can you display a PN junction diode for my physics lab,Physics,11
+create an interactive 3D plant cell,Biology,6
+display a metallic golf club with dimpled golf ball,Out_Of_Scope,9
+build an educational 3D Liebig condenser distillation apparatus,Chemistry,8
+collagen protein,Biology,2
+show me a 3D visualization of a mathematical torus,ML_and_Math,9
+visualize the inclined plane physics setup in 3D for engineering physics,Physics,11
+I need a 3D visualization of the tetrahedral diamond lattice,Chemistry,10
+display a cute 3D model of a black streetwear hoodie,Out_Of_Scope,10
+octahedron,ML_and_Math,1
+generate a rotatable 3D model of the laminated step-up transformer,Physics,10
+show me a 3D model of a lab distillation apparatus,Chemistry,10
+build a workshop 3D model of the volute centrifugal pump,Mechanical_Engineering,10
+make a labeled 3D diagram of the hydrochloric acid molecule,Chemistry,10
+umbrella,Out_Of_Scope,1
+who is the strongest character in the Naruto anime series,Out_Of_Scope,10
+show the difference between convex and concave lenses in 3D,Physics,10
+show me a 3D CAD model of a friction clutch plate,Mechanical_Engineering,11
+display a high detail render of a neural synapse,Biology,9
+let me inspect the semiconductor diode from multiple angles,Physics,9
+show nephron in 3D for viva preparation,Biology,7
+visualize potential and kinetic energy in a swinging simple pendulum,Physics,10
+visualize the bacteriophage virus in 3D for my biology class,Biology,10
+antibody,Biology,1
+help me understand the trigonometric sine wave in 3D,ML_and_Math,9
+straight tooth gear,Mechanical_Engineering,3
+visualize the harmonic spring oscillator in 3D for engineering physics,Physics,10
+sodium chloride lattice,Chemistry,3
+show how K-Means updates cluster centroids in 3D feature space,ML_and_Math,10
+show an RGB gaming chair in 3D for my personal wallpaper,Out_Of_Scope,11
+visualize the folded chains of the human antibody in 3D,Biology,10
+render a protective cricket batting helmet with metal grill,Out_Of_Scope,9
+show me a blocky 3D Minecraft diamond sword and pickaxe,Out_Of_Scope,10
+visualize residual vertical error lines on a 3D Linear Regression plane,ML_and_Math,11
+build an educational 3D plot of the Logistic Regression sigmoid curve,ML_and_Math,11
+help me inspect the parts of the involute spur gear in 3D,Mechanical_Engineering,12
+please generate a GTA sports car in 3D for fun,Out_Of_Scope,10
+hemoglobin,Biology,1
+visualize the working principle of the harmonic spring oscillator in 3D,Physics,11
+ribosome 3D,Biology,2
+good night,Out_Of_Scope,2
+build a clean 3D diagram of an ammonia NH3 molecule,Chemistry,10
+orbital satellite,Physics,2
+generate a rotatable 3D model of the Bohr atom with electron shells,Physics,12
+insulin molecule,Biology,2
+how does human lungs look in three dimensions,Biology,8
+handbag,Out_Of_Scope,1
+display a cross section of the human heart with aorta labeled,Biology,11
+show how signals travel across a neuron axon and dendrites,Biology,10
+show me a 3D CAD model of a tapered roller bearing,Mechanical_Engineering,11
+display a metallic 3D render of a connecting rod,Mechanical_Engineering,9
+please generate a clean CAD model of the hydraulic cylinder actuator,Mechanical_Engineering,11
+how does a DNA double helix look in three dimensions,Biology,10
+render a modern living room sofa with neon lighting in 3D,Out_Of_Scope,11
+hey can you sing a short song for me,Out_Of_Scope,9
+draw an elliptic paraboloid with wireframe and shaded faces,ML_and_Math,9
+alanine 3D,Chemistry,2
+H2SO4 molecule,Chemistry,2
+whats up,Out_Of_Scope,2
+collagen triple helix,Biology,3
+show a wooden block sliding down a friction inclined plane,Physics,10
+softmax landscape,ML_and_Math,2
+visualize a MOSFET transistor gate drain and source terminals in 3D,Physics,11
+give me an educational 3D view of an electromagnet,Physics,9
+create an interactive 3D chemistry model of stacked graphite sheets,Chemistry,10
+give me an educational 3D model of a human skull,Biology,10
+cake,Out_Of_Scope,1
+render an RNA strand showing its molecular conformation,Biology,8
+show me a 3D model of a dopamine molecule,Chemistry,9
+give me a clear 3D render of the benzene C6H6 ring,Chemistry,11
+render dielectric material sandwiched inside a parallel plate capacitor,Physics,9
+display a metallic 3D render of a Pelton wheel turbine,Mechanical_Engineering,10
+coronavirus spike,Biology,2
+how does a caffeine molecule look in three dimensions,Chemistry,9
+hydrochloric acid,Chemistry,2
+lungs,Biology,1
+bowling pin,Out_Of_Scope,2
+please render a clean 3D gradient descent loss landscape,ML_and_Math,9
+please generate a Spiderman statue in 3D for fun,Out_Of_Scope,9
+resistor,Physics,1
+show bond angles and atoms in an acetic acid molecule,Chemistry,10
+build a stylish 3D Spiderman statue for my game project,Out_Of_Scope,10
+tetrahedral VSEPR,Chemistry,2
+cerebellum,Biology,1
+show me the four chambers inside a human heart in 3D,Biology,11
+render a chloroplast with clearly labeled cellular parts,Biology,8
+visualize the 3D shape of the dopamine neurotransmitter for exam prep,Chemistry,11
+render a Batman mask with neon lighting in 3D,Out_Of_Scope,9
+show me a cozy three seater velvet sofa in 3D,Out_Of_Scope,10
+please generate a 3D render of the communication satellite,Physics,9
+torus 3D,ML_and_Math,2
+how does a sinusoidal wave look in three dimensions,ML_and_Math,9
+display a cute 3D model of a modern living room sofa,Out_Of_Scope,11
+show the filtering tubules of a kidney nephron in 3D,Biology,10
+bored right now,Out_Of_Scope,3
+generate a modern carbon fiber hockey stick in 3D,Out_Of_Scope,9
+give me a clear 3D render of the ethanol molecule,Chemistry,10
+benzene ring,Chemistry,2
+help me inspect the parts of the industrial heat exchanger in 3D,Mechanical_Engineering,12
+create a fun 3D version of a wooden cricket bat,Out_Of_Scope,10
+nephron 3D,Biology,2
+visualize the simple pendulum setup in 3D for engineering physics,Physics,10
+show synaptic cleft signal transmission between two adjacent neurons,Biology,9
+connecting rod,Mechanical_Engineering,2
+show crankshaft in 3D for my machine design lab,Mechanical_Engineering,9
+show me a 3D CAD model of a stainless steel vernier caliper,Mechanical_Engineering,12
+I want a realistic 3D render of a blue denim jacket,Out_Of_Scope,11
+visualize the worm and wheel gear in 3D for mechanical engineering,Mechanical_Engineering,11
+cranial bones,Biology,2
+generate a geometric square pyramid with height and slant edges labeled,ML_and_Math,11
+render a space filling 3D view of the aspirin compound,Chemistry,10
+show nearest neighbor distance lines inside a KNN 3D neighborhood,ML_and_Math,10
+flower carpel,Biology,2
+make a 3D ribbon diagram of the coronavirus spike protein,Biology,10
+display brake caliper pads clamping onto a ventilated disc brake,Mechanical_Engineering,10
+build an educational 3D plot of the SVM separating hyperplane,ML_and_Math,10
+frustum cone,ML_and_Math,2
+planetary gear train,Mechanical_Engineering,3
+visualize the lone pair pushing hydrogens down in ammonia,Chemistry,9
+visualize the Bohr atom with electron shells in 3D for engineering physics,Physics,12
+can you display a compound microscope for my physics lab,Physics,10
+how many calories are in a big slice of chocolate cake,Out_Of_Scope,11
+Voronoi 3D,ML_and_Math,2
+display the middle and inner chambers of a human ear,Biology,10
+human spine,Biology,2
+show AC generator in 3D for first year physics,Physics,9
+nephron,Biology,1
+make a labeled 3D diagram of the geometric cylinder,ML_and_Math,9
+create an interactive 3D human heart,Biology,6
+volute pump,Mechanical_Engineering,2
+generate a mathematical torus showing major and minor radius circles,ML_and_Math,10
+pizza,Out_Of_Scope,1
+impulse turbine,Mechanical_Engineering,2
+build a stylish 3D black hoodie for my game project,Out_Of_Scope,10
+camshaft,Mechanical_Engineering,1
+show a street skateboard in 3D for my personal wallpaper,Out_Of_Scope,10
+CO2 linear,Chemistry,2
+display caffeine in 3D for chemistry lab,Chemistry,7
+generate a translucent geometric pyramid with internal altitude line,ML_and_Math,9
+create an interactive 3D cylinder solid,ML_and_Math,6
+make a 3D luxury leather handbag with gold straps,Out_Of_Scope,9
+adenosine triphosphate,Chemistry,2
+donut,Out_Of_Scope,1
+geneva mechanism,Mechanical_Engineering,2
+render a plate of crunchy samosas with green chutney,Out_Of_Scope,9
+right cylinder,ML_and_Math,2
+can you show the bond lengths of methane in 3D,Chemistry,10
+show me a 3D model of a DNA double helix,Biology,10
+let me examine the angled helical gear from every angle,Mechanical_Engineering,10
+create an interactive 3D resistor demonstration,Physics,6
+human skeleton,Biology,2
+show DC electric motor in 3D for first year physics,Physics,10
+render a ball and stick model of an aspirin molecule,Chemistry,10
+wind turbine 3D,Mechanical_Engineering,3
+create a 3D human skull with separated cranial sutures,Biology,9
+please generate a fluffy teddy bear in 3D for fun,Out_Of_Scope,10
+what is your favorite street food in India,Out_Of_Scope,8
+build an educational 3D plot of the KNN neighborhood region,ML_and_Math,10
+can you display a universal joint for engineering drawing,Mechanical_Engineering,9
+Cardan joint,Mechanical_Engineering,2
+display a colorful 3D mesh of an elliptic paraboloid,ML_and_Math,9
+render a ball and stick model of a dopamine molecule,Chemistry,10
+make a labeled 3D diagram of the ethanol molecule,Chemistry,9
+visualize the C60 fullerene buckyball in 3D for engineering chemistry,Chemistry,10
+render the four fused carbon rings of a cholesterol molecule,Chemistry,10
+can you display a current carrying solenoid for my physics lab,Physics,11
+pulley system,Physics,2
+help me understand the hyperbolic paraboloid in 3D,ML_and_Math,8
+help me understand the gradient descent loss landscape in 3D,ML_and_Math,10
+let me inspect the human skull from all angles in 3D,Biology,11
+build a workshop 3D model of the aluminum engine piston,Mechanical_Engineering,10
+k-means,ML_and_Math,1
+help me study the animal cell using a 3D model,Biology,10
+render an exploded 3D view of the forged steel crankshaft,Mechanical_Engineering,10
+create an interactive 3D human ear,Biology,6
+render a smooth 3D sphere with radius vector and equatorial circle,ML_and_Math,11
+display a modern round wall clock for home interior,Out_Of_Scope,9
+visualize the human lungs in 3D for my biology class,Biology,10
+show me a 3D visualization of a PCA projection,ML_and_Math,9
+Michelson interferometer,Physics,2
+plot a 3D K-Means dataset with three distinct spherical clusters,ML_and_Math,10
+make a 3D ribbon diagram of the RNA strand,Biology,9
+build a classroom 3D model of the animal cell,Biology,9
+show internal anode cathode and epoxy dome of a 3D LED,Physics,11
+spiderman,Out_Of_Scope,1
+draw a leather football in 3D right now,Out_Of_Scope,8
+visualize the 3D shape of the cholesterol steroid for exam prep,Chemistry,11
+pillow,Out_Of_Scope,1
+show me a 3D model of human lungs,Biology,8
+cell wall,Biology,2
+display polar covalent bonding in a hydrochloric acid molecule,Chemistry,9
+help me study the geometry of the methanol molecule in 3D,Chemistry,11
+steering rack,Mechanical_Engineering,2
+visualize the electrolytic capacitor in 3D for engineering physics,Physics,9
+generate a rotatable 3D view of the human heart,Biology,9
+I need a detailed 3D visualization of the epicyclic planetary gear train,Mechanical_Engineering,12
+I need a detailed 3D visualization of the curved spacetime gravity well,Physics,12
+let me inspect the curved spacetime gravity well from multiple angles,Physics,11
+photovoltaic cell,Physics,2
+make a 3D ribbon diagram of the bacteriophage virus,Biology,9
+draw a blue denim jacket in 3D right now,Out_Of_Scope,9
+show lock and key binding at an enzyme active site,Biology,10
+show me a 3D CAD model of a centrifugal pump,Mechanical_Engineering,10
+visualize the internal organelles of the neuron in 3D,Biology,9
+explain the ending of the latest Spiderman movie,Out_Of_Scope,8
+can you display a square pyramid for my math assignment,ML_and_Math,10
+build a classroom 3D model of the enzyme active site,Biology,10
+generate a rotatable 3D view of the ribosome complex,Biology,9
+show me a 3D model of an alanine amino acid,Chemistry,10
+I need a 3D visualization of the ethanol molecule,Chemistry,9
+build a 3D model of a sleek leather wrist watch,Out_Of_Scope,10
+lathe chuck,Mechanical_Engineering,2
+pelvic girdle,Biology,2
+please generate a clean 3D structure of the chloroplast,Biology,9
+help me study the geometry of the L-alanine molecule in 3D,Chemistry,11
+display bevel gear assembly with labeled components,Mechanical_Engineering,7
+show dimensionality reduction from a 3D cloud onto a 2D PCA plane,ML_and_Math,12
+camshaft 3D,Mechanical_Engineering,2
+please render a clean 3D cone,ML_and_Math,6
+step-up transformer,Physics,2
+create a geometric torus and sphere comparison in 3D space,ML_and_Math,10
+can you display a right circular cone for my math assignment,ML_and_Math,11
+ball bearing,Mechanical_Engineering,2
+build a classroom 3D setup of the semiconductor diode,Physics,9
+give me a 3D engineering model of an engine piston,Mechanical_Engineering,10
+visualize the working principle of the astronomical refracting telescope in 3D,Physics,11
+I need a detailed 3D visualization of the conical bevel gear,Mechanical_Engineering,11
+create an interactive 3D four-stroke IC engine CAD model,Mechanical_Engineering,9
+render parallel light rays converging at the focus of a convex lens,Physics,12
+help me study the geometry of the ethanol molecule in 3D,Chemistry,11
+PCA,ML_and_Math,1
+make a cutaway mechanical diagram of the cutaway four-stroke IC engine,Mechanical_Engineering,11
+make a labeled 3D diagram of the geometric torus,ML_and_Math,9
+ethyne linear,Chemistry,2
+regular polyhedra,ML_and_Math,2
+display a clean 3D physics model of a parallel plate capacitor,Physics,11
+show me a 3D visualization of an elliptic paraboloid,ML_and_Math,9
+enzyme,Biology,1
+display a kids wooden bunk bed with side ladder,Out_Of_Scope,9
+please generate a clean 3D structure of the human lungs,Biology,10
+display a 3D Bohr atomic model of carbon with two shells,Physics,11
+let me examine the rack and pinion drive from every angle,Mechanical_Engineering,11
+ice cream,Out_Of_Scope,2
+let me rotate and inspect the geometric torus in 3D,ML_and_Math,10
+give me a clear 3D render of the ammonia molecule,Chemistry,10
+CH4 tetrahedral,Chemistry,2
+sine wave surface,ML_and_Math,3
+how does a ribosome look in three dimensions,Biology,8
+fullerene C60,Chemistry,2
+display the stereochemistry of D-glucose in three dimensions,Chemistry,8
+help me pick a cool gamer tag for Valorant,Out_Of_Scope,9
+visualize the human liver in 3D for my biology class,Biology,10
+make a 3D cutaway diagram of the human kidney,Biology,9
+I need a 3D visualization of the water H2O molecule,Chemistry,10
+can you show the adenosine triphosphate molecule in 3D for my assignment,Chemistry,12
+visualize the internal organs of the human heart in 3D,Biology,10
+screw gauge 3D,Mechanical_Engineering,3
+please generate a clean CAD model of the piston connecting rod,Mechanical_Engineering,11
+illustrate the cholesterol steroid for first year chemistry revision,Chemistry,9
+hey there can we just chat for a minute,Out_Of_Scope,9
+produce a teaching diagram of a kidney nephron in 3D,Biology,10
+cardiac anatomy,Biology,2
+human lungs,Biology,2
+generate a rotatable 3D view of the DNA double helix,Biology,10
+render a ball and stick model of an ethanol molecule,Chemistry,10
+generate a rotatable 3D model of the atomic structure,Physics,9
+make a 3D ribbon diagram of the hemoglobin tetramer,Biology,9
+recommend a fun multiplayer mobile game to play with friends,Out_Of_Scope,10
+render a colorful z equals sin x cos y wave surface,ML_and_Math,11
+glycine,Chemistry,1
+make a 3D ribbon diagram of the human antibody,Biology,9
+KNN 3D,ML_and_Math,2
+visualize the hydraulic Pelton wheel in 3D for mechanical engineering,Mechanical_Engineering,10
+paraboloid,ML_and_Math,1
+please generate a modern living room sofa in 3D for fun,Out_Of_Scope,11
+I need a detailed 3D visualization of the nephron,Biology,9
+show magnetic poles and compass needles around a bar magnet,Physics,10
+I need a detailed 3D visualization of the human spine,Biology,10
+do you prefer tea or filter coffee in the morning,Out_Of_Scope,10
+ethanol C2H5OH,Chemistry,2
+how does an AC generator work visually in 3D,Physics,9
+display a metallic 3D render of a double acting hydraulic cylinder,Mechanical_Engineering,11
+please generate a 3D render of the Bohr atom with electron shells,Physics,12
+tapered roller bearing,Mechanical_Engineering,3
+display a metallic 3D render of a stainless steel vernier caliper,Mechanical_Engineering,11
+render a space filling 3D view of the H2SO4 molecule,Chemistry,10
+please render a clean 3D cube,ML_and_Math,6
+cylinder,ML_and_Math,1
+visualize a glass flower vase with fresh red roses,Out_Of_Scope,9
+atomic orbitals,Chemistry,2
+nephron tubule,Biology,2
+display a high detail render of a hemoglobin protein,Biology,9
+show bevel gear in 3D for my machine design lab,Mechanical_Engineering,10
+display a right circular cone showing radius height and apex angle,ML_and_Math,11
+show a black streetwear hoodie in 3D for my personal wallpaper,Out_Of_Scope,11
+display baffles and tube bundle inside a shell and tube heat exchanger,Mechanical_Engineering,12
+visualize the sucrose molecule in 3D for engineering chemistry,Chemistry,9
+display jet engine assembly with labeled components,Mechanical_Engineering,7
+can you display a centrifugal pump for engineering drawing,Mechanical_Engineering,9
+visualize 3D probability lobes of px py and pz atomic orbitals,Chemistry,11
+visualize the internal organelles of the chloroplast in 3D,Biology,9
+give me an educational 3D model of a human kidney,Biology,10
+please generate a 3D render of the block and tackle pulley system,Physics,12
+render an exploded tapered roller bearing for machine design,Mechanical_Engineering,9
+generate a clean CAD render of a helical gear transmission,Mechanical_Engineering,10
+create a fun 3D version of a leather football,Out_Of_Scope,9
+naruto,Out_Of_Scope,1
+how do I make crispy masala dosa at home,Out_Of_Scope,9
+Liebig condenser,Chemistry,2
+render a coronavirus spike protein showing its molecular conformation,Biology,9
+create a 3D wooden cricket stumps set with bails,Out_Of_Scope,9
+build a clean 3D diagram of an ATP molecule,Chemistry,9
+electron orbits,Physics,2
+can you display a K-Means clustering for my AI assignment,ML_and_Math,10
+show me a 3D visualization of a KNN neighborhood sphere,ML_and_Math,10
+I need a detailed 3D visualization of the human skull,Biology,10
+display a sliced human kidney showing cortex medulla and ureter,Biology,10
+parallel plate capacitor,Physics,3
+electron cloud,Physics,2
+I need a 3D visualization of the H2SO4 molecule,Chemistry,9
+glass prism,Physics,2
+octahedral geometry,Chemistry,2
+zoom into the cristae membranes of a 3D mitochondrion,Biology,9
+middle ear,Biology,2
+gradient descent,ML_and_Math,2
+visualize the mechanical design of the steel ball bearing,Mechanical_Engineering,9
+create an interactive 3D disc brake CAD model,Mechanical_Engineering,8
+render a bar magnet showing magnetic field lines,Physics,8
+viral spike,Biology,2
+Monkey saddle,ML_and_Math,2
+cricket bat,Out_Of_Scope,2
+make a labeled 3D diagram of the cholesterol steroid,Chemistry,9
+visualize the folded chains of the ribosome complex in 3D,Biology,10
+show me a 3D model of a step-up transformer,Physics,9
+show me a 3D model of an insulin protein,Biology,9
+give me a 3D engineering model of a three jaw lathe chuck,Mechanical_Engineering,12
+C6H12O6,Chemistry,1
+render a plastic hair dryer with concentrator nozzle,Out_Of_Scope,8
+visualize the precision vernier caliper in 3D for mechanical engineering,Mechanical_Engineering,10
+four-stroke engine,Mechanical_Engineering,2
+generate a rotatable 3D model of the compound optical microscope,Physics,10
+plot a KNN neighborhood sphere with clear axis labels,ML_and_Math,9
+visualize the sodium chloride crystal lattice in 3D for engineering chemistry,Chemistry,11
+show me a 3D model of an acetic acid molecule,Chemistry,10
+visualize rotational to linear motion in a rack and pinion,Mechanical_Engineering,10
+DNA double helix,Biology,3
+create a 3D L-shaped living room sofa with cushions,Out_Of_Scope,9
+let me inspect the hemoglobin tetramer from all angles in 3D,Biology,11
+give me an educational 3D model of a human eye,Biology,10
+friction ramp,Physics,2
+create a fun 3D version of a Naruto figurine,Out_Of_Scope,9
+illustrate the linear CO2 molecule for first year chemistry revision,Chemistry,10
+show bond angles and atoms in a methanol molecule,Chemistry,9
+build a workshop 3D model of the hydraulic Pelton wheel,Mechanical_Engineering,10
+chloroplast 3D,Biology,2
+articulated robot,Mechanical_Engineering,2
+render a K-Means clustering on XYZ coordinate axes,ML_and_Math,8
+visualize the mitochondria in 3D for my biology class,Biology,9
+visualize substrate docking inside a catalytic enzyme in 3D,Biology,9
+can you display a hemoglobin protein for my assignment,Biology,9
+render a right circular cylinder on XYZ coordinate axes,ML_and_Math,9
+please generate a clean 3D structure of the human spine,Biology,10
+visualize gas exchange alveoli inside the human lungs,Biology,8
+bunk bed,Out_Of_Scope,2
+cube 3D,ML_and_Math,2
+render an SVM hyperplane on XYZ coordinate axes,ML_and_Math,8
+show bond angles and atoms in an ammonia NH3 molecule,Chemistry,10
+DC motor,Physics,2
+Pelton buckets,Mechanical_Engineering,2
+show me a 3D model of a parallel plate capacitor,Physics,10
+I want a realistic 3D render of a blue folding umbrella,Out_Of_Scope,11
+which football club has won the most Champions League titles,Out_Of_Scope,10
+RBF kernel 3D,ML_and_Math,3
+display a high detail render of a human skeleton,Biology,9
+satellite,Physics,1
+generate a rotatable 3D model of the inclined plane physics setup,Physics,11
+display a metallic 3D render of a bolted flange coupling,Mechanical_Engineering,10
+build a classroom 3D setup of the atomic structure,Physics,9
+show the double membrane of mitochondria for biology class,Biology,9
+render a space filling 3D view of the ethanol molecule,Chemistry,10
+biryani,Out_Of_Scope,1
+can you show the H2SO4 molecule in 3D for my assignment,Chemistry,11
+can you plot a gradient descent loss landscape for AI class,ML_and_Math,11
+joker mask,Out_Of_Scope,2
+show a ramp with normal force gravity and friction vectors,Physics,10
+glycine amino acid,Chemistry,3
+give me an educational 3D model of a human skeleton,Biology,10
+aviator sunglasses,Out_Of_Scope,2
+cupcake,Out_Of_Scope,1
+please generate a 3D render of the photovoltaic solar cell,Physics,10
+generate a rotatable CAD assembly of a ventilated disc brake,Mechanical_Engineering,10
+show linear regression plane fitting noisy data points in 3D,ML_and_Math,10
+produce a teaching diagram of a neuron in 3D,Biology,9
+pendulum 3D,Physics,2
+build a 3D model of human lungs with trachea and bronchioles,Biology,11
+show alternating sodium and chloride ions in an NaCl crystal lattice,Chemistry,11
+transistor,Physics,1
+show weak van der waals layers between graphite sheets,Chemistry,9
+how does a nephron loop of henle look in 3D,Biology,10
+acetic acid,Chemistry,2
+gulab jamun,Out_Of_Scope,2
+DNA helix,Biology,2
+visualize the enzyme active site in 3D for my biology class,Biology,11
+display internal cristae folds inside a cutaway mitochondria,Biology,8
+let me inspect the DNA double helix from all angles in 3D,Biology,12
+create a fun 3D version of a chocolate cake,Out_Of_Scope,9
+boxing gloves,Out_Of_Scope,2
+6-DOF robotic arm,Mechanical_Engineering,3
+display a colorful 3D mesh of a right circular cone,ML_and_Math,10
+build a workshop 3D model of the cylindrical roller bearing,Mechanical_Engineering,10
+generate a rotatable 3D plot of the Logistic Regression sigmoid curve,ML_and_Math,11
+sneakers,Out_Of_Scope,1
+render a ball and stick model of an HCl molecule,Chemistry,10
+can you plan a three day Goa trip with friends,Out_Of_Scope,10
+produce a high precision 3D model of a centrifugal pump,Mechanical_Engineering,10
+show the internal anatomy of a human eye with optic nerve,Biology,11
+show a pair of white sneakers in 3D for my personal wallpaper,Out_Of_Scope,12
+oscilloscope,Physics,1
+render an exploded 3D view of the cutaway four-stroke IC engine,Mechanical_Engineering,11
+create an interactive 3D Linear Regression plane plot,ML_and_Math,8
+maggi noodles,Out_Of_Scope,2
+generate a rotatable 3D plot of the PCA dimensionality reduction,ML_and_Math,10
+how does a compound microscope work visually in 3D,Physics,9
+build a 3D double bed with soft pillows and blanket,Out_Of_Scope,10
+build a cutaway four-stroke IC engine showing cylinder and spark plug,Mechanical_Engineering,11
+visualize gravitational lensing on a warped spacetime curvature mesh,Physics,9
+build a classroom 3D model of the human spine,Biology,9
+diamond crystal,Chemistry,2
+good morning,Out_Of_Scope,2
+help me study the atomic structure using a 3D render,Physics,10
+DNA,Biology,1
+help me study the human skull using a 3D model,Biology,10
+help me study the geometry of the cholesterol steroid in 3D,Chemistry,11
+visualize an elliptic paraboloid dish in three dimensional Cartesian space,ML_and_Math,10
+carbon dioxide,Chemistry,2
+perfume bottle,Out_Of_Scope,2
+display flange coupling assembly with labeled components,Mechanical_Engineering,7
+help me inspect the parts of the hydraulic cylinder actuator in 3D,Mechanical_Engineering,12
+build a clean 3D diagram of a cholesterol molecule,Chemistry,9
+pyramid 3D,ML_and_Math,2
+visualize the internal organs of the human kidney in 3D,Biology,10
+visualize the linear CO2 molecule in 3D for engineering chemistry,Chemistry,10
+produce a smooth 3D surface for the Linear Regression plane,ML_and_Math,10
+display a cute 3D model of an orange basketball,Out_Of_Scope,9
+convex mirror,Physics,2
+generate a rotatable 3D model of the simple pendulum setup,Physics,10
+refracting telescope,Physics,2
+help me study the astronomical refracting telescope using a 3D render,Physics,11
+please render the double helix geometry of DNA in 3D,Biology,10
+visualize an optimizer path rolling down a gradient descent loss landscape,ML_and_Math,11
+make a labeled 3D diagram of the Logistic Regression sigmoid curve,ML_and_Math,11
+how does a knee joint look in three dimensions,Biology,9
+visualize torque transmission at an angle through a universal joint,Mechanical_Engineering,10
+show Einstein gravity well warping spacetime around a dense star,Physics,10
+please generate a pair of cool sunglasses in 3D for fun,Out_Of_Scope,11
+enzyme substrate,Biology,2
+I want a realistic 3D render of a modern living room sofa,Out_Of_Scope,12
+visualize the 3D shape of the hydrochloric acid molecule for exam prep,Chemistry,12
+display the simplest amino acid glycine in 3D zwitterion form,Chemistry,10
+render a tetrahedral ball and stick model of methane CH4,Chemistry,10
+show involute gear teeth profile on a 3D spur gear,Mechanical_Engineering,10
+show a luxury glass perfume bottle with golden cap,Out_Of_Scope,9
+show the tetrahedral sulfur center in a sulfuric acid molecule,Chemistry,10
+I need a detailed 3D visualization of the simple pendulum setup,Physics,11
+create an interactive 3D camshaft CAD model,Mechanical_Engineering,7
+universal joint,Mechanical_Engineering,2
+high heels,Out_Of_Scope,2
+pasta bowl,Out_Of_Scope,2
+show me a 3D visualization of a Logistic Regression sigmoid,ML_and_Math,10
+eye anatomy,Biology,2
+render a modern wooden dining table with six chairs,Out_Of_Scope,9
+caffeine molecule,Chemistry,2
+produce an educational 3D model of the ammonia molecule,Chemistry,9
+render a rolling hard shell travel suitcase in 3D,Out_Of_Scope,9
+show me a 3D model of a sulfuric acid molecule,Chemistry,10
+show a sleek glass top study desk with drawers,Out_Of_Scope,9
+display a soccer ball shaped C60 buckyball carbon cage,Chemistry,9
+visualize the methane molecule in 3D for engineering chemistry,Chemistry,9
+triangular prism math,ML_and_Math,3
+acetone molecule,Chemistry,2
+produce a smooth 3D surface for the geometric cone,ML_and_Math,9
+I need a detailed 3D visualization of the biconcave diverging lens,Physics,11
+what does a coronavirus spike protein look like in 3D,Biology,10
+produce a high precision 3D model of a steel truss bridge,Mechanical_Engineering,11
+help me understand the Logistic Regression sigmoid curve in 3D,ML_and_Math,10
+build a stylish 3D coffee mug for my game project,Out_Of_Scope,10
+let me inspect the ribosome complex from all angles in 3D,Biology,11
+SVM,ML_and_Math,1
+show SVM hyperplane in 3D for first year B.Tech,ML_and_Math,9
+how do I clean white sneakers without ruining the fabric,Out_Of_Scope,10
+please generate a clean 3D structure of the human ear,Biology,10
+produce a smooth 3D surface for the KNN neighborhood region,ML_and_Math,10
+display a 3D racing car from Need for Speed,Out_Of_Scope,9
+display a high detail render of a human spine,Biology,9
+trigonal bipyramidal,Chemistry,2
+let me examine the forged steel crankshaft from every angle,Mechanical_Engineering,10
+MOSFET transistor,Physics,2
+worm drive 3D,Mechanical_Engineering,3
+show local minima and saddle points on a 3D loss landscape,ML_and_Math,11
+show Bohr atomic orbits in 3D for first year physics,Physics,10
+show a wireframe geometric cone on XYZ coordinate axes,ML_and_Math,9
+help me understand the SVM separating hyperplane in 3D,ML_and_Math,9
+visualize the human skull in 3D for my biology class,Biology,10
+visualize orthogonal variance axes in a PCA 3D projection,ML_and_Math,9
+aspirin,Chemistry,1
+generate a rotatable 3D structure of the methane molecule,Chemistry,9
+show robotic arm in 3D for my machine design lab,Mechanical_Engineering,10
+illustrate standard VSEPR geometries for first year chemistry revision,Chemistry,9
+SARS-CoV-2 spike,Biology,2
+hydraulic cylinder,Mechanical_Engineering,2
+I need a detailed 3D visualization of the carbon film resistor,Physics,11
+water bottle,Out_Of_Scope,2
+harmonic oscillator,Physics,2
+piston rings,Mechanical_Engineering,2
+visualize a plant cell with thick cell wall and large vacuole,Biology,11
+I need a detailed 3D visualization of the engine valve camshaft,Mechanical_Engineering,11
+build a workshop 3D model of the epicyclic planetary gear train,Mechanical_Engineering,11
+pentagonal pyramid,ML_and_Math,2
+let me rotate the sucrose molecule in 3D space,Chemistry,9
+gold necklace,Out_Of_Scope,2
+generate an interactive 3D human brain showing all major lobes,Biology,10
+draw a Naruto figurine in 3D right now,Out_Of_Scope,8
+sigma bond,Chemistry,2
+generate a rotatable 3D solid of the hyperbolic paraboloid,ML_and_Math,9
+let me inspect the heliocentric solar system from multiple angles,Physics,10
+draw a realistic 3D human skull and jawbone,Biology,8
+catalytic enzyme,Biology,2
+let me examine the mechanical universal joint from every angle,Mechanical_Engineering,10
+planetary gearbox,Mechanical_Engineering,2
+draw a wooden cricket bat in 3D right now,Out_Of_Scope,9
+show me a 3D model of a water H2O molecule,Chemistry,10
+show me a 3D CAD model of a bevel gear pair,Mechanical_Engineering,11
+generate a rotatable 3D model of the astronomical refracting telescope,Physics,10
+give me a 3D visual of an elliptic paraboloid for exam prep,ML_and_Math,12
+display a colorful 3D mesh of an SVM hyperplane,ML_and_Math,9
+solar system 3D,Physics,3
+create a 3D view of neurotransmitter vesicles at a synapse,Biology,10
+let me inspect the communication satellite from multiple angles,Physics,9
+dragon ball,Out_Of_Scope,2
+caffeine,Chemistry,1
+can you display a standing wave for my physics lab,Physics,10
+how does a Logistic Regression sigmoid surface separate two classes,ML_and_Math,10
+create an interactive 3D collagen,Biology,5
+spring oscillator,Physics,2
+draw a mathematical torus with wireframe and shaded faces,ML_and_Math,9
+display worm gear assembly with labeled components,Mechanical_Engineering,7
+make a 3D cutaway diagram of the knee joint,Biology,9
+make a 3D scented jar candle with flickering flame,Out_Of_Scope,9
+generate a black and red racing style gaming chair,Out_Of_Scope,9
+KNN,ML_and_Math,1
+visualize a bowl shaped elliptic paraboloid on XYZ coordinate axes,ML_and_Math,10
+create an interactive 3D sine wave mesh solid,ML_and_Math,8
+Mobius strip,ML_and_Math,2
+diverging lens,Physics,2
+please render a clean 3D sphere,ML_and_Math,6
+let me rotate and inspect the KNN neighborhood region in 3D,ML_and_Math,11
+make a labeled 3D diagram of the benzene C6H6 ring,Chemistry,10
+produce a high precision 3D model of a connecting rod,Mechanical_Engineering,10
+display a cute 3D model of an anime sword,Out_Of_Scope,9
+display water H2O in 3D with standard CPK colors,Chemistry,9
+generate a rotatable 3D view of the synapse,Biology,8
+render a rotatable 3D crystal lattice of sodium chloride,Chemistry,9
+generate a rotatable 3D view of the neuron,Biology,8
+let me inspect the synapse from all angles in 3D,Biology,10
+visualize heavy and light chains of a human antibody,Biology,9
+bicubic surface,ML_and_Math,2
+visualize a planar hexagonal benzene ring in 3D,Chemistry,8
+golf club,Out_Of_Scope,2
+can you make a cool 3D model of a fluffy teddy bear,Out_Of_Scope,12
+I need a clear 3D view of the KNN neighborhood region,ML_and_Math,11
+graphene sheet,Chemistry,2
+show inner race outer race cage and spheres of a ball bearing,Mechanical_Engineering,12
+make a clear 3D K-Means clustering demo for my B.Tech project,ML_and_Math,11
+render two meshing spur gears rotating together in CAD view,Mechanical_Engineering,10
+show me a 3D CAD model of a steel truss bridge,Mechanical_Engineering,11
+display spur gear assembly with labeled components,Mechanical_Engineering,7
+make a labeled 3D diagram of the adenosine triphosphate molecule,Chemistry,10
+iron man,Out_Of_Scope,2
+show bond angles and atoms in a sulfuric acid molecule,Chemistry,10
+render a human kidney with clearly labeled anatomical parts,Biology,9
+produce a high precision 3D model of a double acting hydraulic cylinder,Mechanical_Engineering,12
+how does a sphere with latitude lines look in three dimensions,ML_and_Math,11
+hollow cylinder,ML_and_Math,2
+display layered p-type and n-type silicon inside a photovoltaic solar cell,Physics,11
+display a cute 3D model of a chocolate cake,Out_Of_Scope,9
+give me an educational 3D model of a collagen triple helix,Biology,11
+LED,Physics,1
+give me an educational 3D view of an inclined plane,Physics,10
+build a classroom 3D setup of the simple pendulum setup,Physics,10
+leather jacket,Out_Of_Scope,2
+how does an elliptic paraboloid look in three dimensions,ML_and_Math,9
+ocular lens,Biology,2
+show me a 3D visualization of a Linear Regression plane,ML_and_Math,10
+cheese pizza,Out_Of_Scope,2
+cost function 3D,ML_and_Math,3
+C60 buckyball,Chemistry,2
+display a cute 3D model of a Minecraft house,Out_Of_Scope,9
+atomic shells,Physics,2
+visualize the horizontal axis wind turbine in 3D for mechanical engineering,Mechanical_Engineering,11
+methanol CH3OH,Chemistry,2
+ventilated disc brake,Mechanical_Engineering,3
+bacteriophage,Biology,1
+three jaw chuck,Mechanical_Engineering,3
+Hooke joint,Mechanical_Engineering,2
+create an interactive 3D RNA strand,Biology,6
+I need a 3D visualization of the methane molecule,Chemistry,9
+show a steaming cup of masala chai in 3D,Out_Of_Scope,9
+illustrate the Linear Regression plane in 3D for machine learning lab,ML_and_Math,11
+methanol,Chemistry,1
+Bohr model 3D,Physics,3
+render a satellite orbiting Earth with unfolded photovoltaic wings,Physics,9
+tv cabinet,Out_Of_Scope,2
+square planar,Chemistry,2
+I need a detailed 3D visualization of the leaf cross section,Biology,11
+show a blue denim jacket in 3D for my personal wallpaper,Out_Of_Scope,11
+visualize the internal organs of the knee joint in 3D,Biology,10
+cube,ML_and_Math,1
+let me inspect the light emitting diode from multiple angles,Physics,10
+hydraulic actuator,Mechanical_Engineering,2
+human kidney,Biology,2
+render a black streetwear hoodie with neon lighting in 3D,Out_Of_Scope,10
+build a workshop 3D model of the industrial heat exchanger,Mechanical_Engineering,10
+render a maximum margin SVM hyperplane separating two 3D classes,ML_and_Math,10
+make a labeled 3D diagram of a compound microscope for lab,Physics,11
+produce a neat 3D illustration of a compound pulley system,Physics,10
+can you display a mathematical torus for my math assignment,ML_and_Math,10
+visualize the caffeine compound in 3D for engineering chemistry,Chemistry,9
+helical solenoid,Physics,2
+can you show the water H2O molecule in 3D for my assignment,Chemistry,12
+show KNN neighborhood in 3D for first year B.Tech,ML_and_Math,9
+football,Out_Of_Scope,1
+I need a detailed 3D visualization of the light emitting diode,Physics,11
+create an articulated six axis robotic arm with end effector gripper,Mechanical_Engineering,11
+dopamine,Chemistry,1
+display a clean 3D physics model of a concave lens,Physics,10
+can you display a PCA projection for my AI assignment,ML_and_Math,10
+give me an educational 3D view of a DC electric motor,Physics,11
+render a drilled automotive disc brake rotor with red caliper,Mechanical_Engineering,10
+render a PCA projection on XYZ coordinate axes,ML_and_Math,8
+how does an atomic nucleus with electrons work visually in 3D,Physics,11
+render a plush leather recliner sofa chair in 3D,Out_Of_Scope,9
+create a 3D math solid of a sphere with cross sections,ML_and_Math,11
+produce an educational 3D model of the C60 fullerene buckyball,Chemistry,10
+make a labeled 3D diagram of an animal cell for revision,Biology,11
+make a cutaway mechanical diagram of the industrial robotic arm,Mechanical_Engineering,10
+principal components,ML_and_Math,2
+steel bearing,Mechanical_Engineering,2
+please generate a clean CAD model of the hydraulic Pelton wheel,Mechanical_Engineering,11
+help me inspect the unit cell of the C60 fullerene buckyball,Chemistry,11
+HCl 3D,Chemistry,2
+I need a detailed 3D visualization of the electrolytic capacitor,Physics,10
+generate a rotatable 3D structure of the dopamine neurotransmitter,Chemistry,9
+can you display a human skeleton for my assignment,Biology,9
+generate a clean 3D cone frustum for solid geometry revision,ML_and_Math,10
+I need a clear 3D view of the K-Means clustering result,ML_and_Math,11
+draw a sphere with latitude lines with wireframe and shaded faces,ML_and_Math,11
+ethene molecule,Chemistry,2
+minecraft sword,Out_Of_Scope,2
+visualize convex optimization bowl on a 3D gradient descent plot,ML_and_Math,10
+superhero cape,Out_Of_Scope,2
+can you display a simple pendulum for my physics lab,Physics,10
+masala dosa,Out_Of_Scope,2
+give me a 3D visual of a K-Means clustering for exam prep,ML_and_Math,12
+build an educational 3D plot of the PCA dimensionality reduction,ML_and_Math,10
+please generate a 3D render of the electrolytic capacitor,Physics,9
+four cylinder crankshaft,Mechanical_Engineering,3
+build a workshop 3D model of the industrial robotic arm,Mechanical_Engineering,10
+show torus in 3D for first year B.Tech,ML_and_Math,8
+display a metallic 3D render of a rack and pinion mechanism,Mechanical_Engineering,11
+sphere,ML_and_Math,1
+water,Chemistry,1
+visualize the folded chains of the hemoglobin tetramer in 3D,Biology,10
+produce a high precision 3D model of a universal joint,Mechanical_Engineering,10
+synovial knee,Biology,2
+paneer tikka,Out_Of_Scope,2
+visualize the mechanical design of the aluminum engine piston,Mechanical_Engineering,9
+produce a smooth 3D surface for the PCA dimensionality reduction,ML_and_Math,10
+show plant cell in 3D for viva preparation,Biology,8
+ramp physics,Physics,2
+make a 3D ribbon diagram of the enzyme active site,Biology,10
+show pollination parts of a hibiscus flower in 3D,Biology,9
+can you display an SVM hyperplane for my AI assignment,ML_and_Math,10
+illustrate the SVM separating hyperplane in 3D for machine learning lab,ML_and_Math,11
+inner ear,Biology,2
+show bond angles and atoms in an HCl molecule,Chemistry,9
+PV cell 3D,Physics,3
+can you write a birthday wish for my best friend,Out_Of_Scope,10
+generate a rotatable 3D structure of the H2SO4 molecule,Chemistry,9
+render a cheese burger with neon lighting in 3D,Out_Of_Scope,9
+render Thor hammer Mjolnir resting on rocky ground,Out_Of_Scope,8
+visualize the aluminum engine piston in 3D for mechanical engineering,Mechanical_Engineering,10
+L-shaped sofa,Out_Of_Scope,2
+where can I buy a comfortable ergonomic gaming chair,Out_Of_Scope,9
+display a high detail render of a kidney nephron,Biology,9
+visualize a cheese burger in 3D just to see how it looks,Out_Of_Scope,12
+show heat exchanger in 3D for my machine design lab,Mechanical_Engineering,10
+hepatic lobule,Biology,2
+3D decision surface,ML_and_Math,3
+I need a 3D visualization of the C60 fullerene buckyball,Chemistry,10
+give me a 3D engineering model of a connecting rod,Mechanical_Engineering,10
+show cube in 3D for first year B.Tech,ML_and_Math,8
+elliptic paraboloid,ML_and_Math,2
+show me a 3D visualization of a unit cube,ML_and_Math,9
+visualize the mechanical design of the industrial robotic arm,Mechanical_Engineering,9
+PCA 3D,ML_and_Math,2
+render a human brain with clearly labeled anatomical parts,Biology,9
+how does a glucose ring look in three dimensions,Chemistry,9
+industrial robot arm,Mechanical_Engineering,3
+NaCl lattice,Chemistry,2
+render a metallic camshaft with bearings for automotive design lab,Mechanical_Engineering,10
+show bond angles and atoms in a caffeine molecule,Chemistry,9
+show an s orbital overlapping with p orbitals in sp3 hybridization,Chemistry,11
+let me inspect the astronomical refracting telescope from multiple angles,Physics,10
+make a 3D cross section of the mitochondria,Biology,8

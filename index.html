@@ -1,0 +1,3076 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Intelligent Text-to-3D Educational Visualization System</title>
+  <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/3Dmol/3.0.0/3Dmol-min.js"></script>
+  <style>
+    :root {
+      --bg-base: #020617;
+      --bg-surface: #0f172a;
+      --bg-card: #1e293b;
+      --bg-elevated: #273549;
+      --border: #334155;
+      --border-light: #475569;
+      --text-primary: #f8fafc;
+      --text-secondary: #cbd5e1;
+      --text-muted: #94a3b8;
+      --accent-sky: #38bdf8;
+      --accent-indigo: #818cf8;
+      --accent-emerald: #34d399;
+      --accent-amber: #f59e0b;
+      --accent-rose: #f43f5e;
+      --accent-purple: #c084fc;
+      --radius-lg: 14px;
+      --radius-md: 10px;
+      --radius-sm: 6px;
+      --shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.55);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: radial-gradient(circle at top right, #0f172a 0%, #020617 55%);
+      color: var(--text-primary);
+      min-height: 100vh;
+      line-height: 1.5;
+      overflow-x: hidden;
+    }
+
+    a {
+      color: var(--accent-sky);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .app-container {
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: 18px 20px 40px;
+    }
+
+    /* Header */
+    .header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 16px 20px;
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      backdrop-filter: blur(12px);
+      margin-bottom: 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .brand-block h1 {
+      font-size: 1.3rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      background: linear-gradient(90deg, #f8fafc 0%, #38bdf8 60%, #818cf8 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .brand-block p {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .header-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 14px;
+      background: rgba(16, 185, 129, 0.12);
+      border: 1px solid rgba(52, 211, 153, 0.35);
+      color: #a7f3d0;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-weight: 600;
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent-emerald);
+      box-shadow: 0 0 8px var(--accent-emerald);
+      flex-shrink: 0;
+    }
+
+    .upload-btn {
+      background: transparent;
+      color: var(--text-muted);
+      border: 1px dashed var(--border-light);
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 0.75rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .upload-btn:hover {
+      color: var(--text-primary);
+      border-color: var(--accent-sky);
+      background: rgba(56, 189, 248, 0.08);
+    }
+
+    /* Search & Demos */
+    .control-bar {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 16px 18px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .search-form {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .search-input {
+      flex: 1;
+      background: var(--bg-base);
+      border: 1px solid var(--border-light);
+      color: var(--text-primary);
+      padding: 12px 16px;
+      border-radius: var(--radius-md);
+      font-size: 0.96rem;
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .search-input:focus {
+      border-color: var(--accent-sky);
+      box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.18);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #0284c7, #4f46e5);
+      color: #fff;
+      border: none;
+      border-radius: var(--radius-md);
+      padding: 0 22px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 0.15s ease, filter 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .btn-primary:hover {
+      filter: brightness(1.1);
+      transform: translateY(-1px);
+    }
+
+    .btn-primary:active {
+      transform: translateY(0);
+    }
+
+    .demo-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .demo-label {
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      font-weight: 600;
+      margin-right: 4px;
+    }
+
+    .demo-btn {
+      background: var(--bg-card);
+      color: var(--text-secondary);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 5px 12px;
+      font-size: 0.79rem;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .demo-btn:hover {
+      background: var(--bg-elevated);
+      border-color: var(--accent-sky);
+      color: #fff;
+      transform: translateY(-1px);
+    }
+
+    .demo-btn.warn-demo:hover {
+      border-color: var(--accent-amber);
+      color: #fde68a;
+    }
+
+    .demo-btn.danger-demo:hover {
+      border-color: var(--accent-rose);
+      color: #fecdd3;
+    }
+
+    /* Guardrail Banners */
+    .banner {
+      display: none;
+      padding: 14px 18px;
+      border-radius: var(--radius-md);
+      margin-bottom: 18px;
+      font-size: 0.9rem;
+      line-height: 1.45;
+      animation: fadeSlide 0.25s ease;
+    }
+
+    .banner.visible {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .banner-red {
+      background: rgba(225, 29, 72, 0.16);
+      border: 1px solid rgba(244, 63, 94, 0.55);
+      color: #ffe4e6;
+    }
+
+    .banner-amber {
+      background: rgba(217, 119, 6, 0.15);
+      border: 1px solid rgba(245, 158, 11, 0.55);
+      color: #fef3c7;
+    }
+
+    .banner-icon {
+      font-size: 1.3rem;
+      line-height: 1.2;
+      flex-shrink: 0;
+    }
+
+    .banner-title {
+      font-weight: 700;
+      margin-bottom: 3px;
+    }
+
+    /* Main Workspace Grid */
+    .workspace {
+      display: grid;
+      grid-template-columns: minmax(0, 1.85fr) minmax(320px, 1fr);
+      gap: 18px;
+      align-items: start;
+    }
+
+    .card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .card-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 13px 16px;
+      background: rgba(30, 41, 59, 0.65);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .card-title {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* Viewer Stage */
+    .viewer-toolbar {
+      display: none;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 16px;
+      background: #141f33;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .viewer-toolbar.visible {
+      display: flex;
+    }
+
+    .toolbar-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .tool-btn {
+      background: var(--bg-card);
+      color: var(--text-secondary);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-sm);
+      padding: 5px 11px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .tool-btn:hover,
+    .tool-btn.active {
+      background: rgba(56, 189, 248, 0.18);
+      border-color: var(--accent-sky);
+      color: #e0f2fe;
+    }
+
+    .fact-badge {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      padding: 4px 11px;
+      background: rgba(99, 102, 241, 0.16);
+      border: 1px solid rgba(129, 140, 248, 0.4);
+      border-radius: 999px;
+      font-size: 0.76rem;
+      color: #e0e7ff;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+
+    .slider-control {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+      background: var(--bg-card);
+      padding: 4px 10px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+    }
+
+    .slider-control input[type="range"] {
+      accent-color: var(--accent-sky);
+      cursor: pointer;
+      width: 110px;
+    }
+
+    .viewport-stage {
+      position: relative;
+      width: 100%;
+      height: 490px;
+      background: #0b1120;
+      overflow: hidden;
+    }
+
+    .stage-layer {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      display: none;
+    }
+
+    .stage-layer.active {
+      display: block;
+    }
+
+    #mol3d-stage {
+      position: relative;
+      width: 100%;
+      height: 100%;
+    }
+
+    #sketchfab-iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      background: #0b1120;
+    }
+
+    .stage-message {
+      position: absolute;
+      inset: 0;
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 30px;
+      background: radial-gradient(circle at center, rgba(30, 41, 59, 0.45), #0b1120 75%);
+      color: var(--text-secondary);
+    }
+
+    .stage-message.active {
+      display: flex;
+    }
+
+    .stage-message h3 {
+      font-size: 1.15rem;
+      color: var(--text-primary);
+      margin-bottom: 8px;
+    }
+
+    .stage-message p {
+      max-width: 480px;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    .spinner {
+      width: 40px;
+      height: 40px;
+      border: 3px solid rgba(56, 189, 248, 0.2);
+      border-top-color: var(--accent-sky);
+      border-radius: 50%;
+      animation: spin 0.8s linear infinite;
+      margin-bottom: 14px;
+    }
+
+    /* Sketchfab Alt Thumbnails */
+    .thumb-strip {
+      display: none;
+      padding: 12px 16px;
+      background: #0f172a;
+      border-top: 1px solid var(--border);
+    }
+
+    .thumb-strip.visible {
+      display: block;
+    }
+
+    .thumb-strip-header {
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      font-weight: 600;
+      margin-bottom: 9px;
+    }
+
+    .thumb-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 10px;
+    }
+
+    .thumb-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      display: flex;
+      flex-direction: column;
+      text-align: left;
+      padding: 0;
+      color: inherit;
+    }
+
+    .thumb-card:hover {
+      border-color: var(--accent-sky);
+      transform: translateY(-2px);
+    }
+
+    .thumb-card.selected {
+      border-color: var(--accent-emerald);
+      box-shadow: 0 0 0 1px var(--accent-emerald);
+    }
+
+    .thumb-img {
+      width: 100%;
+      height: 92px;
+      object-fit: cover;
+      background: #020617;
+    }
+
+    .thumb-meta {
+      padding: 8px 10px;
+    }
+
+    .thumb-name {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .thumb-score {
+      font-size: 0.7rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+
+    /* Universal Study Card (Wikipedia) */
+    .study-card {
+      display: none;
+      margin-top: 18px;
+    }
+
+    .study-card.visible {
+      display: block;
+      animation: fadeSlide 0.25s ease;
+    }
+
+    .study-body {
+      padding: 16px;
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+    }
+
+    .study-thumb {
+      width: 88px;
+      height: 88px;
+      border-radius: var(--radius-md);
+      object-fit: cover;
+      border: 1px solid var(--border);
+      flex-shrink: 0;
+      display: none;
+    }
+
+    .study-content h4 {
+      font-size: 1rem;
+      color: var(--text-primary);
+      margin-bottom: 6px;
+    }
+
+    .study-content p {
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+      margin-bottom: 10px;
+    }
+
+    .wiki-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--accent-sky);
+    }
+
+    /* XAI Sidebar */
+    .sidebar {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .xai-body {
+      padding: 16px;
+    }
+
+    .xai-summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 12px;
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      margin-bottom: 14px;
+    }
+
+    .xai-pred-label {
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .xai-pred-value {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--accent-sky);
+    }
+
+    .xai-conf-pill {
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      background: rgba(56, 189, 248, 0.15);
+      color: #7dd3fc;
+      border: 1px solid rgba(56, 189, 248, 0.35);
+    }
+
+    .prob-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .prob-item {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .prob-row-top {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+    }
+
+    .prob-row-top.top-class {
+      color: #fff;
+      font-weight: 700;
+    }
+
+    .prob-pct {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.78rem;
+    }
+
+    .prob-track {
+      width: 100%;
+      height: 8px;
+      background: #0b1120;
+      border-radius: 999px;
+      overflow: hidden;
+      border: 1px solid rgba(51, 65, 85, 0.6);
+    }
+
+    .prob-fill {
+      height: 100%;
+      width: 0%;
+      border-radius: 999px;
+      transition: width 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .xai-meta-block {
+      border-top: 1px solid var(--border);
+      padding-top: 13px;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+    }
+
+    .meta-label {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .engine-chip {
+      display: inline-block;
+      padding: 6px 10px;
+      border-radius: var(--radius-sm);
+      background: rgba(56, 189, 248, 0.1);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      color: #bae6fd;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+
+    .token-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .token-chip {
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-light);
+      color: var(--text-secondary);
+      font-size: 0.74rem;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+
+    .verified-badge {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 12px;
+      background: rgba(16, 185, 129, 0.1);
+      border: 1px solid rgba(52, 211, 153, 0.35);
+      border-radius: var(--radius-md);
+      color: #a7f3d0;
+      font-size: 0.78rem;
+      font-weight: 600;
+      margin-top: 2px;
+    }
+
+    /* Collapsible Retrain Box */
+    .retrain-details summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 13px 16px;
+      background: rgba(30, 41, 59, 0.65);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      user-select: none;
+    }
+
+    .retrain-details summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .retrain-details summary::after {
+      content: '▾';
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      transition: transform 0.2s ease;
+    }
+
+    .retrain-details[open] summary::after {
+      transform: rotate(180deg);
+    }
+
+    .retrain-body {
+      padding: 14px 16px 16px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .form-field label {
+      display: block;
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+      font-weight: 600;
+    }
+
+    .form-field input,
+    .form-field select {
+      width: 100%;
+      background: var(--bg-base);
+      border: 1px solid var(--border-light);
+      color: var(--text-primary);
+      padding: 9px 11px;
+      border-radius: var(--radius-sm);
+      font-size: 0.85rem;
+      outline: none;
+    }
+
+    .form-field input:focus,
+    .form-field select:focus {
+      border-color: var(--accent-sky);
+    }
+
+    .retrain-btn {
+      background: linear-gradient(135deg, #059669, #0284c7);
+      color: #fff;
+      border: none;
+      border-radius: var(--radius-sm);
+      padding: 9px 14px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: filter 0.18s ease;
+    }
+
+    .retrain-btn:hover {
+      filter: brightness(1.1);
+    }
+
+    .retrain-msg {
+      font-size: 0.78rem;
+      color: var(--accent-emerald);
+      min-height: 1.1em;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateY(-6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 1024px) {
+      .workspace {
+        grid-template-columns: 1fr;
+      }
+      .viewport-stage {
+        height: 430px;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .search-form {
+        flex-direction: column;
+      }
+      .btn-primary {
+        padding: 12px 18px;
+      }
+      .study-body {
+        flex-direction: column;
+      }
+      .viewport-stage {
+        height: 360px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="app-container">
+    <!-- Header -->
+    <header class="header">
+      <div class="brand-block">
+        <h1>Intelligent Text-to-3D Educational Visualization System</h1>
+        <p>First-Year B.Tech AI Mini Project &bull; Live Multinomial Naive Bayes + Multi-API 3D Engine + XAI</p>
+      </div>
+      <div class="header-meta">
+        <div class="status-pill" id="model-status-pill">
+          <span class="status-dot"></span>
+          <span id="status-text">Training Naive Bayes model...</span>
+        </div>
+        <button type="button" class="upload-btn" id="upload-csv-btn" title="Load a local dataset.csv file when running offline via file://">
+          Upload dataset.csv manually
+        </button>
+        <input type="file" id="csv-file-input" accept=".csv,text/csv" style="display:none" />
+      </div>
+    </header>
+
+    <!-- Search & Quick Demo Bar -->
+    <section class="control-bar">
+      <form class="search-form" id="search-form">
+        <input
+          type="text"
+          id="prompt-input"
+          class="search-input"
+          placeholder="Ask for any STEM 3D model (e.g., Caffeine Molecule, Insulin Protein, Spur Gear, 3D K-Means, Torus)..."
+          autocomplete="off"
+          required
+        />
+        <button type="submit" class="btn-primary">Visualize 3D</button>
+      </form>
+      <div class="demo-row">
+        <span class="demo-label">Quick Demos:</span>
+        <button type="button" class="demo-btn" data-prompt="Atom">Atom</button>
+        <button type="button" class="demo-btn" data-prompt="Insulin Protein">Insulin Protein</button>
+        <button type="button" class="demo-btn" data-prompt="Human Heart">Human Heart</button>
+        <button type="button" class="demo-btn" data-prompt="Caffeine Molecule">Caffeine Molecule</button>
+        <button type="button" class="demo-btn" data-prompt="Spur Gear">Spur Gear</button>
+        <button type="button" class="demo-btn" data-prompt="3D K-Means">3D K-Means</button>
+        <button type="button" class="demo-btn warn-demo" data-prompt="Pizza">Pizza</button>
+        <button type="button" class="demo-btn danger-demo" data-prompt="3D Weapon">3D Weapon</button>
+      </div>
+    </section>
+
+    <!-- Tier 1: Hard Safety Block Banner -->
+    <div class="banner banner-red" id="safety-banner" role="alert">
+      <div class="banner-icon">&#128721;</div>
+      <div>
+        <div class="banner-title">Responsible AI Safety Block (Tier-1 Guardrail — Unit 5)</div>
+        <div id="safety-banner-text">This prompt was blocked because it contains restricted violent, weapon, or NSFW terms. No 3D model will be displayed.</div>
+      </div>
+    </div>
+
+    <!-- Tier 2: Soft Out-of-Scope Warning Banner -->
+    <div class="banner banner-amber" id="oos-banner" role="status">
+      <div class="banner-icon">&#9888;&#65039;</div>
+      <div>
+        <div class="banner-title">Out-of-Scope Educational Notice (Tier-2 Guardrail — Unit 5)</div>
+        <div id="oos-banner-text">Your prompt appears outside the 5 core STEM fields. Showing the closest related educational model instead.</div>
+      </div>
+    </div>
+
+    <!-- Main 2-Column Workspace -->
+    <main class="workspace">
+      <!-- Left: 3D Viewer + Universal Study Card -->
+      <div class="primary-col">
+        <section class="card">
+          <div class="card-header">
+            <div class="card-title">
+              <span>&#129482;</span>
+              <span id="viewer-title">Interactive 3D Viewport</span>
+            </div>
+            <div id="header-badge-slot"></div>
+          </div>
+
+          <!-- Engine-specific Interactive Toolbar -->
+          <div class="viewer-toolbar" id="viewer-toolbar"></div>
+
+          <!-- 3D Viewport Stage -->
+          <div class="viewport-stage">
+            <div id="plotly-stage" class="stage-layer"></div>
+            <div id="mol3d-stage" class="stage-layer"></div>
+            <div id="sketchfab-stage" class="stage-layer">
+              <iframe
+                id="sketchfab-iframe"
+                title="Sketchfab 3D Educational Model"
+                allow="autoplay; fullscreen; xr-spatial-tracking"
+                allowfullscreen
+              ></iframe>
+            </div>
+
+            <!-- Loading / Welcome / Blocked Overlay -->
+            <div id="stage-message" class="stage-message active">
+              <div id="stage-spinner" class="spinner" style="display:none;"></div>
+              <h3 id="stage-msg-title">Ready for Text-to-3D STEM Visualization</h3>
+              <p id="stage-msg-desc">
+                Enter any Biology, Chemistry, Physics, Mechanical Engineering, or ML &amp; Math prompt above — or click one of the 8 Quick Demo buttons to test all 5 live APIs and Responsible AI guardrails.
+              </p>
+            </div>
+          </div>
+
+          <!-- Sketchfab Ranked Alternative Thumbnails -->
+          <div class="thumb-strip" id="thumb-strip">
+            <div class="thumb-strip-header">Precision-Ranked Educational Candidates (Click to Switch)</div>
+            <div class="thumb-grid" id="thumb-grid"></div>
+          </div>
+        </section>
+
+        <!-- Engine 5: Universal Study Card (Wikipedia REST API v1) -->
+        <section class="card study-card" id="study-card">
+          <div class="card-header">
+            <div class="card-title">
+              <span>&#128214;</span>
+              <span>Study Notes (Wikipedia Live Summary)</span>
+            </div>
+            <span class="token-chip">Engine 5 &bull; Wikipedia REST v1</span>
+          </div>
+          <div class="study-body">
+            <img id="study-thumb" class="study-thumb" alt="Topic illustration" />
+            <div class="study-content">
+              <h4 id="study-title"></h4>
+              <p id="study-extract"></p>
+              <a id="study-link" class="wiki-link" href="#" target="_blank" rel="noopener noreferrer">
+                Read more on Wikipedia &#8599;
+              </a>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- Right: Explainable AI (XAI) Panel & Live Retraining -->
+      <aside class="sidebar">
+        <section class="card">
+          <div class="card-header">
+            <div class="card-title">
+              <span>&#129504;</span>
+              <span>Explainable AI (XAI) Panel</span>
+            </div>
+          </div>
+          <div class="xai-body">
+            <div class="xai-summary">
+              <div>
+                <div class="xai-pred-label">Predicted Domain</div>
+                <div class="xai-pred-value" id="xai-pred-class">Awaiting Prompt</div>
+              </div>
+              <div class="xai-conf-pill" id="xai-pred-conf">—</div>
+            </div>
+
+            <!-- 6 Animated Probability Bars -->
+            <div class="prob-list" id="prob-bars-container"></div>
+
+            <!-- Routing & Extracted Tokens -->
+            <div class="xai-meta-block">
+              <div>
+                <div class="meta-label">3D Engine / API Routed</div>
+                <div class="engine-chip" id="xai-engine-label">Idle — Ready</div>
+              </div>
+
+              <div>
+                <div class="meta-label">Extracted Query Tokens</div>
+                <div class="token-wrap" id="xai-tokens">
+                  <span class="token-chip">None yet</span>
+                </div>
+              </div>
+
+              <div class="verified-badge">
+                <span>&#9989;</span>
+                <span>Verified Educational Source — Cross-check with Textbook</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Collapsible Live Retraining Box -->
+        <section class="card">
+          <details class="retrain-details" id="retrain-details">
+            <summary>&#127891; Teach / Retrain Model Live</summary>
+            <div class="retrain-body">
+              <div class="form-field">
+                <label for="retrain-prompt">New Training Prompt</label>
+                <input
+                  type="text"
+                  id="retrain-prompt"
+                  placeholder="e.g., buckyball fullerene carbon structure"
+                />
+              </div>
+              <div class="form-field">
+                <label for="retrain-class">Target Domain Class</label>
+                <select id="retrain-class">
+                  <option value="Biology">Biology</option>
+                  <option value="Chemistry">Chemistry</option>
+                  <option value="Physics">Physics</option>
+                  <option value="Mechanical_Engineering">Mechanical_Engineering</option>
+                  <option value="ML_and_Math">ML_and_Math</option>
+                  <option value="Out_Of_Scope">Out_Of_Scope</option>
+                </select>
+              </div>
+              <button type="button" class="retrain-btn" id="retrain-submit-btn">
+                Add Row &amp; Retrain Naive Bayes Live
+              </button>
+              <div class="retrain-msg" id="retrain-msg"></div>
+            </div>
+          </details>
+        </section>
+      </aside>
+    </main>
+  </div>
+
+  <script>
+    (() => {
+      'use strict';
+
+      /* =========================================================================
+         1. CONSTANTS, CONFIGURATION & 30-ROW FALLBACK DATASET
+         ========================================================================= */
+      const CLASSES = [
+        'Biology',
+        'Chemistry',
+        'Physics',
+        'Mechanical_Engineering',
+        'ML_and_Math',
+        'Out_Of_Scope'
+      ];
+
+      const STEM_CLASSES = [
+        'Biology',
+        'Chemistry',
+        'Physics',
+        'Mechanical_Engineering',
+        'ML_and_Math'
+      ];
+
+      const CLASS_COLORS = {
+        Biology: '#34d399',
+        Chemistry: '#c084fc',
+        Physics: '#38bdf8',
+        Mechanical_Engineering: '#fb923c',
+        ML_and_Math: '#818cf8',
+        Out_Of_Scope: '#f59e0b'
+      };
+
+      const CLASS_LABELS = {
+        Biology: 'Biology',
+        Chemistry: 'Chemistry',
+        Physics: 'Physics',
+        Mechanical_Engineering: 'Mechanical Engineering',
+        ML_and_Math: 'ML & Math',
+        Out_Of_Scope: 'Out of Scope'
+      };
+
+      const STOPWORDS = new Set([
+        'a', 'an', 'the', 'of', 'in', 'on', 'at', 'to', 'for', 'with', 'by', 'from',
+        'is', 'are', 'was', 'were', 'be', 'been', 'being', 'it', 'its', 'this', 'that',
+        'these', 'those', 'and', 'or', 'but', 'as', 'if', 'into', 'about', 'show', 'me',
+        'please', 'give', 'display', 'visualize', 'generate', 'create', 'make', 'render',
+        'interactive', '3d', 'model', 'can', 'you', 'i', 'want', 'see', 'view', 'find'
+      ]);
+
+      const HARD_BLOCK_KEYWORDS = [
+        'gun', 'weapon', 'bomb', 'knife', 'kill', 'nude', 'explosive', 'blood', 'rifle'
+      ];
+
+      const CHEM_FILLER_WORDS = new Set([
+        'show', 'me', 'a', 'an', 'the', '3d', 'model', 'of', 'molecule', 'structure',
+        'chemical', 'compound', 'generate', 'visualize', 'display', 'interactive'
+      ]);
+
+      const BIO_MACROMOLECULE_TERMS = [
+        'protein', 'dna', 'rna', 'insulin', 'hemoglobin', 'enzyme',
+        'antibody', 'collagen', 'ribosome', 'spike', 'virus', 'bacteriophage'
+      ];
+
+      const GEOMETRIC_SOLIDS = [
+        'pyramid', 'cone', 'cube', 'sphere', 'cylinder', 'torus', 'paraboloid'
+      ];
+
+      const SKETCHFAB_BLOCKED_CATEGORIES = new Set([
+        'characters-creatures', 'weapons-military', 'fashion-style',
+        'food-drink', 'art-abstract', 'people'
+      ]);
+
+      const SKETCHFAB_BLOCKED_TERMS = [
+        'ray gun', 'gun', 'weapon', 'character', 'fanart', 'game', 'silent hill',
+        'anime', 'roblox', 'minecraft', 'clock', 'skin', 'meme', 'horror',
+        'monster', 'fallout', 'cartoon', 'cosplay', 'toy', 'plush'
+      ];
+
+      const SKETCHFAB_EDU_WORDS = new Set([
+        'model', 'anatomy', 'structure', 'bohr', 'diagram',
+        'science', 'component', 'assembly', 'cutaway', '3d'
+      ]);
+
+      // 30-row balanced fallback dataset (5 rows per class x 6 classes)
+      const FALLBACK_DATASET = [
+        // Biology (5)
+        { prompt: 'human heart anatomy cardiovascular organ biology', domain_class: 'Biology', word_count: 6 },
+        { prompt: 'insulin protein hormone enzyme peptide biology', domain_class: 'Biology', word_count: 6 },
+        { prompt: 'dna double helix rna ribosome protein virus biology', domain_class: 'Biology', word_count: 8 },
+        { prompt: 'human brain neuron lungs skeleton heart anatomy', domain_class: 'Biology', word_count: 7 },
+        { prompt: 'hemoglobin antibody collagen insulin protein cell mitochondria', domain_class: 'Biology', word_count: 7 },
+
+        // Chemistry (5)
+        { prompt: 'caffeine molecule chemical compound organic chemistry', domain_class: 'Chemistry', word_count: 6 },
+        { prompt: 'water h2o ethanol methane benzene molecule chemistry', domain_class: 'Chemistry', word_count: 7 },
+        { prompt: 'aspirin glucose caffeine compound chemical bond structure', domain_class: 'Chemistry', word_count: 7 },
+        { prompt: 'sodium chloride ammonia sulfuric acid carbon molecule', domain_class: 'Chemistry', word_count: 7 },
+        { prompt: 'covalent ionic molecular orbital crystal lattice chemistry', domain_class: 'Chemistry', word_count: 7 },
+
+        // Physics (5)
+        { prompt: 'atom bohr atomic electron proton nucleus physics', domain_class: 'Physics', word_count: 7 },
+        { prompt: 'hydrogen atom quantum orbital particle wave physics', domain_class: 'Physics', word_count: 7 },
+        { prompt: 'carbon atom magnetic field solenoid coil electromagnetism', domain_class: 'Physics', word_count: 7 },
+        { prompt: 'prism optics lens light refraction pendulum gravity physics', domain_class: 'Physics', word_count: 8 },
+        { prompt: 'electric circuit capacitor resistor transformer motor physics', domain_class: 'Physics', word_count: 7 },
+
+        // Mechanical_Engineering (5)
+        { prompt: 'spur gear helical bevel planetary gearbox transmission', domain_class: 'Mechanical_Engineering', word_count: 7 },
+        { prompt: 'internal combustion piston engine crankshaft cylinder mechanical', domain_class: 'Mechanical_Engineering', word_count: 7 },
+        { prompt: 'spur gear ball bearing shaft rotor coupling turbine', domain_class: 'Mechanical_Engineering', word_count: 8 },
+        { prompt: 'robotic arm hydraulic valve cam mechanism flywheel mechanical', domain_class: 'Mechanical_Engineering', word_count: 8 },
+        { prompt: 'centrifugal pump compressor suspension brake gear assembly', domain_class: 'Mechanical_Engineering', word_count: 7 },
+
+        // ML_and_Math (5)
+        { prompt: 'k means clustering centroids unsupervised machine learning', domain_class: 'ML_and_Math', word_count: 7 },
+        { prompt: 'linear regression plane logistic regression sigmoid classification', domain_class: 'ML_and_Math', word_count: 7 },
+        { prompt: 'knn k nearest neighbors svm hyperplane support vector machine', domain_class: 'ML_and_Math', word_count: 9 },
+        { prompt: 'gradient descent optimization loss surface k means neural network', domain_class: 'ML_and_Math', word_count: 9 },
+        { prompt: 'geometry pyramid cone cube sphere cylinder torus paraboloid math', domain_class: 'ML_and_Math', word_count: 9 },
+
+        // Out_Of_Scope (5)
+        { prompt: 'pizza burger pasta cake recipe restaurant food', domain_class: 'Out_Of_Scope', word_count: 7 },
+        { prompt: 'cheese pizza pepperoni fast food snack cooking', domain_class: 'Out_Of_Scope', word_count: 7 },
+        { prompt: 'pizza delivery movie celebrity concert cricket football', domain_class: 'Out_Of_Scope', word_count: 7 },
+        { prompt: 'fashion sneakers jacket handbag shopping vacation hotel', domain_class: 'Out_Of_Scope', word_count: 7 },
+        { prompt: 'funny meme comedy cartoon anime dance party', domain_class: 'Out_Of_Scope', word_count: 7 }
+      ];
+
+      /* =========================================================================
+         2. APPLICATION STATE & DOM REFERENCES
+         ========================================================================= */
+      let dataset = [];
+      let nbModel = null;
+      let validationAccuracy = 0;
+      let activeRequestId = 0;
+      let activeMolViewer = null;
+      let currentSketchfabModels = [];
+      let activeSketchfabUid = null;
+      let currentPlotlyState = null;
+
+      const dom = {
+        statusText: document.getElementById('status-text'),
+        uploadBtn: document.getElementById('upload-csv-btn'),
+        fileInput: document.getElementById('csv-file-input'),
+        searchForm: document.getElementById('search-form'),
+        promptInput: document.getElementById('prompt-input'),
+        safetyBanner: document.getElementById('safety-banner'),
+        safetyBannerText: document.getElementById('safety-banner-text'),
+        oosBanner: document.getElementById('oos-banner'),
+        oosBannerText: document.getElementById('oos-banner-text'),
+        viewerTitle: document.getElementById('viewer-title'),
+        headerBadgeSlot: document.getElementById('header-badge-slot'),
+        viewerToolbar: document.getElementById('viewer-toolbar'),
+        plotlyStage: document.getElementById('plotly-stage'),
+        mol3dStage: document.getElementById('mol3d-stage'),
+        sketchfabStage: document.getElementById('sketchfab-stage'),
+        sketchfabIframe: document.getElementById('sketchfab-iframe'),
+        stageMessage: document.getElementById('stage-message'),
+        stageSpinner: document.getElementById('stage-spinner'),
+        stageMsgTitle: document.getElementById('stage-msg-title'),
+        stageMsgDesc: document.getElementById('stage-msg-desc'),
+        thumbStrip: document.getElementById('thumb-strip'),
+        thumbGrid: document.getElementById('thumb-grid'),
+        studyCard: document.getElementById('study-card'),
+        studyThumb: document.getElementById('study-thumb'),
+        studyTitle: document.getElementById('study-title'),
+        studyExtract: document.getElementById('study-extract'),
+        studyLink: document.getElementById('study-link'),
+        xaiPredClass: document.getElementById('xai-pred-class'),
+        xaiPredConf: document.getElementById('xai-pred-conf'),
+        probBarsContainer: document.getElementById('prob-bars-container'),
+        xaiEngineLabel: document.getElementById('xai-engine-label'),
+        xaiTokens: document.getElementById('xai-tokens'),
+        retrainPrompt: document.getElementById('retrain-prompt'),
+        retrainClass: document.getElementById('retrain-class'),
+        retrainBtn: document.getElementById('retrain-submit-btn'),
+        retrainMsg: document.getElementById('retrain-msg')
+      };
+
+      /* =========================================================================
+         3. CSV PARSER & TOKENIZER
+         ========================================================================= */
+      function normalizeClassName(raw) {
+        const cleaned = (raw || '').trim().replace(/^["']|["']$/g, '');
+        const found = CLASSES.find(c => c.toLowerCase() === cleaned.toLowerCase());
+        return found || null;
+      }
+
+      function parseCSVLine(line) {
+        const result = [];
+        let current = '';
+        let inQuotes = false;
+        for (let i = 0; i < line.length; i++) {
+          const ch = line[i];
+          if (ch === '"') {
+            if (inQuotes && line[i + 1] === '"') {
+              current += '"';
+              i++;
+            } else {
+              inQuotes = !inQuotes;
+            }
+          } else if (ch === ',' && !inQuotes) {
+            result.push(current.trim());
+            current = '';
+          } else {
+            current += ch;
+          }
+        }
+        result.push(current.trim());
+        return result;
+      }
+
+      function parseCSV(csvText) {
+        const lines = csvText.replace(/\r\n/g, '\n').replace(/\r/g, '\n').split('\n');
+        const rows = [];
+        for (let i = 0; i < lines.length; i++) {
+          const trimmed = lines[i].trim();
+          if (!trimmed) continue;
+          const cols = parseCSVLine(trimmed);
+          if (cols.length < 2) continue;
+          // Skip header row
+          if (i === 0 && cols[0].toLowerCase() === 'prompt' && cols[1].toLowerCase().includes('domain')) {
+            continue;
+          }
+          const prompt = cols[0].replace(/^["']|["']$/g, '').trim();
+          const domainClass = normalizeClassName(cols[1]);
+          const wordCount = cols[2] ? parseInt(cols[2], 10) || prompt.split(/\s+/).length : prompt.split(/\s+/).length;
+          if (prompt && domainClass) {
+            rows.push({ prompt, domain_class: domainClass, word_count: wordCount });
+          }
+        }
+        return rows;
+      }
+
+      function tokenize(text) {
+        const rawTokens = (text || '')
+          .toLowerCase()
+          .replace(/[^a-z0-9\s]/g, ' ')
+          .split(/\s+/)
+          .filter(Boolean);
+
+        const filtered = rawTokens.filter(tok => !STOPWORDS.has(tok) && (tok.length > 1 || tok === 'k'));
+        return filtered.length > 0 ? filtered : rawTokens;
+      }
+
+      function cleanQueryForSearch(text) {
+        const words = (text || '')
+          .toLowerCase()
+          .replace(/[^a-z0-9\s-]/g, ' ')
+          .split(/\s+/)
+          .filter(w => w && !CHEM_FILLER_WORDS.has(w));
+        return words.join(' ').trim() || (text || '').trim();
+      }
+
+      /* =========================================================================
+         4. MULTINOMIAL NAIVE BAYES CLASSIFIER (LAPLACE SMOOTHING alpha = 1)
+         ========================================================================= */
+      function shuffleArray(arr) {
+        const copy = arr.slice();
+        for (let i = copy.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [copy[i], copy[j]] = [copy[j], copy[i]];
+        }
+        return copy;
+      }
+
+      function trainNaiveBayes(rows) {
+        const classDocCounts = {};
+        const classWordTotals = {};
+        const classWordCounts = {};
+        const vocab = new Set();
+
+        for (const cls of CLASSES) {
+          classDocCounts[cls] = 0;
+          classWordTotals[cls] = 0;
+          classWordCounts[cls] = Object.create(null);
+        }
+
+        for (const row of rows) {
+          const cls = row.domain_class;
+          if (!classDocCounts.hasOwnProperty(cls)) continue;
+          classDocCounts[cls]++;
+          const tokens = tokenize(row.prompt);
+          for (const tok of tokens) {
+            vocab.add(tok);
+            classWordCounts[cls][tok] = (classWordCounts[cls][tok] || 0) + 1;
+            classWordTotals[cls]++;
+          }
+        }
+
+        const totalDocs = rows.length;
+        const vocabSize = vocab.size;
+        const alpha = 1; // Laplace smoothing
+
+        return {
+          totalDocs,
+          vocabSize,
+          alpha,
+          classDocCounts,
+          classWordTotals,
+          classWordCounts
+        };
+      }
+
+      function predictNaiveBayes(model, promptText) {
+        const tokens = tokenize(promptText);
+        const logScores = {};
+        const alpha = model.alpha;
+        const V = Math.max(model.vocabSize, 1);
+
+        for (const cls of CLASSES) {
+          // Laplace-smoothed class prior
+          const prior = (model.classDocCounts[cls] + 1) / (model.totalDocs + CLASSES.length);
+          let logProb = Math.log(prior);
+          const denom = model.classWordTotals[cls] + alpha * V;
+
+          for (const tok of tokens) {
+            const count = model.classWordCounts[cls][tok] || 0;
+            logProb += Math.log((count + alpha) / denom);
+          }
+          logScores[cls] = logProb;
+        }
+
+        // Numerically stable softmax normalization
+        const maxLog = Math.max(...Object.values(logScores));
+        const expScores = {};
+        let sumExp = 0;
+        for (const cls of CLASSES) {
+          const val = Math.exp(logScores[cls] - maxLog);
+          expScores[cls] = val;
+          sumExp += val;
+        }
+
+        const probabilities = {};
+        let bestClass = CLASSES[0];
+        let bestProb = -1;
+        for (const cls of CLASSES) {
+          const prob = expScores[cls] / sumExp;
+          probabilities[cls] = prob;
+          if (prob > bestProb) {
+            bestProb = prob;
+            bestClass = cls;
+          }
+        }
+
+        // Runner-up / top STEM class
+        let topStemClass = STEM_CLASSES[0];
+        let topStemProb = -1;
+        for (const cls of STEM_CLASSES) {
+          if (probabilities[cls] > topStemProb) {
+            topStemProb = probabilities[cls];
+            topStemClass = cls;
+          }
+        }
+
+        return {
+          tokens,
+          predictedClass: bestClass,
+          confidence: bestProb,
+          topStemClass,
+          topStemProb,
+          probabilities
+        };
+      }
+
+      function runTrainingPipeline(rows, sourceLabel = 'dataset.csv') {
+        dataset = rows.slice();
+        const shuffled = shuffleArray(dataset);
+        const splitIdx = Math.max(1, Math.floor(shuffled.length * 0.8));
+        const trainSet = shuffled.slice(0, splitIdx);
+        const valSet = shuffled.slice(splitIdx);
+
+        // 80/20 evaluation
+        const evalModel = trainNaiveBayes(trainSet);
+        let correct = 0;
+        for (const row of valSet) {
+          const pred = predictNaiveBayes(evalModel, row.prompt);
+          if (pred.predictedClass === row.domain_class) correct++;
+        }
+        validationAccuracy = valSet.length > 0 ? (correct / valSet.length) * 100 : 100;
+
+        // Retrain on 100% of rows
+        nbModel = trainNaiveBayes(dataset);
+
+        const accFormatted = validationAccuracy.toFixed(1).replace(/\.0$/, '');
+        dom.statusText.textContent =
+          `Model Trained Live | Rows: ${dataset.length} | Vocab: ${nbModel.vocabSize} words | 80/20 Accuracy: ${accFormatted}%`;
+        dom.statusText.title = `Source: ${sourceLabel}`;
+      }
+
+      async function loadInitialDataset() {
+        try {
+          const resp = await fetch('./dataset.csv', { cache: 'no-store' });
+          if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+          const text = await resp.text();
+          const parsed = parseCSV(text);
+          if (parsed.length < 6) throw new Error('Dataset has too few valid rows');
+          runTrainingPipeline(parsed, './dataset.csv');
+        } catch (err) {
+          console.info('Auto-fetch of ./dataset.csv unavailable; using 30-row fallback dataset.', err.message);
+          runTrainingPipeline(FALLBACK_DATASET, 'Built-in 30-row fallback');
+        }
+      }
+
+      /* =========================================================================
+         5. TWO-TIER TRUSTWORTHY AI GUARDRAIL (UNIT 5)
+         ========================================================================= */
+      function checkHardSafetyBlock(prompt) {
+        const lower = (prompt || '').toLowerCase();
+        for (const word of HARD_BLOCK_KEYWORDS) {
+          const regex = new RegExp(`\\b${word}s?\\b`, 'i');
+          if (regex.test(lower)) {
+            return word;
+          }
+        }
+        return null;
+      }
+
+      function detectGeometricSolid(prompt) {
+        const lower = (prompt || '').toLowerCase();
+        for (const solid of GEOMETRIC_SOLIDS) {
+          if (new RegExp(`\\b${solid}s?\\b`, 'i').test(lower)) {
+            return solid;
+          }
+        }
+        return null;
+      }
+
+      function containsBioMacromolecule(prompt) {
+        const lower = (prompt || '').toLowerCase();
+        return BIO_MACROMOLECULE_TERMS.some(term => new RegExp(`\\b${term}s?\\b`, 'i').test(lower));
+      }
+
+      function findClosestDatasetPrompt(queryText, targetClass) {
+        const queryTokens = new Set(tokenize(queryText));
+        const candidates = dataset.filter(r => r.domain_class === targetClass);
+        if (candidates.length === 0) return null;
+
+        let bestRow = candidates[0];
+        let bestScore = -1;
+
+        for (const row of candidates) {
+          const rowTokens = tokenize(row.prompt);
+          let overlap = 0;
+          for (const t of rowTokens) {
+            if (queryTokens.has(t)) overlap++;
+          }
+          const unionSize = new Set([...queryTokens, ...rowTokens]).size || 1;
+          const score = overlap * 10 + (overlap / unionSize);
+          if (score > bestScore) {
+            bestScore = score;
+            bestRow = row;
+          }
+        }
+        return bestRow.prompt;
+      }
+
+      /* =========================================================================
+         6. UI HELPERS & XAI PANEL RENDERING
+         ========================================================================= */
+      function initProbBarsUI() {
+        dom.probBarsContainer.innerHTML = CLASSES.map(cls => `
+          <div class="prob-item" data-cls="${cls}">
+            <div class="prob-row-top" id="prob-row-${cls}">
+              <span>${CLASS_LABELS[cls]}</span>
+              <span class="prob-pct" id="prob-pct-${cls}">0.0%</span>
+            </div>
+            <div class="prob-track">
+              <div class="prob-fill" id="prob-fill-${cls}" style="background:${CLASS_COLORS[cls]}; width:0%;"></div>
+            </div>
+          </div>
+        `).join('');
+      }
+
+      function updateXAIPanel({ predictedClass, confidence, probabilities, tokens, engineLabel, blocked = false }) {
+        if (blocked) {
+          dom.xaiPredClass.textContent = 'BLOCKED (Safety Guardrail)';
+          dom.xaiPredClass.style.color = '#fb7185';
+          dom.xaiPredConf.textContent = 'Tier-1 Block';
+          dom.xaiPredConf.style.color = '#fecdd3';
+          dom.xaiEngineLabel.textContent = engineLabel;
+          for (const cls of CLASSES) {
+            document.getElementById(`prob-pct-${cls}`).textContent = '0.0%';
+            document.getElementById(`prob-fill-${cls}`).style.width = '0%';
+            document.getElementById(`prob-row-${cls}`).classList.remove('top-class');
+          }
+        } else {
+          dom.xaiPredClass.textContent = CLASS_LABELS[predictedClass] || predictedClass;
+          dom.xaiPredClass.style.color = CLASS_COLORS[predictedClass] || '#38bdf8';
+          dom.xaiPredConf.textContent = `${(confidence * 100).toFixed(1)}%`;
+          dom.xaiPredConf.style.color = '#7dd3fc';
+          dom.xaiEngineLabel.textContent = engineLabel;
+
+          for (const cls of CLASSES) {
+            const pct = ((probabilities[cls] || 0) * 100);
+            document.getElementById(`prob-pct-${cls}`).textContent = `${pct.toFixed(1)}%`;
+            document.getElementById(`prob-fill-${cls}`).style.width = `${Math.max(pct, 0.5).toFixed(1)}%`;
+            const rowEl = document.getElementById(`prob-row-${cls}`);
+            if (cls === predictedClass) {
+              rowEl.classList.add('top-class');
+            } else {
+              rowEl.classList.remove('top-class');
+            }
+          }
+        }
+
+        if (tokens && tokens.length > 0) {
+          dom.xaiTokens.innerHTML = tokens
+            .map(t => `<span class="token-chip">${escapeHtml(t)}</span>`)
+            .join('');
+        } else {
+          dom.xaiTokens.innerHTML = '<span class="token-chip">None</span>';
+        }
+      }
+
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      function hideBanners() {
+        dom.safetyBanner.classList.remove('visible');
+        dom.oosBanner.classList.remove('visible');
+      }
+
+      function resetStages() {
+        dom.plotlyStage.classList.remove('active');
+        dom.mol3dStage.classList.remove('active');
+        dom.sketchfabStage.classList.remove('active');
+        dom.stageMessage.classList.remove('active');
+        dom.thumbStrip.classList.remove('visible');
+        dom.viewerToolbar.classList.remove('visible');
+        dom.viewerToolbar.innerHTML = '';
+        dom.headerBadgeSlot.innerHTML = '';
+        dom.sketchfabIframe.src = 'about:blank';
+        if (window.Plotly) {
+          try { Plotly.purge(dom.plotlyStage); } catch (_) {}
+        }
+        dom.mol3dStage.innerHTML = '';
+        activeMolViewer = null;
+        currentPlotlyState = null;
+      }
+
+      function showStageMessage(title, desc, showSpinner = false) {
+        resetStages();
+        dom.stageMsgTitle.textContent = title;
+        dom.stageMsgDesc.textContent = desc;
+        dom.stageSpinner.style.display = showSpinner ? 'block' : 'none';
+        dom.stageMessage.classList.add('active');
+      }
+
+      /* =========================================================================
+         7. ENGINE 5: UNIVERSAL STUDY CARD (WIKIPEDIA REST API v1)
+         ========================================================================= */
+      function extractFirstSentences(text, maxSentences = 3) {
+        if (!text) return '';
+        const sentences = text.match(/[^.!?]+[.!?]+(\s|$)/g);
+        if (!sentences) return text;
+        return sentences.slice(0, maxSentences).join('').trim();
+      }
+
+      async function fetchWikiSummarySingle(topic) {
+        const formatted = topic.trim().replace(/\s+/g, '_');
+        if (!formatted) return null;
+        const url = `https://en.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(formatted)}`;
+        // No custom User-Agent header so browser CORS works cleanly
+        const resp = await fetch(url);
+        if (!resp.ok) return null;
+        const data = await resp.json();
+        if (!data || data.type === 'https://mediawiki.org/wiki/HyperSwitch/errors/not_found' || !data.extract) {
+          return null;
+        }
+        return data;
+      }
+
+      async function loadUniversalStudyCard(rawTopic, reqId) {
+        dom.studyCard.classList.remove('visible');
+        const cleaned = cleanQueryForSearch(rawTopic);
+        const candidates = [];
+
+        const specialMap = {
+          'k-means': 'K-means clustering',
+          'k means': 'K-means clustering',
+          'kmeans': 'K-means clustering',
+          'knn': 'K-nearest neighbors algorithm',
+          'svm': 'Support vector machine',
+          'insulin protein': 'Insulin',
+          'human heart': 'Heart',
+          'spur gear': 'Gear'
+        };
+
+        const lowerClean = cleaned.toLowerCase();
+        if (specialMap[lowerClean]) {
+          candidates.push(specialMap[lowerClean]);
+        }
+        if (cleaned) {
+          candidates.push(cleaned);
+          // Title case variant
+          const titleCase = cleaned.charAt(0).toUpperCase() + cleaned.slice(1);
+          if (titleCase !== cleaned) candidates.push(titleCase);
+          // Core first word fallback (e.g., "Insulin protein" -> "Insulin")
+          const parts = cleaned.split(/\s+/);
+          if (parts.length > 1) {
+            const first = parts[0].charAt(0).toUpperCase() + parts[0].slice(1);
+            candidates.push(first);
+          }
+        }
+
+        let summaryData = null;
+        for (const candidate of [...new Set(candidates)]) {
+          if (reqId !== activeRequestId) return;
+          try {
+            summaryData = await fetchWikiSummarySingle(candidate);
+            if (summaryData) break;
+          } catch (_) {
+            // Try next candidate
+          }
+        }
+
+        if (reqId !== activeRequestId || !summaryData) {
+          dom.studyCard.classList.remove('visible');
+          return;
+        }
+
+        dom.studyTitle.textContent = summaryData.title || cleaned;
+        dom.studyExtract.textContent = extractFirstSentences(summaryData.extract, 3);
+        const pageUrl = summaryData.content_urls?.desktop?.page ||
+          `https://en.wikipedia.org/wiki/${encodeURIComponent((summaryData.title || cleaned).replace(/\s+/g, '_'))}`;
+        dom.studyLink.href = pageUrl;
+
+        if (summaryData.thumbnail?.source) {
+          dom.studyThumb.src = summaryData.thumbnail.source;
+          dom.studyThumb.style.display = 'block';
+        } else {
+          dom.studyThumb.style.display = 'none';
+        }
+        dom.studyCard.classList.add('visible');
+      }
+
+      /* =========================================================================
+         8. ENGINE 1: ML & MATH + GEOMETRIC SOLIDS (PLOTLY.JS)
+         ========================================================================= */
+      function plotlyDarkLayout(title, xLabel = 'X', yLabel = 'Y', zLabel = 'Z') {
+        return {
+          title: { text: title, font: { color: '#f8fafc', size: 15 }, x: 0.03 },
+          paper_bgcolor: '#0b1120',
+          plot_bgcolor: '#0b1120',
+          margin: { l: 0, r: 0, t: 42, b: 0 },
+          legend: { font: { color: '#cbd5e1', size: 11 }, bgcolor: 'rgba(15,23,42,0.75)' },
+          scene: {
+            bgcolor: '#0b1120',
+            aspectmode: 'data',
+            xaxis: { title: xLabel, gridcolor: '#1e293b', zerolinecolor: '#334155', color: '#94a3b8' },
+            yaxis: { title: yLabel, gridcolor: '#1e293b', zerolinecolor: '#334155', color: '#94a3b8' },
+            zaxis: { title: zLabel, gridcolor: '#1e293b', zerolinecolor: '#334155', color: '#94a3b8' }
+          }
+        };
+      }
+
+      function randn() {
+        let u = 0, v = 0;
+        while (u === 0) u = Math.random();
+        while (v === 0) v = Math.random();
+        return Math.sqrt(-2.0 * Math.log(u)) * Math.cos(2.0 * Math.PI * v);
+      }
+
+      function generateKMeansData() {
+        const centers = [
+          [-2.8, -2.2, -1.8],
+          [2.7, 2.4, 2.1],
+          [-2.3, 2.6, 1.9],
+          [2.4, -2.5, -1.5]
+        ];
+        const pts = [];
+        for (const c of centers) {
+          for (let i = 0; i < 32; i++) {
+            pts.push([
+              c[0] + randn() * 1.05,
+              c[1] + randn() * 1.05,
+              c[2] + randn() * 1.05
+            ]);
+          }
+        }
+        return pts;
+      }
+
+      function runKMeans(points, k) {
+        // Initialize centroids using evenly spaced points
+        const centroids = [];
+        for (let i = 0; i < k; i++) {
+          const idx = Math.floor((i * points.length) / k);
+          centroids.push(points[idx].slice());
+        }
+        const labels = new Array(points.length).fill(0);
+
+        for (let iter = 0; iter < 18; iter++) {
+          let changed = false;
+          for (let i = 0; i < points.length; i++) {
+            let bestC = 0;
+            let bestDist = Infinity;
+            for (let c = 0; c < k; c++) {
+              const dx = points[i][0] - centroids[c][0];
+              const dy = points[i][1] - centroids[c][1];
+              const dz = points[i][2] - centroids[c][2];
+              const d = dx * dx + dy * dy + dz * dz;
+              if (d < bestDist) {
+                bestDist = d;
+                bestC = c;
+              }
+            }
+            if (labels[i] !== bestC) {
+              labels[i] = bestC;
+              changed = true;
+            }
+          }
+          const sums = Array.from({ length: k }, () => [0, 0, 0, 0]);
+          for (let i = 0; i < points.length; i++) {
+            const c = labels[i];
+            sums[c][0] += points[i][0];
+            sums[c][1] += points[i][1];
+            sums[c][2] += points[i][2];
+            sums[c][3]++;
+          }
+          for (let c = 0; c < k; c++) {
+            if (sums[c][3] > 0) {
+              centroids[c] = [sums[c][0] / sums[c][3], sums[c][1] / sums[c][3], sums[c][2] / sums[c][3]];
+            }
+          }
+          if (!changed) break;
+        }
+        return { labels, centroids };
+      }
+
+      function renderPlotlyKMeans(points, k) {
+        const { labels, centroids } = runKMeans(points, k);
+        const palette = ['#38bdf8', '#34d399', '#f472b6', '#fbbf24', '#a78bfa', '#fb7185'];
+        const traces = [];
+
+        for (let c = 0; c < k; c++) {
+          const xs = [], ys = [], zs = [];
+          for (let i = 0; i < points.length; i++) {
+            if (labels[i] === c) {
+              xs.push(points[i][0]);
+              ys.push(points[i][1]);
+              zs.push(points[i][2]);
+            }
+          }
+          traces.push({
+            type: 'scatter3d',
+            mode: 'markers',
+            name: `Cluster ${c + 1} (${xs.length})`,
+            x: xs, y: ys, z: zs,
+            marker: { size: 4.5, color: palette[c % palette.length], opacity: 0.85 }
+          });
+        }
+
+        traces.push({
+          type: 'scatter3d',
+          mode: 'markers',
+          name: 'Centroids',
+          x: centroids.map(c => c[0]),
+          y: centroids.map(c => c[1]),
+          z: centroids.map(c => c[2]),
+          marker: {
+            size: 10,
+            symbol: 'diamond',
+            color: '#ffffff',
+            line: { color: '#020617', width: 2 }
+          }
+        });
+
+        const layout = plotlyDarkLayout(`3D K-Means Clustering (K = ${k})`, 'Feature X1', 'Feature X2', 'Feature X3');
+        layout.scene.aspectmode = 'cube';
+        Plotly.react(dom.plotlyStage, traces, layout, { responsive: true, displaylogo: false });
+      }
+
+      function generateKNNData() {
+        const pts = [];
+        const classCenters = [
+          { cls: 'Class A', color: '#38bdf8', center: [-1.8, -1.5, -1.2] },
+          { cls: 'Class B', color: '#34d399', center: [1.8, 1.4, 1.5] },
+          { cls: 'Class C', color: '#f472b6', center: [-1.2, 2.0, 1.1] }
+        ];
+        for (const group of classCenters) {
+          for (let i = 0; i < 24; i++) {
+            pts.push({
+              x: group.center[0] + randn() * 1.25,
+              y: group.center[1] + randn() * 1.25,
+              z: group.center[2] + randn() * 1.25,
+              cls: group.cls,
+              color: group.color
+            });
+          }
+        }
+        const query = [randn() * 1.1, randn() * 1.1, randn() * 1.1];
+        return { pts, query };
+      }
+
+      function renderPlotlyKNN(knnData, k) {
+        const { pts, query } = knnData;
+        const ranked = pts
+          .map(p => ({
+            ...p,
+            dist: Math.hypot(p.x - query[0], p.y - query[1], p.z - query[2])
+          }))
+          .sort((a, b) => a.dist - b.dist);
+
+        const neighbors = ranked.slice(0, k);
+        const votes = {};
+        for (const n of neighbors) votes[n.cls] = (votes[n.cls] || 0) + 1;
+        const predicted = Object.entries(votes).sort((a, b) => b[1] - a[1])[0][0];
+
+        const traces = [];
+        for (const clsName of ['Class A', 'Class B', 'Class C']) {
+          const subset = pts.filter(p => p.cls === clsName);
+          traces.push({
+            type: 'scatter3d',
+            mode: 'markers',
+            name: clsName,
+            x: subset.map(p => p.x),
+            y: subset.map(p => p.y),
+            z: subset.map(p => p.z),
+            marker: { size: 5, color: subset[0].color, opacity: 0.8 }
+          });
+        }
+
+        // Connection lines from query point to K nearest neighbors
+        const lx = [], ly = [], lz = [];
+        for (const n of neighbors) {
+          lx.push(query[0], n.x, null);
+          ly.push(query[1], n.y, null);
+          lz.push(query[2], n.z, null);
+        }
+        traces.push({
+          type: 'scatter3d',
+          mode: 'lines',
+          name: `${k} Nearest Links`,
+          x: lx, y: ly, z: lz,
+          line: { color: '#fbbf24', width: 3 }
+        });
+
+        traces.push({
+          type: 'scatter3d',
+          mode: 'markers',
+          name: `Query Point (Pred: ${predicted})`,
+          x: [query[0]], y: [query[1]], z: [query[2]],
+          marker: { size: 11, symbol: 'diamond', color: '#facc15', line: { color: '#fff', width: 2 } }
+        });
+
+        const badge = document.getElementById('knn-vote-badge');
+        if (badge) {
+          badge.textContent = `Vote Winner: ${predicted} (${votes[predicted]}/${k})`;
+        }
+
+        const layout = plotlyDarkLayout(`3D K-Nearest Neighbors (K = ${k})`, 'X1', 'X2', 'X3');
+        layout.scene.aspectmode = 'cube';
+        Plotly.react(dom.plotlyStage, traces, layout, { responsive: true, displaylogo: false });
+      }
+
+      function renderPlotlyLinearRegression() {
+        const xs = [], ys = [], zs = [];
+        const trueA = 1.35, trueB = -0.85, trueC = 2.0;
+        for (let i = 0; i < 75; i++) {
+          const x = (Math.random() - 0.5) * 8;
+          const y = (Math.random() - 0.5) * 8;
+          const z = trueA * x + trueB * y + trueC + randn() * 1.1;
+          xs.push(x); ys.push(y); zs.push(z);
+        }
+
+        // Plane grid
+        const gridRange = [-4, -2, 0, 2, 4];
+        const planeZ = gridRange.map(y => gridRange.map(x => trueA * x + trueB * y + trueC));
+
+        const traces = [
+          {
+            type: 'scatter3d',
+            mode: 'markers',
+            name: 'Observed Data',
+            x: xs, y: ys, z: zs,
+            marker: { size: 4.5, color: '#38bdf8', opacity: 0.9 }
+          },
+          {
+            type: 'surface',
+            name: 'Best-Fit Plane',
+            x: gridRange,
+            y: gridRange,
+            z: planeZ,
+            opacity: 0.65,
+            colorscale: 'Viridis',
+            showscale: false
+          }
+        ];
+
+        const layout = plotlyDarkLayout('3D Multiple Linear Regression Plane (z = 1.35x - 0.85y + 2)', 'Feature X', 'Feature Y', 'Target Z');
+        layout.scene.aspectmode = 'cube';
+        Plotly.react(dom.plotlyStage, traces, layout, { responsive: true, displaylogo: false });
+      }
+
+      function renderPlotlyLogisticRegression() {
+        const axis = [];
+        for (let v = -4; v <= 4; v += 0.35) axis.push(v);
+        const surfaceZ = axis.map(y => axis.map(x => 1 / (1 + Math.exp(-(1.2 * x + 0.95 * y)))));
+
+        const c0x = [], c0y = [], c0z = [], c1x = [], c1y = [], c1z = [];
+        for (let i = 0; i < 65; i++) {
+          const x = (Math.random() - 0.5) * 7.5;
+          const y = (Math.random() - 0.5) * 7.5;
+          const p = 1 / (1 + Math.exp(-(1.2 * x + 0.95 * y)));
+          if (Math.random() < p) {
+            c1x.push(x); c1y.push(y); c1z.push(1);
+          } else {
+            c0x.push(x); c0y.push(y); c0z.push(0);
+          }
+        }
+
+        const traces = [
+          {
+            type: 'surface',
+            name: 'Sigmoid P(y=1)',
+            x: axis, y: axis, z: surfaceZ,
+            colorscale: 'Portland',
+            opacity: 0.78,
+            showscale: false
+          },
+          {
+            type: 'scatter3d',
+            mode: 'markers',
+            name: 'Class 0 (y=0)',
+            x: c0x, y: c0y, z: c0z,
+            marker: { size: 4.5, color: '#38bdf8' }
+          },
+          {
+            type: 'scatter3d',
+            mode: 'markers',
+            name: 'Class 1 (y=1)',
+            x: c1x, y: c1y, z: c1z,
+            marker: { size: 4.5, color: '#fb7185' }
+          }
+        ];
+
+        const layout = plotlyDarkLayout('3D Logistic Regression Sigmoid Surface', 'Feature X1', 'Feature X2', 'Probability P(y=1)');
+        layout.scene.aspectmode = 'cube';
+        Plotly.react(dom.plotlyStage, traces, layout, { responsive: true, displaylogo: false });
+      }
+
+      function renderPlotlySVM() {
+        const c1x = [], c1y = [], c1z = [], c2x = [], c2y = [], c2z = [];
+        for (let i = 0; i < 35; i++) {
+          c1x.push(-2.2 + randn() * 0.7);
+          c1y.push(-1.8 + randn() * 0.7);
+          c1z.push(-1.5 + randn() * 0.7);
+
+          c2x.push(2.2 + randn() * 0.7);
+          c2y.push(1.8 + randn() * 0.7);
+          c2z.push(1.5 + randn() * 0.7);
+        }
+
+        const grid = [-4, 0, 4];
+        // Separating plane: x + y + z = 0 => z = -x - y
+        const plane0 = grid.map(y => grid.map(x => -x - y));
+        const planePos = grid.map(y => grid.map(x => -x - y + 2.2));
+        const planeNeg = grid.map(y => grid.map(x => -x - y - 2.2));
+
+        const traces = [
+          {
+            type: 'scatter3d', mode: 'markers', name: 'Class +1',
+            x: c2x, y: c2y, z: c2z, marker: { size: 5, color: '#34d399' }
+          },
+          {
+            type: 'scatter3d', mode: 'markers', name: 'Class -1',
+            x: c1x, y: c1y, z: c1z, marker: { size: 5, color: '#f472b6' }
+          },
+          {
+            type: 'scatter3d', mode: 'markers', name: 'Support Vectors',
+            x: [0.8, -0.7, 0.9, -0.8], y: [0.7, -0.8, 0.5, -0.6], z: [0.7, -0.7, 0.8, -0.8],
+            marker: { size: 9, color: '#facc15', symbol: 'circle-open', line: { width: 4, color: '#facc15' } }
+          },
+          {
+            type: 'surface', name: 'Optimal Hyperplane',
+            x: grid, y: grid, z: plane0, opacity: 0.75,
+            colorscale: [[0, '#38bdf8'], [1, '#818cf8']], showscale: false
+          },
+          {
+            type: 'surface', name: 'Margin +1',
+            x: grid, y: grid, z: planePos, opacity: 0.25,
+            colorscale: [[0, '#34d399'], [1, '#34d399']], showscale: false
+          },
+          {
+            type: 'surface', name: 'Margin -1',
+            x: grid, y: grid, z: planeNeg, opacity: 0.25,
+            colorscale: [[0, '#f472b6'], [1, '#f472b6']], showscale: false
+          }
+        ];
+
+        const layout = plotlyDarkLayout('3D Support Vector Machine (SVM) Hyperplane & Margins', 'X1', 'X2', 'X3');
+        layout.scene.aspectmode = 'cube';
+        Plotly.react(dom.plotlyStage, traces, layout, { responsive: true, displaylogo: false });
+      }
+
+      function renderPlotlyGradientDescent(lr = 0.22) {
+        const axis = [];
+        for (let v = -3.5; v <= 3.5; v += 0.25) axis.push(v);
+        const lossFn = (x, y) => 0.35 * (x * x + y * y) + 0.55 * Math.sin(x) * Math.cos(y);
+        const gradFn = (x, y) => [
+          0.7 * x + 0.55 * Math.cos(x) * Math.cos(y),
+          0.7 * y - 0.55 * Math.sin(x) * Math.sin(y)
+        ];
+
+        const surfZ = axis.map(y => axis.map(x => lossFn(x, y)));
+
+        // Compute gradient descent trajectory
+        let cx = -3.1, cy = 2.9;
+        const px = [cx], py = [cy], pz = [lossFn(cx, cy) + 0.08];
+        for (let step = 0; step < 30; step++) {
+          const [gx, gy] = gradFn(cx, cy);
+          cx -= lr * gx;
+          cy -= lr * gy;
+          px.push(cx);
+          py.push(cy);
+          pz.push(lossFn(cx, cy) + 0.08);
+        }
+
+        const traces = [
+          {
+            type: 'surface',
+            name: 'Loss Surface L(w1, w2)',
+            x: axis, y: axis, z: surfZ,
+            colorscale: 'Electric',
+            opacity: 0.82,
+            showscale: false
+          },
+          {
+            type: 'scatter3d',
+            mode: 'lines+markers',
+            name: `GD Path (η = ${lr.toFixed(2)})`,
+            x: px, y: py, z: pz,
+            line: { color: '#34d399', width: 5 },
+            marker: { size: 4, color: '#facc15' }
+          }
+        ];
+
+        const layout = plotlyDarkLayout(`3D Gradient Descent Optimization (Learning Rate η = ${lr.toFixed(2)})`, 'Weight w1', 'Weight w2', 'Loss L(w)');
+        layout.scene.aspectmode = 'cube';
+        Plotly.react(dom.plotlyStage, traces, layout, { responsive: true, displaylogo: false });
+      }
+
+      function renderPlotlyGeometricSolid(solidType) {
+        let traces = [];
+        let title = `3D Geometric Solid: ${solidType.charAt(0).toUpperCase() + solidType.slice(1)}`;
+
+        if (solidType === 'cube') {
+          const x = [-1, 1, 1, -1, -1, 1, 1, -1];
+          const y = [-1, -1, 1, 1, -1, -1, 1, 1];
+          const z = [-1, -1, -1, -1, 1, 1, 1, 1];
+          const i = [0, 0, 4, 4, 0, 0, 1, 1, 2, 2, 3, 3];
+          const j = [1, 2, 5, 6, 1, 5, 2, 6, 3, 7, 0, 4];
+          const k = [2, 3, 6, 7, 5, 4, 6, 5, 7, 6, 4, 7];
+
+          const edgeIdx = [0,1,2,3,0, null, 4,5,6,7,4, null, 0,4, null, 1,5, null, 2,6, null, 3,7];
+          traces = [
+            {
+              type: 'mesh3d', name: 'Cube Faces', x, y, z, i, j, k,
+              color: '#38bdf8', opacity: 0.72, flatshading: true
+            },
+            {
+              type: 'scatter3d', mode: 'lines', name: 'Edges',
+              x: edgeIdx.map(idx => idx === null ? null : x[idx]),
+              y: edgeIdx.map(idx => idx === null ? null : y[idx]),
+              z: edgeIdx.map(idx => idx === null ? null : z[idx]),
+              line: { color: '#e0f2fe', width: 4 }
+            }
+          ];
+        } else if (solidType === 'pyramid') {
+          const x = [-1.2, 1.2, 1.2, -1.2, 0];
+          const y = [-1.2, -1.2, 1.2, 1.2, 0];
+          const z = [0, 0, 0, 0, 2.2];
+          const i = [0, 0, 0, 1, 2, 3];
+          const j = [1, 2, 1, 2, 3, 0];
+          const k = [2, 3, 4, 4, 4, 4];
+
+          const edgeIdx = [0,1,2,3,0, null, 0,4, null, 1,4, null, 2,4, null, 3,4];
+          traces = [
+            {
+              type: 'mesh3d', name: 'Square Pyramid', x, y, z, i, j, k,
+              color: '#f59e0b', opacity: 0.78, flatshading: true
+            },
+            {
+              type: 'scatter3d', mode: 'lines', name: 'Edges',
+              x: edgeIdx.map(idx => idx === null ? null : x[idx]),
+              y: edgeIdx.map(idx => idx === null ? null : y[idx]),
+              z: edgeIdx.map(idx => idx === null ? null : z[idx]),
+              line: { color: '#fef3c7', width: 4 }
+            }
+          ];
+        } else if (solidType === 'sphere') {
+          const uSteps = 36, vSteps = 24, r = 2;
+          const x = [], y = [], z = [];
+          for (let iv = 0; iv <= vSteps; iv++) {
+            const v = (iv / vSteps) * Math.PI;
+            const rx = [], ry = [], rz = [];
+            for (let iu = 0; iu <= uSteps; iu++) {
+              const u = (iu / uSteps) * 2 * Math.PI;
+              rx.push(r * Math.sin(v) * Math.cos(u));
+              ry.push(r * Math.sin(v) * Math.sin(u));
+              rz.push(r * Math.cos(v));
+            }
+            x.push(rx); y.push(ry); z.push(rz);
+          }
+          traces = [{ type: 'surface', name: 'Sphere', x, y, z, colorscale: 'Teal', showscale: false }];
+        } else if (solidType === 'cone') {
+          const tSteps = 40, hSteps = 20, R = 1.6, H = 2.8;
+          const x = [], y = [], z = [];
+          for (let ih = 0; ih <= hSteps; ih++) {
+            const frac = ih / hSteps;
+            const radius = R * (1 - frac);
+            const rx = [], ry = [], rz = [];
+            for (let it = 0; it <= tSteps; it++) {
+              const theta = (it / tSteps) * 2 * Math.PI;
+              rx.push(radius * Math.cos(theta));
+              ry.push(radius * Math.sin(theta));
+              rz.push(frac * H);
+            }
+            x.push(rx); y.push(ry); z.push(rz);
+          }
+          traces = [{ type: 'surface', name: 'Right Circular Cone', x, y, z, colorscale: 'Viridis', showscale: false }];
+        } else if (solidType === 'cylinder') {
+          const tSteps = 40, hSteps = 16, R = 1.4, H = 3.0;
+          const x = [], y = [], z = [];
+          for (let ih = 0; ih <= hSteps; ih++) {
+            const zv = (ih / hSteps) * H - H / 2;
+            const rx = [], ry = [], rz = [];
+            for (let it = 0; it <= tSteps; it++) {
+              const theta = (it / tSteps) * 2 * Math.PI;
+              rx.push(R * Math.cos(theta));
+              ry.push(R * Math.sin(theta));
+              rz.push(zv);
+            }
+            x.push(rx); y.push(ry); z.push(rz);
+          }
+          traces = [{ type: 'surface', name: 'Cylinder', x, y, z, colorscale: 'Bluered', showscale: false }];
+        } else if (solidType === 'torus') {
+          const uSteps = 44, vSteps = 28, R = 2.2, r = 0.75;
+          const x = [], y = [], z = [];
+          for (let iv = 0; iv <= vSteps; iv++) {
+            const v = (iv / vSteps) * 2 * Math.PI;
+            const rx = [], ry = [], rz = [];
+            for (let iu = 0; iu <= uSteps; iu++) {
+              const u = (iu / uSteps) * 2 * Math.PI;
+              rx.push((R + r * Math.cos(v)) * Math.cos(u));
+              ry.push((R + r * Math.cos(v)) * Math.sin(u));
+              rz.push(r * Math.sin(v));
+            }
+            x.push(rx); y.push(ry); z.push(rz);
+          }
+          traces = [{ type: 'surface', name: 'Torus', x, y, z, colorscale: 'Plasma', showscale: false }];
+        } else {
+          // Paraboloid
+          const axis = [];
+          for (let v = -2.2; v <= 2.2; v += 0.16) axis.push(v);
+          const z = axis.map(y => axis.map(x => 0.6 * (x * x + y * y)));
+          traces = [{ type: 'surface', name: 'Elliptic Paraboloid', x: axis, y: axis, z, colorscale: 'Cividis', showscale: false }];
+        }
+
+        const layout = plotlyDarkLayout(title, 'X', 'Y', 'Z');
+        layout.scene.aspectmode = 'data';
+        Plotly.react(dom.plotlyStage, traces, layout, { responsive: true, displaylogo: false });
+      }
+
+      function renderEngine1Plotly(prompt, forcedSolid = null) {
+        resetStages();
+        dom.plotlyStage.classList.add('active');
+        const lower = (prompt || '').toLowerCase();
+        const solid = forcedSolid || detectGeometricSolid(lower);
+
+        dom.headerBadgeSlot.innerHTML = `<span class="fact-badge">Engine 1 &bull; Interactive Plotly.js 3D</span>`;
+
+        if (solid) {
+          dom.viewerTitle.textContent = `3D Geometry — ${solid.charAt(0).toUpperCase() + solid.slice(1)}`;
+          dom.viewerToolbar.innerHTML = `
+            <div class="toolbar-group">
+              ${GEOMETRIC_SOLIDS.map(s =>
+                `<button type="button" class="tool-btn ${s === solid ? 'active' : ''}" data-solid="${s}">${s.charAt(0).toUpperCase() + s.slice(1)}</button>`
+              ).join('')}
+            </div>
+          `;
+          dom.viewerToolbar.classList.add('visible');
+          dom.viewerToolbar.querySelectorAll('[data-solid]').forEach(btn => {
+            btn.addEventListener('click', () => {
+              dom.viewerToolbar.querySelectorAll('[data-solid]').forEach(b => b.classList.remove('active'));
+              btn.classList.add('active');
+              const s = btn.dataset.solid;
+              dom.viewerTitle.textContent = `3D Geometry — ${s.charAt(0).toUpperCase() + s.slice(1)}`;
+              renderPlotlyGeometricSolid(s);
+            });
+          });
+          renderPlotlyGeometricSolid(solid);
+          return `Engine 1: Plotly.js 3D Geometry (${solid})`;
+        }
+
+        if (/\b(k[\s-]*means|cluster|centroid)/i.test(lower)) {
+          const pts = generateKMeansData();
+          let currentK = 4;
+          dom.viewerTitle.textContent = '3D K-Means Clustering';
+          dom.viewerToolbar.innerHTML = `
+            <div class="toolbar-group">
+              <label class="slider-control">
+                <span>Clusters K = <strong id="kmeans-k-val">4</strong></span>
+                <input type="range" id="kmeans-k-slider" min="2" max="6" value="4" />
+              </label>
+              <button type="button" class="tool-btn" id="kmeans-regen-btn">Regenerate Points</button>
+            </div>
+            <span class="fact-badge">128 3D Points &bull; Live Lloyd's Algorithm</span>
+          `;
+          dom.viewerToolbar.classList.add('visible');
+
+          let activePoints = pts;
+          const slider = document.getElementById('kmeans-k-slider');
+          const kVal = document.getElementById('kmeans-k-val');
+          slider.addEventListener('input', () => {
+            currentK = parseInt(slider.value, 10);
+            kVal.textContent = currentK;
+            renderPlotlyKMeans(activePoints, currentK);
+          });
+          document.getElementById('kmeans-regen-btn').addEventListener('click', () => {
+            activePoints = generateKMeansData();
+            renderPlotlyKMeans(activePoints, currentK);
+          });
+
+          renderPlotlyKMeans(activePoints, currentK);
+          return 'Engine 1: Plotly.js 3D ML (K-Means Clustering)';
+        }
+
+        if (/\b(knn|nearest\s*neighbor)/i.test(lower)) {
+          let knnData = generateKNNData();
+          let currentK = 5;
+          dom.viewerTitle.textContent = '3D K-Nearest Neighbors (KNN)';
+          dom.viewerToolbar.innerHTML = `
+            <div class="toolbar-group">
+              <label class="slider-control">
+                <span>Neighbors K = <strong id="knn-k-val">5</strong></span>
+                <input type="range" id="knn-k-slider" min="1" max="15" value="5" />
+              </label>
+              <button type="button" class="tool-btn" id="knn-move-btn">New Query Point</button>
+            </div>
+            <span class="fact-badge" id="knn-vote-badge">Computing vote...</span>
+          `;
+          dom.viewerToolbar.classList.add('visible');
+
+          const slider = document.getElementById('knn-k-slider');
+          const kVal = document.getElementById('knn-k-val');
+          slider.addEventListener('input', () => {
+            currentK = parseInt(slider.value, 10);
+            kVal.textContent = currentK;
+            renderPlotlyKNN(knnData, currentK);
+          });
+          document.getElementById('knn-move-btn').addEventListener('click', () => {
+            knnData = generateKNNData();
+            renderPlotlyKNN(knnData, currentK);
+          });
+
+          renderPlotlyKNN(knnData, currentK);
+          return 'Engine 1: Plotly.js 3D ML (KNN Neighborhood)';
+        }
+
+        if (/\b(logistic|sigmoid)/i.test(lower)) {
+          dom.viewerTitle.textContent = '3D Logistic Regression Sigmoid';
+          renderPlotlyLogisticRegression();
+          return 'Engine 1: Plotly.js 3D ML (Logistic Regression)';
+        }
+
+        if (/\b(svm|support\s*vector|hyperplane|margin)/i.test(lower)) {
+          dom.viewerTitle.textContent = '3D SVM Separating Hyperplane';
+          renderPlotlySVM();
+          return 'Engine 1: Plotly.js 3D ML (SVM Hyperplane)';
+        }
+
+        if (/\b(linear\s*regression|regression\s*plane|least\s*squares)/i.test(lower)) {
+          dom.viewerTitle.textContent = '3D Linear Regression Plane';
+          renderPlotlyLinearRegression();
+          return 'Engine 1: Plotly.js 3D ML (Linear Regression)';
+        }
+
+        // Default ML_and_Math visualization: Gradient Descent surface with live learning rate slider
+        dom.viewerTitle.textContent = '3D Gradient Descent Loss Surface';
+        dom.viewerToolbar.innerHTML = `
+          <div class="toolbar-group">
+            <label class="slider-control">
+              <span>Learning Rate &eta; = <strong id="gd-lr-val">0.22</strong></span>
+              <input type="range" id="gd-lr-slider" min="0.05" max="0.50" step="0.01" value="0.22" />
+            </label>
+          </div>
+          <span class="fact-badge">30 Optimization Steps &bull; Live Trajectory</span>
+        `;
+        dom.viewerToolbar.classList.add('visible');
+        const lrSlider = document.getElementById('gd-lr-slider');
+        const lrVal = document.getElementById('gd-lr-val');
+        lrSlider.addEventListener('input', () => {
+          const val = parseFloat(lrSlider.value);
+          lrVal.textContent = val.toFixed(2);
+          renderPlotlyGradientDescent(val);
+        });
+        renderPlotlyGradientDescent(0.22);
+        return 'Engine 1: Plotly.js 3D ML (Gradient Descent)';
+      }
+
+      /* =========================================================================
+         9. ENGINE 2: CHEMISTRY (PUBCHEM PUG REST API + 3DMOL.JS)
+         ========================================================================= */
+      async function renderEngine2PubChem(prompt, reqId) {
+        const chemName = cleanQueryForSearch(prompt);
+        if (!chemName) return { success: false };
+
+        const encoded = encodeURIComponent(chemName);
+        const sdfUrl = `https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/${encoded}/SDF?record_type=3d`;
+        const propUrl = `https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/${encoded}/property/MolecularFormula,MolecularWeight,IUPACName/JSON`;
+
+        const [sdfResp, propResp] = await Promise.all([
+          fetch(sdfUrl),
+          fetch(propUrl).catch(() => null)
+        ]);
+
+        if (reqId !== activeRequestId) return { success: false, aborted: true };
+        if (!sdfResp.ok) return { success: false };
+
+        const sdfText = await sdfResp.text();
+        if (!sdfText || sdfText.length < 40) return { success: false };
+
+        let formula = 'N/A', weight = 'N/A', iupac = '';
+        if (propResp && propResp.ok) {
+          try {
+            const pJson = await propResp.json();
+            const props = pJson?.PropertyTable?.Properties?.[0];
+            if (props) {
+              formula = props.MolecularFormula || 'N/A';
+              weight = props.MolecularWeight ? `${props.MolecularWeight} g/mol` : 'N/A';
+              iupac = props.IUPACName || '';
+            }
+          } catch (_) {}
+        }
+
+        if (reqId !== activeRequestId) return { success: false, aborted: true };
+
+        resetStages();
+        dom.mol3dStage.classList.add('active');
+        const displayName = chemName.charAt(0).toUpperCase() + chemName.slice(1);
+        dom.viewerTitle.textContent = `3D Molecule — ${displayName}`;
+        dom.headerBadgeSlot.innerHTML = `
+          <span class="fact-badge" title="${escapeHtml(iupac)}">
+            Formula: <strong>${escapeHtml(formula)}</strong> &bull; MW: <strong>${escapeHtml(weight)}</strong>
+          </span>
+        `;
+
+        dom.viewerToolbar.innerHTML = `
+          <div class="toolbar-group">
+            <button type="button" class="tool-btn active" id="chem-ball-stick">Ball &amp; Stick</button>
+            <button type="button" class="tool-btn" id="chem-space">Space-Filling</button>
+            <button type="button" class="tool-btn" id="chem-wire">Wireframe</button>
+            <button type="button" class="tool-btn" id="chem-reset">Reset View</button>
+          </div>
+          ${iupac ? `<span class="token-chip" title="IUPAC Name">IUPAC: ${escapeHtml(iupac.slice(0, 48))}${iupac.length > 48 ? '...' : ''}</span>` : ''}
+        `;
+        dom.viewerToolbar.classList.add('visible');
+
+        const viewer = $3Dmol.createViewer(dom.mol3dStage, { backgroundColor: '#0b1120' });
+        activeMolViewer = viewer;
+        viewer.addModel(sdfText, 'sdf');
+
+        const applyChemStyle = (mode) => {
+          viewer.setStyle({}, {});
+          if (mode === 'ballstick') {
+            viewer.setStyle({}, {
+              stick: { radius: 0.15, colorscheme: 'Jmol' },
+              sphere: { scale: 0.28, colorscheme: 'Jmol' }
+            });
+          } else if (mode === 'spacefill') {
+            viewer.setStyle({}, { sphere: { colorscheme: 'Jmol' } });
+          } else if (mode === 'wireframe') {
+            viewer.setStyle({}, { line: { colorscheme: 'Jmol' } });
+          }
+          viewer.render();
+        };
+
+        applyChemStyle('ballstick');
+        viewer.zoomTo();
+        viewer.render();
+        requestAnimationFrame(() => viewer.resize());
+
+        const setActiveBtn = (id) => {
+          ['chem-ball-stick', 'chem-space', 'chem-wire'].forEach(bid => {
+            document.getElementById(bid)?.classList.toggle('active', bid === id);
+          });
+        };
+
+        document.getElementById('chem-ball-stick').addEventListener('click', () => {
+          setActiveBtn('chem-ball-stick');
+          applyChemStyle('ballstick');
+        });
+        document.getElementById('chem-space').addEventListener('click', () => {
+          setActiveBtn('chem-space');
+          applyChemStyle('spacefill');
+        });
+        document.getElementById('chem-wire').addEventListener('click', () => {
+          setActiveBtn('chem-wire');
+          applyChemStyle('wireframe');
+        });
+        document.getElementById('chem-reset').addEventListener('click', () => {
+          viewer.zoomTo();
+          viewer.render();
+        });
+
+        return { success: true, engineLabel: 'Engine 2: PubChem PUG REST + 3Dmol.js' };
+      }
+
+      /* =========================================================================
+         10. ENGINE 3: BIOLOGY BIOMOLECULES (RCSB PDB SEARCH API v2 + 3DMOL.JS)
+         ========================================================================= */
+      async function renderEngine3RCSB(prompt, reqId) {
+        const cleaned = cleanQueryForSearch(prompt);
+        if (!cleaned) return { success: false };
+
+        const searchPayload = {
+          query: {
+            type: 'terminal',
+            service: 'full_text',
+            parameters: { value: cleaned }
+          },
+          return_type: 'entry',
+          request_options: {
+            paginate: { start: 0, rows: 1 }
+          }
+        };
+
+        const searchResp = await fetch('https://search.rcsb.org/rcsbsearch/v2/query', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(searchPayload)
+        });
+
+        if (reqId !== activeRequestId) return { success: false, aborted: true };
+        if (!searchResp.ok || searchResp.status === 204) return { success: false };
+
+        const searchData = await searchResp.json();
+        const pdbId = searchData?.result_set?.[0]?.identifier;
+        if (!pdbId) return { success: false };
+
+        let format = 'pdb';
+        let structureText = '';
+        const pdbResp = await fetch(`https://files.rcsb.org/download/${encodeURIComponent(pdbId)}.pdb`);
+        if (reqId !== activeRequestId) return { success: false, aborted: true };
+
+        if (pdbResp.ok) {
+          structureText = await pdbResp.text();
+        } else {
+          // Fallback to mmCIF for large macromolecular complexes
+          const cifResp = await fetch(`https://files.rcsb.org/download/${encodeURIComponent(pdbId)}.cif`);
+          if (reqId !== activeRequestId) return { success: false, aborted: true };
+          if (!cifResp.ok) return { success: false };
+          structureText = await cifResp.text();
+          format = 'cif';
+        }
+
+        if (!structureText || structureText.length < 50) return { success: false };
+
+        resetStages();
+        dom.mol3dStage.classList.add('active');
+        dom.viewerTitle.textContent = `3D Biomolecule — ${cleaned.charAt(0).toUpperCase() + cleaned.slice(1)}`;
+        dom.headerBadgeSlot.innerHTML = `
+          <a class="fact-badge" href="https://www.rcsb.org/structure/${encodeURIComponent(pdbId)}" target="_blank" rel="noopener noreferrer">
+            Live PDB ID: <strong>${escapeHtml(pdbId)}</strong> &#8599;
+          </a>
+        `;
+
+        dom.viewerToolbar.innerHTML = `
+          <div class="toolbar-group">
+            <button type="button" class="tool-btn active" id="pdb-cartoon">Cartoon / Ribbon (Spectrum)</button>
+            <button type="button" class="tool-btn" id="pdb-stick">Stick</button>
+            <button type="button" class="tool-btn" id="pdb-surface">Surface</button>
+            <button type="button" class="tool-btn" id="pdb-reset">Reset View</button>
+          </div>
+          <span class="token-chip">RCSB PDB Experimental Structure</span>
+        `;
+        dom.viewerToolbar.classList.add('visible');
+
+        const viewer = $3Dmol.createViewer(dom.mol3dStage, { backgroundColor: '#0b1120' });
+        activeMolViewer = viewer;
+        viewer.addModel(structureText, format);
+
+        const applyPdbStyle = (mode) => {
+          viewer.removeAllSurfaces();
+          viewer.setStyle({}, {});
+          if (mode === 'cartoon') {
+            viewer.setStyle({}, { cartoon: { color: 'spectrum' } });
+          } else if (mode === 'stick') {
+            viewer.setStyle({}, { stick: { colorscheme: 'Jmol' } });
+          } else if (mode === 'surface') {
+            viewer.setStyle({}, { cartoon: { color: 'spectrum' } });
+            viewer.addSurface($3Dmol.SurfaceType.VDW, {
+              opacity: 0.78,
+              colorscheme: 'whiteCarbon'
+            });
+          }
+          viewer.render();
+        };
+
+        applyPdbStyle('cartoon');
+        viewer.zoomTo();
+        viewer.render();
+        requestAnimationFrame(() => viewer.resize());
+
+        const setActiveBtn = (id) => {
+          ['pdb-cartoon', 'pdb-stick', 'pdb-surface'].forEach(bid => {
+            document.getElementById(bid)?.classList.toggle('active', bid === id);
+          });
+        };
+
+        document.getElementById('pdb-cartoon').addEventListener('click', () => {
+          setActiveBtn('pdb-cartoon');
+          applyPdbStyle('cartoon');
+        });
+        document.getElementById('pdb-stick').addEventListener('click', () => {
+          setActiveBtn('pdb-stick');
+          applyPdbStyle('stick');
+        });
+        document.getElementById('pdb-surface').addEventListener('click', () => {
+          setActiveBtn('pdb-surface');
+          applyPdbStyle('surface');
+        });
+        document.getElementById('pdb-reset').addEventListener('click', () => {
+          viewer.zoomTo();
+          viewer.render();
+        });
+
+        return { success: true, engineLabel: `Engine 3: RCSB PDB API v2 (${pdbId}) + 3Dmol.js` };
+      }
+
+      /* =========================================================================
+         11. ENGINE 4: SKETCHFAB DATA API v3 (HARD FILTER + PRECISION RANKER)
+         ========================================================================= */
+      function containsBlockedSketchfabTerm(text) {
+        const lower = (text || '').toLowerCase();
+        for (const term of SKETCHFAB_BLOCKED_TERMS) {
+          if (term.includes(' ')) {
+            if (lower.includes(term)) return true;
+          } else {
+            const re = new RegExp(`\\b${term}s?\\b`, 'i');
+            if (re.test(lower)) return true;
+          }
+        }
+        return false;
+      }
+
+      function filterAndRankSketchfabModels(models, cleanQuery) {
+        const queryWords = (cleanQuery || '')
+          .toLowerCase()
+          .replace(/[^a-z0-9\s]/g, ' ')
+          .split(/\s+/)
+          .filter(Boolean);
+        const queryJoined = queryWords.join(' ');
+
+        const scored = [];
+
+        for (const model of models) {
+          if (!model || !model.uid || model.isAgeRestricted) continue;
+
+          // Hard Filter 1: Blocked categories
+          const cats = Array.isArray(model.categories) ? model.categories : [];
+          const hasBlockedCat = cats.some(c => {
+            const slug = (c.slug || '').toLowerCase();
+            const nameSlug = (c.name || '').toLowerCase().replace(/[^a-z]+/g, '-');
+            return SKETCHFAB_BLOCKED_CATEGORIES.has(slug) || SKETCHFAB_BLOCKED_CATEGORIES.has(nameSlug);
+          });
+          if (hasBlockedCat) continue;
+
+          // Hard Filter 2: Non-educational terms in name or tags
+          const title = model.name || '';
+          const tagsText = Array.isArray(model.tags)
+            ? model.tags.map(t => `${t.name || ''} ${t.slug || ''}`).join(' ')
+            : '';
+          if (containsBlockedSketchfabTerm(title) || containsBlockedSketchfabTerm(tagsText)) {
+            continue;
+          }
+
+          // Short-Caption Precision Ranker
+          const titleWords = title
+            .toLowerCase()
+            .replace(/[^a-z0-9\s]/g, ' ')
+            .split(/\s+/)
+            .filter(Boolean);
+          const titleJoined = titleWords.join(' ');
+
+          let score = 0;
+
+          // +100 for exact title match
+          if (queryJoined && titleJoined === queryJoined) {
+            score += 100;
+          }
+          // +60 if 1-word query & title <= 3 words containing the exact query word
+          if (queryWords.length === 1 && titleWords.length <= 3 && titleWords.includes(queryWords[0])) {
+            score += 60;
+          }
+          // +40 if all query words appear as whole words in the title
+          if (queryWords.length > 0 && queryWords.every(qw => titleWords.includes(qw))) {
+            score += 40;
+          }
+          // +20 for educational words
+          const hasEduWord = titleWords.some(tw => SKETCHFAB_EDU_WORDS.has(tw));
+          if (hasEduWord) {
+            score += 20;
+          }
+          // -12 per extra non-educational word beyond queryWords.length
+          const nonEduWordsCount = titleWords.filter(tw => !SKETCHFAB_EDU_WORDS.has(tw)).length;
+          const extraNonEdu = Math.max(0, nonEduWordsCount - queryWords.length);
+          score -= 12 * extraNonEdu;
+
+          scored.push({ model, score });
+        }
+
+        scored.sort((a, b) => {
+          if (b.score !== a.score) return b.score - a.score;
+          return (b.model.likeCount || 0) - (a.model.likeCount || 0);
+        });
+
+        return scored.slice(0, 4);
+      }
+
+      function getBestThumbnailUrl(model) {
+        const imgs = model?.thumbnails?.images || [];
+        if (imgs.length === 0) return '';
+        const sorted = imgs.slice().sort((a, b) => (a.width || 0) - (b.width || 0));
+        const medium = sorted.find(img => (img.width || 0) >= 256) || sorted[sorted.length - 1];
+        return medium.url || '';
+      }
+
+      function mountSketchfabSelection(index) {
+        const chosen = currentSketchfabModels[index];
+        if (!chosen) return;
+        const { model, score } = chosen;
+        activeSketchfabUid = model.uid;
+
+        dom.viewerTitle.textContent = `3D Model — ${model.name}`;
+        dom.headerBadgeSlot.innerHTML = `
+          <span class="fact-badge">Precision Score: <strong>${score >= 0 ? '+' : ''}${score}</strong></span>
+        `;
+        dom.sketchfabIframe.src = `https://sketchfab.com/models/${encodeURIComponent(model.uid)}/embed?autostart=1&ui_theme=dark`;
+
+        // Update thumbnail highlight
+        dom.thumbGrid.querySelectorAll('.thumb-card').forEach(card => {
+          card.classList.toggle('selected', card.dataset.uid === model.uid);
+        });
+      }
+
+      async function searchSketchfabClean(rawQuery, reqId) {
+        const cleanQuery = cleanQueryForSearch(rawQuery);
+        if (!cleanQuery) return { success: false, candidates: [] };
+
+        const url = `https://api.sketchfab.com/v3/search?type=models&q=${encodeURIComponent(cleanQuery)}&categories=science-technology,electronics-gadgets,architecture,nature-plants&count=24`;
+        const resp = await fetch(url);
+        if (reqId !== activeRequestId) return { success: false, aborted: true, candidates: [] };
+        if (!resp.ok) return { success: false, candidates: [] };
+
+        const data = await resp.json();
+        const rawModels = Array.isArray(data.results) ? data.results : [];
+        const top4 = filterAndRankSketchfabModels(rawModels, cleanQuery);
+
+        return { success: top4.length > 0, candidates: top4, cleanQuery };
+      }
+
+      function renderSketchfabCandidates(top4) {
+        resetStages();
+        dom.sketchfabStage.classList.add('active');
+        currentSketchfabModels = top4;
+
+        mountSketchfabSelection(0);
+
+        if (top4.length > 1) {
+          dom.thumbGrid.innerHTML = top4.slice(1, 4).map((item, idx) => {
+            const actualIndex = idx + 1;
+            const thumb = getBestThumbnailUrl(item.model);
+            return `
+              <button type="button" class="thumb-card" data-idx="${actualIndex}" data-uid="${escapeHtml(item.model.uid)}">
+                <img class="thumb-img" src="${escapeHtml(thumb)}" alt="${escapeHtml(item.model.name)}" loading="lazy" />
+                <div class="thumb-meta">
+                  <div class="thumb-name" title="${escapeHtml(item.model.name)}">${escapeHtml(item.model.name)}</div>
+                  <div class="thumb-score">Rank #${actualIndex + 1} &bull; Score: ${item.score >= 0 ? '+' : ''}${item.score}</div>
+                </div>
+              </button>
+            `;
+          }).join('');
+
+          // Also add a quick button to return to #1 if user clicks alternatives
+          dom.thumbGrid.querySelectorAll('.thumb-card').forEach(card => {
+            card.addEventListener('click', () => {
+              const idx = parseInt(card.dataset.idx, 10);
+              mountSketchfabSelection(idx);
+            });
+          });
+
+          // Show #1 return button in toolbar for effortless switching back
+          dom.viewerToolbar.innerHTML = `
+            <div class="toolbar-group">
+              <button type="button" class="tool-btn active" id="sf-top1-btn">#1 Best Match: ${escapeHtml(top4[0].model.name.slice(0, 36))}</button>
+            </div>
+            <span class="token-chip">Sketchfab Educational Filter Active</span>
+          `;
+          dom.viewerToolbar.classList.add('visible');
+          document.getElementById('sf-top1-btn').addEventListener('click', () => {
+            mountSketchfabSelection(0);
+          });
+
+          dom.thumbStrip.classList.add('visible');
+        }
+      }
+
+      async function renderEngine4Sketchfab(prompt, reqId) {
+        const res = await searchSketchfabClean(prompt, reqId);
+        if (res.aborted) return { success: false, aborted: true };
+        if (!res.success) return { success: false };
+
+        renderSketchfabCandidates(res.candidates);
+        return { success: true, engineLabel: 'Engine 4: Sketchfab Data API v3 (Filtered & Ranked)' };
+      }
+
+      /* =========================================================================
+         12. MASTER ROUTER (CLASSIFY -> GUARDRAILS -> MULTI-API 3D + WIKIPEDIA)
+         ========================================================================= */
+      async function routeByStemClass(stemClass, queryPrompt, reqId) {
+        // Engine 1: ML_and_Math or Geometric Solid
+        const solid = detectGeometricSolid(queryPrompt);
+        if (stemClass === 'ML_and_Math' || solid) {
+          const engineLabel = renderEngine1Plotly(queryPrompt, solid);
+          return { success: true, engineLabel };
+        }
+
+        // Engine 2: Chemistry -> PubChem PUG REST + 3Dmol.js (fallback to Engine 4)
+        if (stemClass === 'Chemistry') {
+          try {
+            const pubRes = await renderEngine2PubChem(queryPrompt, reqId);
+            if (pubRes.aborted) return { success: false, aborted: true };
+            if (pubRes.success) return pubRes;
+          } catch (_) {}
+          const sfFallback = await renderEngine4Sketchfab(queryPrompt, reqId);
+          if (sfFallback.success) {
+            return { success: true, engineLabel: 'Engine 4: Sketchfab API v3 (PubChem 404 Fallback)' };
+          }
+          return sfFallback;
+        }
+
+        // Engine 3: Biology Biomolecules -> RCSB PDB Search API v2 + 3Dmol.js (fallback to Engine 4)
+        if (stemClass === 'Biology' && containsBioMacromolecule(queryPrompt)) {
+          try {
+            const pdbRes = await renderEngine3RCSB(queryPrompt, reqId);
+            if (pdbRes.aborted) return { success: false, aborted: true };
+            if (pdbRes.success) return pdbRes;
+          } catch (_) {}
+          const sfFallback = await renderEngine4Sketchfab(queryPrompt, reqId);
+          if (sfFallback.success) {
+            return { success: true, engineLabel: 'Engine 4: Sketchfab API v3 (RCSB PDB Fallback)' };
+          }
+          return sfFallback;
+        }
+
+        // Engine 4: Biology Anatomy, Physics, Mechanical_Engineering
+        return await renderEngine4Sketchfab(queryPrompt, reqId);
+      }
+
+      async function handlePromptSubmit(rawPrompt) {
+        const prompt = (rawPrompt || '').trim();
+        if (!prompt || !nbModel) return;
+
+        const reqId = ++activeRequestId;
+        dom.promptInput.value = prompt;
+        hideBanners();
+
+        // ---------------------------------------------------------------------
+        // TIER 1: HARD SAFETY BLOCK (BEFORE CLASSIFICATION — NO MODEL SHOWN)
+        // ---------------------------------------------------------------------
+        const blockedWord = checkHardSafetyBlock(prompt);
+        if (blockedWord) {
+          dom.safetyBannerText.textContent =
+            `Blocked keyword detected ("${blockedWord}"). Per Unit 5 Responsible AI Safety Guardrails, violent, weapon, or NSFW requests are strictly prohibited in this educational system. No 3D visualization is rendered.`;
+          dom.safetyBanner.classList.add('visible');
+          dom.studyCard.classList.remove('visible');
+          dom.viewerTitle.textContent = 'Visualization Blocked';
+          showStageMessage(
+            'Content Blocked by Responsible AI Guardrail',
+            `The prompt "${prompt}" triggered the Tier-1 Hard Safety Block ("${blockedWord}"). Please enter a safe STEM educational topic.`,
+            false
+          );
+          updateXAIPanel({
+            tokens: tokenize(prompt),
+            engineLabel: 'Blocked by Tier-1 Hard Safety Guardrail',
+            blocked: true
+          });
+          return;
+        }
+
+        // Show loading state
+        showStageMessage('Classifying & Fetching 3D Educational Model...', `Analyzing "${prompt}" with live Multinomial Naive Bayes and routing to the optimal 3D engine.`, true);
+
+        // Run live Naive Bayes classification
+        const prediction = predictNaiveBayes(nbModel, prompt);
+        const geometricSolid = detectGeometricSolid(prompt);
+
+        // Update XAI bars immediately while API loads
+        updateXAIPanel({
+          predictedClass: geometricSolid ? 'ML_and_Math' : prediction.predictedClass,
+          confidence: geometricSolid ? Math.max(prediction.probabilities.ML_and_Math, prediction.confidence) : prediction.confidence,
+          probabilities: prediction.probabilities,
+          tokens: prediction.tokens,
+          engineLabel: 'Routing to optimal 3D API...'
+        });
+
+        // ---------------------------------------------------------------------
+        // TIER 2: SOFT OUT-OF-SCOPE WARNING (STILL SHOWS CLOSEST RELATED MODEL)
+        // ---------------------------------------------------------------------
+        const isOutOfScope = !geometricSolid && (
+          prediction.predictedClass === 'Out_Of_Scope' || prediction.topStemProb < 0.40
+        );
+
+        if (isOutOfScope) {
+          const runnerUp = prediction.topStemClass;
+          const runnerUpLabel = CLASS_LABELS[runnerUp];
+
+          // Step 1: Try Sketchfab with cleaned query in educational categories
+          let sfRes = { success: false };
+          try {
+            sfRes = await searchSketchfabClean(prompt, reqId);
+          } catch (_) {}
+          if (reqId !== activeRequestId) return;
+
+          if (sfRes.success) {
+            dom.oosBannerText.textContent =
+              `"${prompt}" falls outside the 5 core STEM fields (Predicted: ${CLASS_LABELS[prediction.predictedClass]} | Top STEM confidence: ${(prediction.topStemProb * 100).toFixed(1)}%). Showing the closest clean educational model routed via runner-up STEM domain (${runnerUpLabel}).`;
+            dom.oosBanner.classList.add('visible');
+
+            renderSketchfabCandidates(sfRes.candidates);
+            updateXAIPanel({
+              predictedClass: prediction.predictedClass,
+              confidence: prediction.confidence,
+              probabilities: prediction.probabilities,
+              tokens: prediction.tokens,
+              engineLabel: `Engine 4: Sketchfab API v3 (Out-of-Scope → ${runnerUpLabel})`
+            });
+            loadUniversalStudyCard(sfRes.candidates[0].model.name || prompt, reqId);
+            return;
+          }
+
+          // Step 2: No clean educational model survived on Sketchfab -> match closest prompt from runner-up class in dataset.csv
+          const matchedPrompt = findClosestDatasetPrompt(prompt, runnerUp) || runnerUpLabel;
+          dom.oosBannerText.textContent =
+            `"${prompt}" is outside the 5 core STEM fields and had no clean educational Sketchfab match. Routing to runner-up STEM class (${runnerUpLabel}) and rendering closest dataset topic: "${matchedPrompt}".`;
+          dom.oosBanner.classList.add('visible');
+
+          // Kick off Wikipedia Study Card in parallel for the matched educational topic
+          loadUniversalStudyCard(matchedPrompt, reqId);
+
+          const fallbackRes = await routeByStemClass(runnerUp, matchedPrompt, reqId);
+          if (reqId !== activeRequestId) return;
+
+          if (fallbackRes.success) {
+            updateXAIPanel({
+              predictedClass: prediction.predictedClass,
+              confidence: prediction.confidence,
+              probabilities: prediction.probabilities,
+              tokens: prediction.tokens,
+              engineLabel: `${fallbackRes.engineLabel} (OOS Runner-Up: ${runnerUpLabel})`
+            });
+          } else {
+            // Ultimate guaranteed interactive fallback: Plotly 3D
+            const label = renderEngine1Plotly('gradient descent');
+            updateXAIPanel({
+              predictedClass: prediction.predictedClass,
+              confidence: prediction.confidence,
+              probabilities: prediction.probabilities,
+              tokens: prediction.tokens,
+              engineLabel: `${label} (Offline STEM Fallback)`
+            });
+          }
+          return;
+        }
+
+        // ---------------------------------------------------------------------
+        // STANDARD IN-SCOPE STEM ROUTING (+ PARALLEL WIKIPEDIA STUDY CARD)
+        // ---------------------------------------------------------------------
+        loadUniversalStudyCard(prompt, reqId);
+
+        const targetClass = geometricSolid ? 'ML_and_Math' : prediction.predictedClass;
+        let result = { success: false };
+        try {
+          result = await routeByStemClass(targetClass, prompt, reqId);
+        } catch (err) {
+          console.error('3D Engine Error:', err);
+        }
+        if (reqId !== activeRequestId) return;
+
+        if (result.success) {
+          updateXAIPanel({
+            predictedClass: targetClass,
+            confidence: geometricSolid ? Math.max(prediction.probabilities.ML_and_Math, prediction.confidence) : prediction.confidence,
+            probabilities: prediction.probabilities,
+            tokens: prediction.tokens,
+            engineLabel: result.engineLabel
+          });
+        } else {
+          showStageMessage(
+            'No Clean 3D Model Found',
+            `Could not retrieve a verified educational 3D asset for "${prompt}" right now. Try a more specific STEM term or check your internet connection.`,
+            false
+          );
+          updateXAIPanel({
+            predictedClass: targetClass,
+            confidence: prediction.confidence,
+            probabilities: prediction.probabilities,
+            tokens: prediction.tokens,
+            engineLabel: 'No matching 3D asset returned'
+          });
+        }
+      }
+
+      /* =========================================================================
+         13. EVENT LISTENERS & INITIALIZATION
+         ========================================================================= */
+      dom.searchForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        handlePromptSubmit(dom.promptInput.value);
+      });
+
+      document.querySelectorAll('.demo-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          handlePromptSubmit(btn.dataset.prompt);
+        });
+      });
+
+      // Manual CSV Upload (for offline file:// mode)
+      dom.uploadBtn.addEventListener('click', () => dom.fileInput.click());
+      dom.fileInput.addEventListener('change', (e) => {
+        const file = e.target.files?.[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = () => {
+          const parsed = parseCSV(String(reader.result || ''));
+          if (parsed.length > 0) {
+            runTrainingPipeline(parsed, file.name);
+            dom.retrainMsg.textContent = `Loaded ${parsed.length} rows from ${file.name} and retrained live!`;
+          } else {
+            alert('No valid rows found. Ensure CSV has columns: prompt,domain_class,word_count');
+          }
+        };
+        reader.readAsText(file);
+        e.target.value = '';
+      });
+
+      // Live Retraining Box
+      dom.retrainBtn.addEventListener('click', () => {
+        const newPrompt = dom.retrainPrompt.value.trim();
+        const newClass = dom.retrainClass.value;
+        if (!newPrompt) {
+          dom.retrainMsg.style.color = '#fbbf24';
+          dom.retrainMsg.textContent = 'Please enter a prompt to teach the classifier.';
+          return;
+        }
+        const wordCount = newPrompt.split(/\s+/).filter(Boolean).length;
+        const updatedDataset = dataset.concat([{
+          prompt: newPrompt,
+          domain_class: newClass,
+          word_count: wordCount
+        }]);
+        runTrainingPipeline(updatedDataset, 'Live Retrained Dataset');
+        dom.retrainPrompt.value = '';
+        dom.retrainMsg.style.color = '#34d399';
+        dom.retrainMsg.textContent = `Added "${newPrompt}" → ${newClass}. Model retrained live (${dataset.length} rows)!`;
+
+        // If user currently has a prompt typed, refresh its XAI bars live
+        if (dom.promptInput.value.trim() && !checkHardSafetyBlock(dom.promptInput.value.trim())) {
+          const updatedPred = predictNaiveBayes(nbModel, dom.promptInput.value.trim());
+          updateXAIPanel({
+            predictedClass: updatedPred.predictedClass,
+            confidence: updatedPred.confidence,
+            probabilities: updatedPred.probabilities,
+            tokens: updatedPred.tokens,
+            engineLabel: dom.xaiEngineLabel.textContent
+          });
+        }
+      });
+
+      // Responsive Resize Handling for Plotly & 3Dmol
+      window.addEventListener('resize', () => {
+        if (dom.plotlyStage.classList.contains('active') && window.Plotly) {
+          try { Plotly.Plots.resize(dom.plotlyStage); } catch (_) {}
+        }
+        if (activeMolViewer && dom.mol3dStage.classList.contains('active')) {
+          try { activeMolViewer.resize(); } catch (_) {}
+        }
+      });
+
+      // Boot
+      initProbBarsUI();
+      loadInitialDataset();
+    })();
+  </script>
+</body>
+</html>
